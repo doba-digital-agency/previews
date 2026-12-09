@@ -116,9 +116,13 @@ h2{font-size:clamp(32px,4.4vw,64px);font-weight:700;letter-spacing:-.015em}
 .slot{display:grid;place-items:center;text-align:center;padding:14px;border:2px dashed #8b95a1;color:var(--steel);font:500 14px var(--body);background:rgba(255,255,255,.55);transition:border-color .3s ease,background-color .3s ease,color .3s ease}
 .slot:hover{border-color:var(--ink);background:var(--white);color:var(--ink)}
 .slot svg{width:34px;height:34px;margin:0 auto 8px}
+.slot--photo{margin:0;padding:0;border:0;overflow:hidden;background:#171d26;display:block}
+.slot--photo img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.95);transform:scale(1.001);transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s ease}
+.slot--photo:hover{background:#171d26}
+.slot--photo:hover img{transform:scale(1.04);filter:saturate(1.08)}
 .s1{grid-column:span 7;grid-row:span 2}.s2{grid-column:span 5}.s3{grid-column:span 5}
 .s4{grid-column:span 4}.s5{grid-column:span 8}
-@media(max-width:700px){.mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:130px}.s1,.s5{grid-column:span 2}.s1{grid-row:span 2}.s2,.s3,.s4{grid-column:span 1}}
+@media(max-width:700px){.mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:130px}.s1,.s5{grid-column:span 2}.s1{grid-row:span 2}.s2,.s3,.s4{grid-column:span 2}}
 
 .about{background:var(--ink);color:var(--white)}
 .about .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px)}
@@ -225,14 +229,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="work__head rv">
       <div><p class="lab">Our work</p><h2>Gallery</h2></div>
-      <p>Placeholder frames. They will be replaced with Ceiling Group's own photos of finished ceilings and lighting.</p>
+      <p>Example interiors in the mood we work in. Your own finished ceilings and lighting take their place.</p>
     </div>
     <div class="mosaic">
-      <div class="slot s1"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><circle cx="12" cy="12" r="3.5"/></svg>Photo of your work, wide</div></div>
-      <div class="slot s2">Photo placeholder</div>
-      <div class="slot s3">Photo placeholder</div>
-      <div class="slot s4">Photo placeholder</div>
-      <div class="slot s5">Photo placeholder, wide</div>
+      <figure class="slot slot--photo s1"><img src="img/ceiling-bulbs.jpg" width="960" height="721" loading="lazy" decoding="async" alt="Warm filament bulbs hanging under a dark wooden ceiling" style="object-position:50% 40%"></figure>
+      <figure class="slot slot--photo s2"><img src="img/ceiling-grid.jpg" width="960" height="591" loading="lazy" decoding="async" alt="A dark coffered ceiling with a grid of glowing light panels" style="object-position:50% 50%"></figure>
+      <figure class="slot slot--photo s3"><img src="img/led-fixture.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="A modern LED ceiling fixture with warm curved light elements" style="object-position:50% 45%"></figure>
+      <figure class="slot slot--photo s4"><img src="img/pendants.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Two black pendant lamps under a dark industrial ceiling" style="object-position:50% 88%"></figure>
+      <figure class="slot slot--photo s5"><img src="img/ceiling-light.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="A round ceiling light casting a warm radial pattern" style="object-position:50% 50%"></figure>
     </div>
   </div>
 </section>
