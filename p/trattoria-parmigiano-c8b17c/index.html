@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trattoria Parmigiano — піца й паста в центрі Тернополя</title>
+<meta name="description" content="Trattoria Parmigiano, вул. Гетьмана Сагайдачного, 8, Тернопіль. Піца й паста власного виробництва, щодня 10:00–22:00. Бронь столика за телефоном: 097 605 99 76.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23c43420'/%3E%3Crect y='52' width='21' height='12' fill='%23187A23'/%3E%3Crect x='21' y='52' width='22' height='12' fill='%23fff'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-weight='700' font-size='38' text-anchor='middle' fill='%23fff'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#c43420; --red-d:#9f2614; --ink:#1a1210; --ink2:#2a1d19; --paper:#f6f6f4; --white:#fff;
+  --basil:#187A23; --muted:#5a4e4a; --line:#d9d6d1; --coral:#ff9279;
+  --photo-grade:saturate(.96) contrast(1.03) sepia(.06);
+  --ease-hover:cubic-bezier(.45,0,.2,1); --dur-hover:.6s; --ease-move:cubic-bezier(.22,1,.36,1);
+  --font-head:'Playfair Display',Georgia,serif; --font-body:'Manrope',system-ui,sans-serif;
+  --gut:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:72px}
+body{font:400 16px/1.6 var(--font-body);color:var(--ink);background:var(--paper);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto;filter:var(--photo-grade)}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--gut)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.on-dark :focus-visible,.hero :focus-visible,.contact :focus-visible,.bar :focus-visible{outline-color:#fff}
+.tri{display:flex;height:6px}.tri i{flex:1}.tri i:nth-child(1){background:var(--basil)}.tri i:nth-child(2){background:#fff}.tri i:nth-child(3){background:#e5321a}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:0 28px;font:700 16px/1 var(--font-body);text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:3px;cursor:pointer;transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover),border-color var(--dur-hover) var(--ease-hover),transform var(--dur-hover) var(--ease-hover)}
+.btn svg{transition:transform var(--dur-hover) var(--ease-hover)}
+.btn:hover{background:#fff;color:var(--ink)}.btn:hover svg{transform:translateX(4px)}
+.btn--light{background:#fff;color:var(--red-d);border-color:#fff}
+.btn--light:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.link{display:inline-block;position:relative;font-weight:700;text-decoration:none;padding-block:4px}
+.link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(1);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.link:hover::after{transform:scaleX(0)}
+
+/* header */
+.bar{position:sticky;top:0;z-index:50;background:var(--red);color:#fff}
+.bar__in{display:flex;align-items:center;gap:32px;min-height:68px}
+.bar__logo{font:900 22px/1 var(--font-head);text-decoration:none;white-space:nowrap}
+.bar__logo small{display:block;font:500 11px/1.2 var(--font-body);letter-spacing:.14em;text-transform:uppercase;margin-top:4px;opacity:.9}
+.bar nav{margin-left:auto;display:flex;gap:28px}
+.bar nav a{position:relative;text-decoration:none;font-weight:700;font-size:15px;padding-block:8px}
+.bar nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.bar nav a:hover::after{transform:scaleX(1)}
+.bar__cta{min-height:44px;padding:0 20px;font-size:15px}
+.bar__menu{display:none;margin-left:auto;background:none;border:2px solid #fff;color:#fff;min-height:44px;padding:0 16px;font:700 15px var(--font-body);border-radius:3px;cursor:pointer;transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.bar__menu:hover{background:#fff;color:var(--red-d)}
+.drop{display:none;background:var(--red-d);padding:8px var(--gut) 24px}
+.drop.open{display:block}
+.drop a{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.3);font:700 22px var(--font-head);text-decoration:none;color:#fff}
+
+/* hero */
+.hero{background:var(--red);color:#fff;padding-block:clamp(28px,5vw,64px) clamp(40px,6vw,88px);overflow:hidden}
+.kick{display:flex;gap:16px;align-items:center;font:700 13px/1.3 var(--font-body);letter-spacing:.14em;text-transform:uppercase;margin-bottom:clamp(12px,2vw,24px)}
+.kick::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.55)}
+.hero h1{font:900 clamp(21px,7.1vw,112px)/1 var(--font-head);white-space:nowrap;letter-spacing:-.01em;margin-bottom:clamp(24px,4vw,56px)}
+.hero h1 span{display:inline-block;animation:rise 1.1s var(--ease-move) both}
+.hero__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2vw,32px);align-items:end}
+.hero__text{grid-column:1 / span 5}
+.hero__lead{font:700 clamp(24px,2.6vw,38px)/1.18 var(--font-head);margin-bottom:20px}
+.hero__lead em{font-style:italic;font-weight:700}
+.facts{list-style:none;padding:0;margin:0 0 28px;border-top:1px solid rgba(255,255,255,.5)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.5);font-size:15.5px}
+.facts b{font-weight:700;white-space:nowrap}
+.facts span:last-child{text-align:right}
+.status{display:inline-flex;align-items:center;gap:8px}.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#7dff9b}
+.status.closed::before{background:#ffd0c7}
+.hero__act{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.hero__pics{grid-column:7 / span 6;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(12px,2vw,28px);align-items:end}
+.hero__pics img{width:100%;object-fit:cover}
+.hero__pics .p1{aspect-ratio:4/5}
+.hero__pics .p2{aspect-ratio:1/1.12;margin-bottom:clamp(24px,5vw,72px)}
+@keyframes rise{from{transform:translateY(40%);opacity:0}to{transform:none;opacity:1}}
+
+/* sections */
+section{position:relative}
+.sec{padding-block:clamp(64px,9vw,128px)}
+.no{font:700 13px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--basil);display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.no::before{content:"";width:36px;height:2px;background:currentColor}
+h2{font:900 clamp(32px,4.6vw,64px)/1.06 var(--font-head)}
+h2 em{font-style:italic;font-weight:700;color:var(--red)}
+
+.about__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(20px,3vw,48px)}
+.about__head{grid-column:1 / span 6;grid-row:1;align-self:end}
+.about__txt{grid-column:1 / span 5;grid-row:2;align-self:start;margin-top:clamp(20px,3vw,40px);font-size:18px;color:var(--muted)}
+.about__txt p+p{margin-top:16px}
+.about__txt ul{list-style:none;padding:0;margin-top:28px;border-top:2px solid var(--ink)}
+.about__txt li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:500;display:flex;gap:14px}
+.about__txt li b{font:700 16px var(--font-head);color:var(--red);min-width:28px}
+.about__pics{grid-column:7 / span 6;grid-row:1 / span 2;display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,24px);align-items:start}
+.about__pics img{width:100%;object-fit:cover}
+.about__pics .a1{aspect-ratio:4/5;margin-top:clamp(0px,6vw,96px)}
+.about__pics .a2{aspect-ratio:4/5}
+.about__pics figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* menu */
+.menu{background:var(--ink);color:#fff}
+.menu h2 em{color:var(--coral)}.menu .no{color:var(--coral)}
+.menu__top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,48px)}
+.tabs{display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.3);margin-bottom:8px}
+.tabs button{background:none;border:0;color:rgba(255,255,255,.78);font:700 15px var(--font-body);letter-spacing:.06em;text-transform:uppercase;padding:16px 22px;min-height:52px;cursor:pointer;position:relative;transition:color var(--dur-hover) var(--ease-hover)}
+.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.tabs button:hover,.tabs button[aria-selected=true]{color:#fff}
+.tabs button[aria-selected=true]::after,.tabs button:hover::after{transform:scaleX(1)}
+.list{list-style:none;padding:0;columns:2;column-gap:clamp(32px,5vw,80px)}
+.list li{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.list .n{font:700 clamp(18px,1.6vw,22px)/1.25 var(--font-head)}
+.list .w{font-size:13px;color:rgba(255,255,255,.78);white-space:nowrap}
+.list .dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.5);min-width:16px;transform:translateY(-4px)}
+.list .pr{font:700 18px var(--font-body);color:var(--coral);white-space:nowrap}
+.menu__note{margin-top:28px;font-size:14px;color:rgba(255,255,255,.78);max-width:62ch}
+.menu__act{margin-top:28px}
+
+/* hours + address */
+.where__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.hours{grid-column:1 / span 5}
+.big-time{font:900 clamp(38px,5.4vw,76px)/1 var(--font-head);margin:20px 0 6px;white-space:nowrap}
+.week{list-style:none;padding:0;margin-top:28px;border-top:2px solid var(--ink)}
+.week li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);transition:background-color var(--dur-hover) var(--ease-hover),padding var(--dur-hover) var(--ease-hover)}
+.week li.today{font-weight:700;color:var(--red-d)}
+.week li.today span:first-child::after{content:" · сьогодні";font-weight:500}
+.addr{grid-column:7 / span 6}
+.addr address{font:700 clamp(24px,2.6vw,36px)/1.2 var(--font-head);font-style:normal;margin:20px 0 24px}
+.map{margin-top:28px;aspect-ratio:16/10;background:var(--ink);color:#fff;display:grid;place-items:center;overflow:hidden;position:relative;border-radius:3px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map__go{text-align:center;padding:24px}
+.map__go p{margin-bottom:16px;font-family:var(--font-head);font-size:22px;font-weight:700}
+
+/* contact */
+.contact{background:var(--red);color:#fff}
+.contact__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.contact__main{grid-column:1 / span 7}
+.contact .no{color:#fff}
+.phone{display:block;font:900 clamp(34px,6.2vw,64px)/1.05 var(--font-head);text-decoration:none;margin:22px 0 28px;white-space:nowrap;position:relative;width:max-content;max-width:100%}
+.phone::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.phone:hover::after{transform:scaleX(1)}
+.rules{list-style:none;padding:0;margin:36px 0 0;border-top:1px solid rgba(255,255,255,.55)}
+.rules li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.55)}
+.rules a{font-weight:700}
+.contact__pic{grid-column:9 / span 4}
+.contact__pic img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:rotate(2deg);transition:transform 1.2s var(--ease-hover)}
+.contact__pic:hover img{transform:rotate(0)}
+.contact__pic figcaption{margin-top:12px;font-size:13px}
+
+footer{background:var(--ink);color:rgba(255,255,255,.8);padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+
+@media (max-width:1080px){
+  .bar nav,.bar__cta{display:none}.bar__menu{display:block}
+  .hero__text{grid-column:1 / -1}
+  .hero__pics{grid-column:1 / -1;margin-top:24px}
+  .hero__grid{align-items:start}
+  .hero__pics .p1,.hero__pics .p2{aspect-ratio:4/4.6}
+  .about__head,.about__txt,.about__pics{grid-column:1 / -1;grid-row:auto}
+  .about__pics{margin-top:16px}.about__pics .a1{margin-top:48px}
+  .hours,.addr{grid-column:1 / -1}
+  .contact__main{grid-column:1 / -1}.contact__pic{grid-column:1 / span 7}
+  .list{columns:1}
+}
+@media (max-width:640px){
+  .hero__pics{grid-template-columns:1fr 1fr}
+  .about__pics .a1{margin-top:28px}
+  .contact__pic{grid-column:1 / -1}.contact__pic img{aspect-ratio:1/1}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--gut) * -1);padding-inline:var(--gut);scrollbar-width:none}
+  .tabs button{white-space:nowrap;padding-inline:16px}
+  .facts li{font-size:15px}
+  .btn{width:100%}
+  .map{aspect-ratio:4/5}
+  .bar__logo{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important}
+  .btn,.link::after,.bar nav a::after,.tabs button,.tabs button::after,.contact__pic img{transition-duration:.15s!important}
+}
+</style>
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap bar__in">
+    <a class="bar__logo" href="#top">Parmigiano<small>Trattoria · Тернопіль</small></a>
+    <nav aria-label="Розділи сайту">
+      <a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#where">Години й адреса</a><a href="#contact">Контакти</a>
+    </nav>
+    <a class="btn btn--light bar__cta" href="tel:+380976059976">Забронювати столик</a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="drop">Меню</button>
+  </div>
+  <div class="tri" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="drop" id="drop">
+    <a href="#about">Про нас</a><a href="#menu">Меню</a><a href="#where">Години й адреса</a><a href="#contact">Контакти</a>
+    <p style="margin-top:20px"><a class="btn btn--light" style="font:700 16px var(--font-body);border:2px solid #fff;display:flex" href="tel:+380976059976">Забронювати столик</a></p>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="kick">Піца й паста власного виробництва · Тернопіль</p>
+    <h1><span>Trattoria Parmigiano</span></h1>
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="hero__lead">Смачна піца, <em>затишна атмосфера</em> і швидке обслуговування — за відгуками гостей.</p>
+        <ul class="facts">
+          <li><b>Де</b><span>вул. Гетьмана Сагайдачного, 8</span></li>
+          <li><b>Коли</b><span>щодня 10:00–22:00 · <span class="status" id="status">відчинено</span></span></li>
+          <li><b>Google</b><span>4,6 · 231 відгук</span></li>
+        </ul>
+        <div class="hero__act">
+          <a class="btn btn--light" href="tel:+380976059976">Забронювати столик <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a>
+          <a class="link" href="#menu">Дивитись меню</a>
+        </div>
+      </div>
+      <div class="hero__pics">
+        <img class="p1" src="photos/ig-05.jpg" width="1088" height="1344" alt="Паста з креветками та черрі, келихи вина й свічка на столі" fetchpriority="high">
+        <img class="p2" src="photos/ig-03.jpg" width="1088" height="1344" alt="Два келихи з гарячими напоями, апельсин і кориця на дерев'яному столі" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about__grid">
+    <div class="about__head">
+      <p class="no">01 · Про заклад</p>
+      <h2>Піца й паста <em>власного виробництва</em></h2>
+    </div>
+    <div class="about__txt">
+      <p>Паста тальятеле робиться в траторії самостійно, а піца — на ферментованому тісті. У теплому залі затишно взимку, коли за вікном перший сніг.</p>
+      <ul>
+        <li><b>01</b>Паста тальятеле власного виробництва</li>
+        <li><b>02</b>Піца на ферментованому тісті</li>
+        <li><b>03</b>Різотто з рисом Арборіо та десерти</li>
+      </ul>
+    </div>
+    <div class="about__pics">
+      <figure><img class="a1" src="photos/ig-02.jpg" width="1088" height="1344" alt="Святковий декор біля вікна: свічки, ялинові гілки й гноми" loading="lazy"><figcaption>Святковий декор у залі</figcaption></figure>
+      <figure><img class="a2" src="photos/ig-06.jpg" width="1088" height="1344" alt="Коробки для піци Trattoria Parmigiano серед новорічного декору" loading="lazy"><figcaption>Піца в коробках закладу</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu on-dark" id="menu">
+  <div class="wrap">
+    <div class="menu__top">
+      <div><p class="no">02 · Меню</p><h2>Що в <em>меню</em></h2></div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Категорії меню" id="tabs"></div>
+    <div role="tabpanel"><ul class="list" id="list"></ul></div>
+    <p class="menu__note">Страви й ціни зі сторінки меню на ChoiceQR; актуальні ціни та повний список — за кнопкою нижче.</p>
+    <p class="menu__act"><a class="btn btn--light" href="https://parmigiano-trattoria.choiceqr.com/online-menu" target="_blank" rel="noopener">Повне меню на ChoiceQR <svg width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5"/></svg></a></p>
+  </div>
+</section>
+
+<section class="sec" id="where">
+  <div class="wrap where__grid">
+    <div class="hours">
+      <p class="no">03 · Години роботи</p>
+      <h2>Щодня</h2>
+      <p class="big-time">10:00–22:00</p>
+      <ul class="week" id="week"></ul>
+    </div>
+    <div class="addr">
+      <p class="no">04 · Адреса</p>
+      <h2>У центрі Тернополя</h2>
+      <address>вулиця Гетьмана Сагайдачного, 8,<br>Тернопіль, 46000</address>
+      <a class="link" href="https://www.google.com/maps/place/?q=place_id:ChIJnbKifE43MEcRH6jHnOxBD_M" target="_blank" rel="noopener">Відкрити в Google Maps</a>
+      <div class="map" id="map">
+        <div class="map__go"><p>Карта завантажується після кліку</p><button class="btn btn--light" type="button" id="mapbtn">Показати карту</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__main">
+      <p class="no">05 · Бронювання</p>
+      <h2>Забронювати столик за телефоном</h2>
+      <a class="phone" href="tel:+380976059976">097 605 99 76</a>
+      <a class="btn btn--light" href="tel:+380976059976">Зателефонувати</a>
+      <ul class="rules">
+        <li><span>Години</span><span>щодня 10:00–22:00</span></li>
+        <li><span>Instagram</span><a class="link" href="https://www.instagram.com/trattoria.parmigiano_te/" target="_blank" rel="noopener">@trattoria.parmigiano_te</a></li>
+        <li><span>E-mail</span><a class="link" href="mailto:parmigiano.ternopil@gmail.com">parmigiano.ternopil@gmail.com</a></li>
+        <li><span>Google</span><span>4,6 · 231 відгук</span></li>
+      </ul>
+    </div>
+    <figure class="contact__pic">
+      <img src="photos/ig-04.jpg" width="1088" height="1344" alt="Картка «Зарезервовано» на столі біля келихів і червоної свічки" loading="lazy">
+      <figcaption>Ваш столик чекатиме</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© Trattoria Parmigiano, Тернопіль</span><span>Попередній концепт від Doba Digital - не опублікований сайт</span></div>
+</footer>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.css">
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (window.Lenis && !reduce) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: .07 });
+  const raf = t => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t && a.getAttribute('href') !== '#') { e.preventDefault(); window.lenis.scrollTo(t, { offset: -68 }); }
+  }));
+}
+/* mobile menu */
+const mb = document.querySelector('.bar__menu'), drop = document.getElementById('drop');
+function setMenu(o){ drop.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); mb.textContent = o ? 'Закрити' : 'Меню'; if (window.lenis) o ? lenis.stop() : lenis.start(); }
+mb.addEventListener('click', () => setMenu(!drop.classList.contains('open')));
+drop.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+addEventListener('keydown', e => { if (e.key === 'Escape' && drop.classList.contains('open')) { setMenu(false); mb.focus(); } });
+
+/* menu data: ChoiceQR */
+const M = {
+ 'Піца':[['Margherita','520 г',215],['Salame','530 г',255],['Capricciosa','620 г',285],['Quattro Formaggi','600 г',295],['Pepperoni','545 г',285],['Carne','655 г',310],['Speciale','635 г',315],['Parmigiano','635 г',345],['Funghi','600 г',325],['Milano','620 г',305],['Havaii','610 г',285],['Frutti di mare','570 г',365]],
+ 'Паста':[['Карбонара','290 г',245],['Тальятеле з куркою, грибами та в’яленими томатами','310 г',285],['Тальятеле з тигровими креветками','230 г',305],['Тальятеле з трьома видами грибів','280 г',275],['Тальятеле з лососем та шпинатом','290 г',315],['Тальятеле з томленими телячими щічками','280 г',275],['Тальятеле з морепродуктами','305 г',315]],
+ 'Різотто':[['Різотто з трьома видами грибів','300 г',265],['Різотто з тигровими креветками','300 г',290],['Різотто Карбонара','290 г',235]],
+ 'Закуски':[['Тартар з лососем','240 г',305],['Камамбер запечений з томатами','200 г',255],['Курячі крильця Баффало','360 г',220],['Антипасті','140 г',240],['Прошуто Крудо','50 г',135],['Палички з моцарели в клярі','220 г',185]],
+ 'Десерти':[['Наполеон класичний','130 г',145],['Естерхазі','130 г',145],['Тірамісу','150 г',155],['Бомонд','',145]]
+};
+const tabs = document.getElementById('tabs'), list = document.getElementById('list');
+function show(k){
+  tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.k === k));
+  list.innerHTML = M[k].map(([n,w,p]) => `<li><span class="n">${n}</span>${w?`<span class="w">${w}</span>`:''}<span class="dots" aria-hidden="true"></span><span class="pr">${p} ₴</span></li>`).join('');
+}
+Object.keys(M).forEach((k,i) => { const b = document.createElement('button'); b.type='button'; b.role='tab'; b.dataset.k=k; b.textContent=k; b.addEventListener('click',()=>show(k)); tabs.appendChild(b); });
+show('Піца');
+
+/* hours: Kyiv time */
+const days = ['Неділя','Понеділок','Вівторок','Середа','Четвер','Пʼятниця','Субота'];
+const parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+const g = t => parts.find(p => p.type === t).value;
+const dIdx = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
+const mins = (+g('hour') % 24) * 60 + +g('minute');
+const open = mins >= 600 && mins < 1320;
+const st = document.getElementById('status');
+st.textContent = open ? 'зараз відчинено' : 'зараз зачинено'; st.classList.toggle('closed', !open);
+document.getElementById('week').innerHTML = [1,2,3,4,5,6,0].map(i => `<li class="${i===dIdx?'today':''}"><span>${days[i]}</span><span>10:00–22:00</span></li>`).join('');
+
+/* map after click */
+document.getElementById('mapbtn').addEventListener('click', () => {
+  const m = document.getElementById('map');
+  m.innerHTML = '<iframe title="Карта: вул. Гетьмана Сагайдачного, 8, Тернопіль" loading="lazy" src="https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%93%D0%B5%D1%82%D1%8C%D0%BC%D0%B0%D0%BD%D0%B0+%D0%A1%D0%B0%D0%B3%D0%B0%D0%B9%D0%B4%D0%B0%D1%87%D0%BD%D0%BE%D0%B3%D0%BE+8+%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C&output=embed"></iframe>';
+});
+</script>
+</body>
+</html>
