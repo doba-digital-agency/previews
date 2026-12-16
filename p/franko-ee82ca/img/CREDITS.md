@@ -1,0 +1,12 @@
+set-meat.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_UldJx-MfzXT-GnSeS.webp
+set-fish.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_KkmjL-lcrzf-wIVJu.webp
+box-standard.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_hhRTC-mNupU-ieMGW.webp
+box-deluxe.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_qpJmY-KJkIS-GmNGd.webp
+table.webp - own - https://www.instagram.com/p/Dg7OQl8jWxz/
+table-s.webp - own - https://www.instagram.com/p/Dg7OQl8jWxz/
+napoleon.webp - own - https://www.instagram.com/p/DfZSLz2jeqq/
+syrnyky.webp - own - https://www.instagram.com/p/DfR5ubJjXb5/
+tea.webp - own - https://www.instagram.com/p/DgpxiQaja2D/
+holiday.webp - own - https://www.instagram.com/p/Dg0C3izjY12/
+set-meat-s.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_UldJx-MfzXT-GnSeS.webp
+set-fish-s.webp - own - https://cdn-media.choiceqr.com/prod-eat-franko1/menu/img_KkmjL-lcrzf-wIVJu.webp
