@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фран•Ко — ресторан на Галицькій, 9 в Івано-Франківську</title>
+<meta name="description" content="Ресторан Фран•Ко: п'ять залів для святкувань, банкетне меню, страви з цінами та бокси на виніс. Вулиця Галицька, 9, Івано-Франківськ. Бронювання: 050 433 11 00.">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&family=Yeseva+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+<link rel="stylesheet" href="modules.css">
+<style>
+:root{
+  --cognac:#7d4a21;--cognac-d:#5c3414;--ink:#21150e;--white:#fff;--cloth:#f2f3f3;--line:#d8d6d5;--muted:#5d504a;--roe:#c2410c;--roe-l:#ffab7a;
+  --photo-grade:saturate(1.06) contrast(1.03) brightness(1.03);
+  --ease:cubic-bezier(.45,0,.2,1);--out:cubic-bezier(.22,1,.36,1);
+  --display:'Yeseva One',Georgia,serif;--body:'Nunito Sans',system-ui,sans-serif;
+  --roama-color-surface:#f2f3f3;--roama-color-focus:#ffab7a;--roama-color-on-media:#fff;--roama-color-on-media-text:#21150e;--roama-radius-l:4px;
+  --roama-panels-height:clamp(26rem,70svh,38rem);--roama-panels-grow:3;--roama-panels-cap:min(20rem,40vw);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font:400 17px/1.6 var(--body);color:var(--ink);background:var(--white);overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+.ph{filter:var(--photo-grade)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0}
+h2{font-size:clamp(34px,4.4vw,56px)}
+h3{font-size:clamp(21px,2vw,26px)}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--roe);outline-offset:3px}
+.dark :focus-visible,.dock :focus-visible{outline-color:var(--roe-l)}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+section{scroll-margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 26px;border-radius:2px;background:var(--cognac);color:var(--white);font:800 17px/1.2 var(--body);text-decoration:none;border:2px solid var(--cognac);transition:background-color .6s var(--ease),border-color .6s var(--ease),color .6s var(--ease)}
+.btn:hover{background:var(--cognac-d);border-color:var(--cognac-d)}
+.btn--light{background:var(--white);border-color:var(--white);color:var(--ink)}
+.btn--light:hover{background:var(--roe-l);border-color:var(--roe-l)}
+.more{font-weight:800;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:currentColor;display:inline-block;padding:10px 0;transition:color .6s var(--ease),text-decoration-color .6s var(--ease)}
+.more:hover{color:var(--roe);text-decoration-color:transparent}
+.dark .more:hover{color:var(--roe-l)}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px clamp(14px,3vw,40px);min-height:76px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:64px;height:64px}
+.brand span{font-size:14px;line-height:1.35;color:var(--muted);display:none}
+.head-r{display:flex;align-items:center;gap:22px}
+.status{font-weight:600;font-size:14px;display:flex;align-items:center;gap:8px}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#1d7a3a;flex:none}
+.status.closed::before{background:#b42318}
+.head-tel{font-weight:800;text-decoration:none;white-space:nowrap;padding:10px 0;transition:color .6s var(--ease)}
+.head-tel:hover{color:var(--roe)}
+@media(max-width:599px){.status{display:none}}
+@media(min-width:760px){.brand span{display:block}}
+
+.hero{position:relative}
+.hero__photo{width:100%;height:clamp(190px,30svh,340px);object-fit:cover;object-position:50% 58%}
+.hero__card{container-type:inline-size;background:var(--cognac);color:var(--white);padding:22px 20px 26px}
+.hero h1{font-size:clamp(44px,19cqi,124px);white-space:nowrap;line-height:1}
+.hero__what{font-family:var(--display);font-size:clamp(20px,5.2cqi,28px);line-height:1.25;margin:10px 0 14px}
+.facts{display:grid;gap:4px;margin:0 0 18px;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.4);list-style:none;font-weight:600;font-size:16px}
+.hero__act{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+.hero__card :focus-visible{outline-color:var(--white)}
+.hero__card .more:hover{color:var(--roe-l)}
+@media(min-width:900px){
+  .hero{min-height:clamp(600px,calc(100svh - 76px),860px);display:flex;align-items:flex-end;padding:0 0 clamp(20px,3vw,44px) clamp(14px,3vw,40px)}
+  .hero__photo{position:absolute;inset:0;height:100%}
+  .hero__card{--roama-overlay:badge; /* inset solid card, not a full shade */position:relative;width:min(540px,44vw);padding:36px 40px 34px;margin-bottom:56px}
+}
+
+.halls{padding:clamp(64px,9vw,120px) 0 clamp(56px,8vw,104px)}
+.halls__top{display:grid;gap:28px;margin-bottom:40px}
+.halls__top p{max-width:34em;margin-top:16px;color:var(--muted)}
+.picker{background:var(--cloth);padding:20px 22px 16px;border-radius:2px}
+.picker label{font-weight:800;display:block}
+.picker output{font:400 64px/1 var(--display);color:var(--cognac);display:block;margin:6px 0;font-variant-numeric:lining-nums}
+.picker input{width:100%;accent-color:var(--cognac);height:44px;margin:0;cursor:pointer}
+@media(min-width:900px){.halls__top{grid-template-columns:1fr 440px;align-items:end}}
+.hall-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.hall{display:grid;gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--line);align-items:center}
+.hall h3{transition:color .6s var(--ease)}
+.hall__cap{font-weight:600;color:var(--muted)}
+.hall__state{font-size:14px;font-weight:800;color:var(--roe)}
+.hall.no .hall__state,.hall.no h3{color:var(--muted)}
+.seats{display:flex;flex-wrap:wrap;gap:3px}@media(min-width:600px){.seats{gap:5px}}
+.seats i{width:clamp(8px,1.4vw,18px);height:clamp(8px,1.4vw,18px);border-radius:50%;border:2px solid var(--cognac);transform:scale(.82);transition:background-color .35s var(--ease),border-color .35s var(--ease),transform .5s var(--out);transition-delay:calc(var(--i)*14ms)}
+.seats i.on{background:var(--cognac);transform:scale(1)}
+.hall.best .seats i.on{background:var(--roe);border-color:var(--roe)}
+.hall.no .seats i{border-color:#a89e99;border-style:dashed}
+@media(min-width:900px){.hall{grid-template-columns:260px 1fr 220px}.hall__state{text-align:right}}
+.halls__foot{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px}
+.note{font-size:14px;color:var(--muted)}
+
+.dark{background:var(--ink);color:var(--white)}
+.banquet{padding:clamp(64px,9vw,112px) 0}
+.banquet__head{display:grid;gap:14px;margin-bottom:36px}
+.banquet__head p{max-width:36em;color:#e4dcd7}
+.sets{display:grid;gap:28px}
+.set{margin:0}
+.set .frame{overflow:hidden}
+.set img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
+.set:hover img{transform:scale(1.05)}
+.set figcaption{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding-top:14px;border-top:1px solid rgba(255,255,255,.35);margin-top:14px}
+.price{font-family:var(--display);white-space:nowrap}
+.set .price{font-size:26px;color:var(--roe-l)}
+@media(min-width:760px){.sets{grid-template-columns:1fr 1fr}}
+.xmas{display:grid;gap:24px;margin-top:56px;padding-top:40px;border-top:1px solid rgba(255,255,255,.2);align-items:center}
+.xmas img{width:min(300px,100%);height:auto}
+@media(min-width:760px){.xmas{grid-template-columns:300px 1fr;gap:48px}}
+
+.menu{padding:clamp(64px,9vw,120px) 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 26px}
+.tabs button{font:800 15px/1 var(--body);min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:2px;background:var(--white);color:var(--ink);cursor:pointer;transition:background-color .6s var(--ease),color .6s var(--ease)}
+.tabs button:hover{background:var(--cloth)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--white)}
+.dishes{list-style:none;margin:0;padding:0;display:grid;column-gap:64px}
+.dishes li{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:16px 0;border-bottom:1px solid var(--line);align-content:start}
+.dishes b{font-weight:800;line-height:1.35}
+.dishes small{grid-column:1;color:var(--muted);font-size:14px}
+.dishes .price{grid-column:2;grid-row:1;font-size:21px;color:var(--cognac)}
+@media(min-width:860px){.dishes{grid-template-columns:1fr 1fr}}
+.menu__foot{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:28px}
+
+.boxes{background:var(--cloth);padding:clamp(64px,9vw,112px) 0}
+.boxes h2{margin-bottom:36px}
+.box{display:grid;gap:18px;background:var(--white);margin-bottom:24px}
+.box img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.box__txt{padding:4px 22px 26px;align-self:center}
+.box .price{font-size:42px;color:var(--cognac);display:block;margin:6px 0 10px}
+.box p{color:var(--muted)}
+@media(min-width:860px){.box{grid-template-columns:7fr 5fr;gap:24px}.box:nth-of-type(2) .frame{order:2}.box__txt{padding:32px 44px}}
+
+.mood{padding:clamp(64px,9vw,112px) 0}
+.mood h2{margin-bottom:32px}
+.roama-panels img{filter:var(--photo-grade)}
+.roama-panels__title{font-family:var(--display);font-weight:400;font-size:21px}
+
+.contact{padding:clamp(64px,9vw,112px) 0 64px;background:var(--cognac);color:var(--white)}
+.contact :focus-visible{outline-color:var(--white)}
+.contact__tel{font:400 clamp(34px,9vw,64px)/1.1 var(--display);text-decoration:none;display:inline-block;margin:20px 0 24px;white-space:nowrap;transition:color .6s var(--ease)}
+.contact__tel:hover{color:var(--roe-l)}
+.grid{display:grid;gap:40px}
+.rows{margin:0;border-top:1px solid rgba(255,255,255,.4)}
+.rows div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.4)}
+.rows dt{font-weight:800}
+.rows dd{margin:0}
+.rows a{display:inline-block;text-underline-offset:4px;transition:color .6s var(--ease)}
+.rows a:hover{color:var(--roe-l)}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr;align-items:end}}
+footer{background:var(--ink);color:#d8cfc9;font-size:14px;padding:26px 0 100px;text-align:center}
+
+.dock{position:fixed;z-index:20;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);border:1px solid rgba(255,255,255,.22);border-radius:3px;width:max-content;max-width:calc(100% - 16px)}
+.dock ul{display:flex;list-style:none;margin:0;padding:0 4px}
+.dock a{position:relative;display:flex;align-items:center;min-height:48px;padding:0 clamp(8px,2.2vw,20px);color:var(--white);font:800 clamp(13px,3.6vw,15px)/1 var(--body);text-decoration:none;transition:color .6s var(--ease)}
+.dock a::after{content:"";position:absolute;left:10px;right:10px;bottom:8px;height:2px;background:var(--roe-l);transform:scaleX(0);transition:transform .6s var(--ease)}
+.dock a:hover{color:var(--roe-l)}
+.dock a:hover::after{transform:scaleX(1)}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--out),transform .7s var(--out)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:1ms!important;transition-delay:0s!important}.js .rv{opacity:1;transform:none}}
+/* no flex animation on a plain resize, only while the gallery is used */
+@media(min-width:48em){.roama-panels.is-init:not(:hover,:focus-within)>li{transition:none}}
+@media(max-width:599px){.tabs{display:grid;grid-template-columns:repeat(3,1fr)}.tabs button{padding:0 6px}.set h3{font-size:18px}.set .price{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="img/logo.png" alt="Фран•Ко, ресторан" width="130" height="130"><span>вул. Галицька, 9<br>Івано-Франківськ</span></a>
+  <div class="head-r">
+    <p class="status" id="status">Щодня до 22:00</p>
+    <a class="head-tel" href="tel:+380504331100">050 433 11 00</a>
+  </div>
+</header>
+
+<nav class="dock" aria-label="Розділи сторінки">
+  <ul>
+    <li><a href="#zaly">Зали</a></li>
+    <li><a href="#banket">Банкет</a></li>
+    <li><a href="#menu">Меню</a></li>
+    <li><a href="#boksy">Бокси</a></li>
+    <li><a href="#kontakty">Контакти</a></li>
+  </ul>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <img class="hero__photo ph" src="img/table.webp" srcset="img/table-s.webp 800w, img/table.webp 1600w" sizes="100vw" width="1600" height="2133" alt="Накритий святковий стіл: млинцеві рулетики з ікрою, теплий салат із телятиною та закуски" fetchpriority="high">
+  <div class="hero__card">
+    <h1>Фран•Ко</h1>
+    <p class="hero__what">Ресторан із залами для святкувань</p>
+    <ul class="facts">
+      <li>Галицька, 9, Івано-Франківськ</li>
+      <li>Пн–Пт 10:00–22:00 · Сб–Нд 11:00–22:00</li>
+    </ul>
+    <div class="hero__act">
+      <a class="btn btn--light" href="tel:+380504331100">Забронювати</a>
+      <a class="more" href="#zaly">Обрати залу</a>
+    </div>
+  </div>
+</section>
+
+<section class="halls" id="zaly">
+  <div class="wrap">
+    <div class="halls__top">
+      <div>
+        <h2>Скільки вас буде?</h2>
+        <p>П'ять залів, від Лаунджу на 8 гостей до залу на нульовому поверсі на 30. Посуньте повзунок і подивіться, де вистачить місць.</p>
+      </div>
+      <div class="picker">
+        <label for="guests">Кількість гостей</label>
+        <output id="out" for="guests">14</output>
+        <input type="range" id="guests" min="2" max="30" value="14">
+      </div>
+    </div>
+    <ul class="hall-list" id="halls">
+      <li class="hall" data-cap="30"><div><h3>Нульовий поверх</h3><p class="hall__cap">до 30 осіб</p></div><div class="seats" aria-hidden="true"></div><p class="hall__state"></p></li>
+      <li class="hall" data-cap="20"><div><h3>«Бізнес»</h3><p class="hall__cap">до 20 осіб</p></div><div class="seats" aria-hidden="true"></div><p class="hall__state"></p></li>
+      <li class="hall" data-cap="18"><div><h3>«Білий»</h3><p class="hall__cap">до 18 осіб</p></div><div class="seats" aria-hidden="true"></div><p class="hall__state"></p></li>
+      <li class="hall" data-cap="12"><div><h3>«Бібліотека»</h3><p class="hall__cap">до 12 осіб</p></div><div class="seats" aria-hidden="true"></div><p class="hall__state"></p></li>
+      <li class="hall" data-cap="8"><div><h3>«Лаундж»</h3><p class="hall__cap">до 8 осіб</p></div><div class="seats" aria-hidden="true"></div><p class="hall__state"></p></li>
+    </ul>
+    <div class="halls__foot">
+      <a class="btn" href="tel:+380504331100">Забронювати залу</a>
+      <p class="note">Місткість залів — за дописом ресторану в Instagram від 17.11. Вільні дати уточнюйте телефоном.</p>
+    </div>
+  </div>
+</section>
+
+<section class="banquet dark" id="banket">
+  <div class="wrap">
+    <div class="banquet__head rv">
+      <h2>Банкетне меню</h2>
+      <p>Гарячі дошки на спільний стіл: м'ясна й рибна. Є в банкетному меню і млинці «Омоньєр».</p>
+    </div>
+    <div class="sets">
+      <figure class="set rv"><div class="frame"><img class="ph" src="img/set-meat-s.webp" srcset="img/set-meat-s.webp 720w, img/set-meat.webp 1024w" sizes="(min-width:760px) 50vw, 100vw" width="1024" height="769" loading="lazy" alt="Дерев'яна дошка з шашликами, ребрами, картоплею та маринованою цибулею"></div><figcaption><h3>Гарячий м'ясний сет</h3><span class="price">2 400 ₴</span></figcaption></figure>
+      <figure class="set rv"><div class="frame"><img class="ph" src="img/set-fish-s.webp" srcset="img/set-fish-s.webp 720w, img/set-fish.webp 1024w" sizes="(min-width:760px) 50vw, 100vw" width="1024" height="769" loading="lazy" alt="Дошка з тунцем у кунжуті, креветками, рибою та овочами гриль"></div><figcaption><h3>Гарячий рибний сет</h3><span class="price">2 400 ₴</span></figcaption></figure>
+    </div>
+    <div class="xmas rv">
+      <img class="ph" src="img/holiday.webp" width="600" height="800" loading="lazy" alt="Афіша ресторану: святкові страви до Різдва та Нового року">
+      <div>
+        <h3>Святкові страви до Різдва та Нового року</h3>
+        <p style="margin:14px 0 8px">Плануєте стіл на свята? Запитайте про святкові страви телефоном.</p>
+        <a class="more" href="tel:+380504331100">050 433 11 00</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2>Кухня з цінами</h2>
+    <div class="tabs" role="tablist" aria-label="Розділи меню" id="tabs"></div>
+    <div id="panel" role="tabpanel" tabindex="0"><ul class="dishes" id="dishes">
+      <li><b>Класичний український борщ</b><small>зі свининою, куркою, телятиною або грибами · 350 г</small><span class="price">195 ₴</span></li>
+    </ul></div>
+    <div class="menu__foot">
+      <a class="btn" href="https://franko1.choiceqr.com/" rel="noopener">Усе меню та бар</a>
+      <p class="note">Вибрані страви й ціни зі сторінки ресторану на ChoiceQR; актуальні уточнюйте в закладі.</p>
+    </div>
+  </div>
+</section>
+
+<section class="boxes" id="boksy">
+  <div class="wrap">
+    <h2>Бокси на виніс</h2>
+    <article class="box rv"><div class="frame"><img class="ph" src="img/box-standard.webp" width="1024" height="769" loading="lazy" alt="Бокс із брускетами з брі, шинкою, моцарелою та помідорами"></div><div class="box__txt"><h3>Асорті брускет Standard</h3><span class="price">1 500 ₴</span><p>Брі з джемом і горіхами, салямі, копчений вугор, буко з яйцем і перцем, моцарела з песто.</p><a class="more" href="tel:+380504331100">Замовити телефоном</a></div></article>
+    <article class="box rv"><div class="frame"><img class="ph" src="img/box-deluxe.webp" width="903" height="678" loading="lazy" alt="Бокс із брускетами з лососем і креветками, сиром та виноградом"></div><div class="box__txt"><h3>Асорті брускет Deluxe</h3><span class="price">1 750 ₴</span><p>Лосось, креветки, сиров'ялена шинка з чорносливом, дорблю з грушею, куряче філе з грибами в тарталетці.</p><a class="more" href="tel:+380504331100">Замовити телефоном</a></div></article>
+  </div>
+</section>
+
+<section class="mood">
+  <div class="wrap">
+    <h2>За столиком у Фран•Ко</h2>
+    <ul class="roama-panels" data-roama-panels>
+      <li><figure><img src="img/napoleon.webp" width="1000" height="1333" loading="lazy" alt="Гість куштує наполеон, поруч чашка кави"><figcaption><span class="roama-panels__title">Наполеон і кава</span><span class="roama-panels__text">Щось солодке між справами.</span></figcaption></figure></li>
+      <li><figure><img src="img/syrnyky.webp" width="1000" height="1334" loading="lazy" alt="Сирники з цукровою пудрою, ягодами, мандарином і сметаною"><figcaption><span class="roama-panels__title">Сирники від шефа</span><span class="roama-panels__text">Зі сметаною, 350 г — 215 ₴.</span></figcaption></figure></li>
+      <li><figure><img src="img/tea.webp" width="1000" height="1334" loading="lazy" alt="Гостя з чашкою чаю за столиком із чайником і десертом"><figcaption><span class="roama-panels__title">Вечір із чаєм</span><span class="roama-panels__text">Трохи сповільнитися після насиченого дня.</span></figcaption></figure></li>
+    </ul>
+    <a class="more" href="https://www.instagram.com/franko_restaurant/" rel="noopener">Більше в Instagram</a>
+  </div>
+</section>
+
+<section class="contact" id="kontakty">
+  <div class="wrap grid">
+    <div>
+      <h2>Чекаємо на Галицькій</h2>
+      <a class="contact__tel" href="tel:+380504331100">050 433 11 00</a><br>
+      <a class="btn btn--light" href="https://www.google.com/maps/place/?q=place_id:ChIJ74j_WBPBMEcR2jjhhNHWiio" rel="noopener">Відкрити карту</a>
+    </div>
+    <dl class="rows">
+      <div><dt>Адреса</dt><dd>вул. Галицька, 9, Івано-Франківськ, 76000</dd></div>
+      <div><dt>Пн–Пт</dt><dd>10:00–22:00</dd></div>
+      <div><dt>Сб–Нд</dt><dd>11:00–22:00</dd></div>
+      <div><dt>Пошта</dt><dd><a href="mailto:fran.co@meta.ua">fran.co@meta.ua</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/franko_restaurant/" rel="noopener">@franko_restaurant</a></dd></div>
+      <div><dt>Google</dt><dd>4,2 · 433 відгуки</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Попередній концепт від Doba Digital - не опублікований сайт</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce&&window.Lenis)window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:true});
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+var halls=[].slice.call(document.querySelectorAll('.hall')),range=document.getElementById('guests'),out=document.getElementById('out');
+halls.forEach(function(h){var s=h.querySelector('.seats');for(var i=0;i<+h.dataset.cap;i++){var d=document.createElement('i');d.style.setProperty('--i',i);s.appendChild(d)}});
+function seat(){
+  var g=+range.value,best=null;out.textContent=g;
+  halls.forEach(function(h){var c=+h.dataset.cap;if(c>=g&&(!best||c<+best.dataset.cap))best=h});
+  halls.forEach(function(h){var c=+h.dataset.cap,fit=c>=g;
+    h.classList.toggle('no',!fit);h.classList.toggle('best',h===best);
+    h.querySelector('.hall__state').textContent=!fit?'Замало місць':h===best?'Найближча за місткістю':'Усі вмістяться';
+    [].forEach.call(h.querySelectorAll('.seats i'),function(d,i){d.classList.toggle('on',fit&&i<g)});
+  });
+}
+range.addEventListener('input',seat);
+var so=new IntersectionObserver(function(es){if(es[0].isIntersecting){seat();so.disconnect()}},{threshold:.2});
+so.observe(document.getElementById('halls'));
+halls.forEach(function(h){var c=+h.dataset.cap;h.querySelector('.hall__state').textContent=c>=14?'Усі вмістяться':'Замало місць';h.classList.toggle('no',c<14)});
+
+var menu={
+'Перші страви':[['Класичний український борщ','зі свинним ребром, куркою, телятиною або грибами · 350 г',195],['Карпатська грибна юшка з домашньою локшиною','білі сушені гриби · 350 г',225],['Крем-суп з селери','з карпатськими грибами та трюфельною олією · 300 г',165],['Буябес із морепродуктами','на томатній основі · 300 г',385],['Уха з сібасом та лососем','з помідорами чері · 300 г',255],['Бульйон з домашньої курочки','локшина власного приготування · 300 г',155]],
+'Закуски':[['Асорті м\'ясних локальних виробів','ошийок, балик, салямі, підчеревина · 500 г',545],['Асорті європейських сирів','з медом, горіхами й чорним шоколадом · 270 г',450],['Банош гуцульський','з бринзою та соусом з білих грибів',265],['Деруни з білими грибами','зі сметаною · 250 г',265],['Білі карпатські гриби у вершках','запечені під сиром · 180 г',295],['Креветки у білому вині','з тостами та томатною сальсою',425]],
+'М\'ясо':[['Шніцель з телятини','із хрусткою скоринкою · 200 г',350],['Класичний стейк з телятини','250 г',470],['Качина ніжка «конфі» з овочами','',425],['Пепер стейк з телятини','у пікантно-томатному соусі',495],['Медальйони з телятини «Рокфор»','з броколі, морквою та горіхами',375],['Тюфтельки з кролика','з картопляним пюре',380]],
+'Риба':[['Філе сібаса на вершково-овочевій подушці','350 г',495],['Сібас по-ельзаськи','ціла рибка з овочами під сиром · 350 г',650],['Стейк з тунця','',495],['Запечений лосось','вершки, пармезан, трюфельна паста',455],['Паелія по-корсиканськи','рис з морепродуктами · 360 г',385]],
+'Салати':[['Теплий салат з телятиною гриль','кабачок, фундук, пармезан · 210 г',305],['Салат з хрусткою качкою','соус «Буадюрс» · 180 г',425],['«Цезар» з куркою або беконом','280 г',295],['«Грецький» з фетою та оливками каламата','250 г',245],['«Капрезе»','моцарела, томати, песто · 275 г',255]],
+'Десерти':[['Шоколадний фондан','з кулькою білого морозива',195],['Штрудель яблучно-вишневий','',185],['Тірамісу','',190],['Безе «Фруктова фантазія»','',135],['Морозиво з сезонними фруктами','',175]]};
+var tabs=document.getElementById('tabs'),list=document.getElementById('dishes'),names=Object.keys(menu),btns=[];
+function show(n){
+  list.textContent='';
+  menu[names[n]].forEach(function(d){var li=document.createElement('li');[['b',d[0]],['small',d[1]],['span',d[2]+' ₴']].forEach(function(p){if(!p[1])return;var e=document.createElement(p[0]);e.textContent=p[1];if(p[0]==='span')e.className='price';li.appendChild(e)});list.appendChild(li)});
+  btns.forEach(function(b,i){b.setAttribute('aria-selected',i===n);b.tabIndex=i===n?0:-1});
+  document.getElementById('panel').setAttribute('aria-labelledby','tab'+n);
+  if(window.lenis)window.lenis.resize();
+}
+names.forEach(function(name,i){var b=document.createElement('button');b.type='button';b.id='tab'+i;b.setAttribute('role','tab');b.setAttribute('aria-controls','panel');b.textContent=name;b.onclick=function(){show(i)};
+  b.onkeydown=function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=(i+k+names.length)%names.length;show(n);btns[n].focus()}};
+  btns.push(b);tabs.appendChild(b)});
+show(0);
+
+try{
+  var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+  var open=(p.weekday==='Sat'||p.weekday==='Sun')?11:10,t=+p.hour+p.minute/60,s=document.getElementById('status');
+  if(t>=open&&t<22)s.textContent='Зараз відчинено, до 22:00';else{s.textContent='Зараз зачинено';s.classList.add('closed')}
+}catch(e){}
+})();
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
