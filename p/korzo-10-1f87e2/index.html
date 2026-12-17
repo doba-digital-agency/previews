@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корзо 10 — паб крафтового пива й кухня в центрі Ужгорода</title>
+<meta name="description" content="Паб «Корзо 10»: 16 видів крафтового пива та кухня на вулиці Корзо, 10 в Ужгороді. Щодня 10:00–01:00. Бронювання столика й доставка за телефоном 095 570 0438.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23c22a17'/%3E%3Crect x='5' y='5' width='54' height='54' rx='4' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3E10%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=Roboto+Slab:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="js/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="modules.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"Корзо 10","telephone":"+380955700438","email":"korzo10uz@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вулиця Корзо, 10","addressLocality":"Ужгород","postalCode":"88000","addressCountry":"UA"},"openingHours":"Mo-Su 10:00-01:00","hasMenu":"https://menu.ps.me/28ec8p6B9dA","sameAs":["https://www.instagram.com/korzo10/"]}</script>
+<style>
+:root{
+  --ink:#141416;--red:#c22a17;--red-d:#9d1f10;--paper:#f1f3f5;--white:#fff;--amber:#f3a91f;--muted:#4a4c54;--line:#141416;
+  --display:'Roboto Slab',Georgia,serif;--body:'IBM Plex Sans',system-ui,sans-serif;
+  --hov:.6s cubic-bezier(.45,0,.2,1);--grade:saturate(1.06) contrast(1.04) brightness(1.02);
+  --pad:clamp(16px,4vw,56px);
+  --roama-color-surface:#fff;--roama-color-text:#141416;--roama-color-on-media:#fff;--roama-color-on-media-text:#141416;--roama-color-focus:#f3a91f;--roama-radius-l:4px;
+  --roama-font-body:'IBM Plex Sans',system-ui,sans-serif;--roama-panels-height:clamp(26rem,70svh,40rem);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font-family:var(--body);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.08}
+h2{font-size:clamp(32px,4.6vw,60px);font-weight:900;text-wrap:balance}
+h3{font-size:clamp(20px,1.8vw,24px);font-weight:800}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;z-index:99;background:#fff;padding:10px}
+
+/* header: a row of cells */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:stretch;background:var(--white);border-bottom:2px solid var(--line);min-height:64px}
+.brand{display:flex;align-items:center;gap:8px;padding:0 var(--pad);background:var(--ink);color:#fff;text-decoration:none;font:900 21px/1 var(--display);text-transform:uppercase;white-space:nowrap}
+.brand b{color:#fff;background:var(--red);padding:4px 6px}
+.nav{display:flex;flex:1}
+.nav a,.status{display:flex;align-items:center;padding:0 clamp(12px,1.8vw,30px);border-right:2px solid var(--line);text-decoration:none;font-weight:500;white-space:nowrap}
+.nav a{transition:background-color var(--hov)}
+.nav a::after{content:none}
+.nav a span{position:relative}
+.nav a span::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform var(--hov)}
+.nav a:hover{background-color:var(--paper)}
+.nav a:hover span::after{transform:scaleX(1)}
+.status{margin-left:auto;border-right:0;border-left:2px solid var(--line);gap:8px;font-size:15px}
+.status i{width:10px;height:10px;border-radius:50%;background:#16833f;flex:none}
+.status.is-closed i{background:var(--red)}
+.call{display:flex;align-items:center;padding:0 var(--pad);background:var(--red);color:#fff;text-decoration:none;font-weight:700;white-space:nowrap;transition:background-color var(--hov)}
+.call:hover{background:var(--red-d)}
+.burger{display:none;margin-left:auto;border:0;border-right:2px solid var(--line);background:#fff;padding:0 16px;font:700 15px var(--body);color:var(--ink);cursor:pointer}
+.drawer{position:fixed;z-index:19;left:0;right:0;top:64px;background:#fff;border-bottom:2px solid var(--line);display:grid}
+.drawer a{padding:16px var(--pad);border-top:1px solid #cfd1d6;font:800 22px var(--display);text-decoration:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 28px;border:2px solid var(--ink);border-radius:3px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;text-align:center;transition:background-color var(--hov),color var(--hov),border-color var(--hov)}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn--ghost{background:transparent;color:var(--ink)}
+.btn--ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.quiet{font-weight:500;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--red);transition:color var(--hov),text-decoration-color var(--hov)}
+.quiet:hover{color:var(--red);text-decoration-color:var(--ink)}
+
+/* hero: the house-number sign */
+.hero{padding:clamp(12px,2vw,28px) var(--pad) clamp(40px,6vw,88px)}
+.plate{container-type:inline-size;background:var(--red);color:#fff;border-radius:10px;padding:clamp(7px,.9vw,12px)}
+.plate__in{border:3px solid #fff;border-radius:5px;padding:clamp(14px,2.2vw,30px) 12px;text-align:center}
+.plate__top,.plate__bot{font-weight:500;font-size:clamp(14px,1.7cqi,21px)}
+.plate h1{font-size:clamp(40px,14.6cqi,230px);font-weight:900;text-transform:uppercase;white-space:nowrap;line-height:1.05}
+.hero__row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,3vw,48px);margin-top:clamp(16px,2.2vw,32px)}
+.hero__info{display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.lead{font:800 clamp(23px,2.5vw,36px)/1.22 var(--display)}
+.facts{list-style:none;border-top:2px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid #b9bcc3}
+.facts span{color:var(--muted)}
+.facts b{text-align:right;font-weight:700}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.shot{overflow:hidden;border-radius:4px;background:#222}
+.shot img{width:100%;height:100%;object-fit:cover;filter:var(--grade)}
+.hero__photo{min-height:360px;position:relative}
+.hero__photo img{position:absolute;inset:0;object-position:50% 22%}
+
+/* beer: 16 taps */
+.beer{background:var(--ink);color:#fff;padding:clamp(56px,8vw,120px) var(--pad)}
+.wrap{max-width:1320px;margin:0 auto}
+.beer__grid{display:grid;grid-template-columns:7fr 4fr;gap:clamp(28px,5vw,80px);align-items:center}
+.beer p{color:#d5d6da;max-width:52ch;margin-top:18px}
+.taps{list-style:none;display:grid;grid-template-columns:repeat(16,1fr);gap:clamp(4px,.7vw,10px);margin-top:44px}
+.taps li{text-align:center;font:800 13px var(--display);color:#d5d6da}
+.glass{display:block;position:relative;height:clamp(96px,13vw,176px);border:2px solid #fff;border-top:0;border-radius:0 0 8px 8px;margin-bottom:8px;overflow:hidden}
+.glass::before{content:"";position:absolute;left:0;right:0;bottom:0;height:86%;background:linear-gradient(to bottom,#fff 0 13%,var(--amber) 13%);transform-origin:bottom;transition:transform .6s cubic-bezier(.22,1,.36,1) calc(var(--i)*70ms)}
+.js .taps:not(.in) .glass::before{transform:scaleY(0)}
+.beer__photo{aspect-ratio:3/4}
+.beer__photo img{object-position:50% 45%}
+
+/* kitchen */
+.kitchen{padding:clamp(56px,8vw,120px) var(--pad);background:var(--white)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 40px;margin-bottom:36px}
+.head p{max-width:46ch;color:var(--muted);margin-top:12px}
+.roama-panels .crop{display:block;position:relative;overflow:hidden;aspect-ratio:5/4;height:100%}
+.roama-panels.is-init .crop{aspect-ratio:auto}
+.roama-panels .crop img{width:100%;height:100%;object-fit:cover;filter:var(--grade)}
+.roama-panels>li,.roama-panels.is-init>li{flex-grow:1}
+.roama-panels.is-init>li.is-active{flex-grow:5}
+.roama-panels__title{font-family:var(--display);font-size:20px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:0 clamp(20px,3vw,40px);margin-top:56px}
+.cats h3{padding:14px 0 10px;border-top:4px solid var(--ink)}
+.cats ul{list-style:none}
+.cats li{padding:7px 0;border-bottom:1px solid #d5d7dc}
+
+/* holiday box */
+.box{background:var(--amber);display:grid;grid-template-columns:5fr 7fr}
+.box__photo{position:relative;min-height:520px;border-radius:0}
+.box__photo img{position:absolute;inset:0;object-position:50% 60%}
+.box__text{padding:clamp(48px,7vw,112px) var(--pad);align-self:center;max-width:820px}
+.box__text>p{margin-top:16px;max-width:52ch}
+.nums{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px clamp(20px,4vw,56px);list-style:none;margin:30px 0;border-block:2px solid var(--ink);padding:18px 0}
+.nums b{display:block;font:900 clamp(34px,4vw,56px)/1.05 var(--display)}
+.box .actions .btn:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
+.box .quiet:hover{color:var(--ink)}
+
+/* visit */
+.visit{padding:clamp(56px,8vw,120px) var(--pad)}
+.visit__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px)}
+.tel{display:inline-block;margin:24px 0 20px;font:900 clamp(32px,5vw,64px)/1.1 var(--display);text-decoration:none;white-space:nowrap;transition:color var(--hov)}
+.tel:hover{color:var(--red)}
+.map{background:var(--white);border:2px solid var(--ink);border-radius:4px;min-height:340px;display:flex;flex-direction:column}
+.map iframe{flex:1;width:100%;border:0;min-height:340px}
+.map__ask{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px;padding:clamp(20px,4vw,48px)}
+.map__ask button{cursor:pointer;font:700 17px var(--body)}
+.foot{background:var(--ink);color:#fff;padding:32px var(--pad);display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:space-between;font-size:15px}
+.foot a{transition:color var(--hov)}
+.foot a:hover{color:var(--amber)}
+
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .5s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .status{display:none}
+  .call{margin-left:auto}
+  .cats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .nav{display:none}
+  .burger{display:block}
+  .call{margin-left:0;padding:0 14px}
+  .brand{padding:0 10px;font-size:17px;gap:5px}
+  .burger{padding:0 10px}
+  .call{padding:0 10px;font-size:15px}
+  .hero__row,.beer__grid,.visit__grid,.box{grid-template-columns:1fr}
+  .hero__photo{min-height:0;aspect-ratio:4/3}
+  .beer__photo{aspect-ratio:4/3}
+  .beer__photo img{object-position:50% 36%}
+  .box__photo{min-height:0;aspect-ratio:4/5;max-height:640px;width:100%}
+  .taps{grid-template-columns:repeat(8,1fr);row-gap:18px}
+  .glass{height:88px}
+}
+@media (max-width:520px){
+  .cats{grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  .facts li{padding:6px 0;font-size:15px}
+  .hero__info{gap:14px}
+  .nums{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:1ms!important;transition-delay:0ms!important}
+  .js .rv{opacity:1;transform:none}
+  .js .taps:not(.in) .glass::before{transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="top">
+  <a class="brand" href="#main" aria-label="Корзо 10, на початок">Корзо <b>10</b></a>
+  <nav class="nav" aria-label="Розділи">
+    <a href="#beer"><span>Пиво</span></a>
+    <a href="#kitchen"><span>Кухня</span></a>
+    <a href="#box"><span>Святвечір</span></a>
+    <a href="#visit"><span>Як знайти</span></a>
+  </nav>
+  <p class="status" data-status><i aria-hidden="true"></i><span>Щодня 10:00–01:00</span></p>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="drawer">Розділи</button>
+  <a class="call" href="tel:+380955700438">Подзвонити</a>
+</header>
+<nav class="drawer" id="drawer" aria-label="Розділи сайту" hidden>
+  <a href="#beer">Пиво</a><a href="#kitchen">Кухня</a><a href="#box">Святвечір</a><a href="#visit">Як знайти</a>
+</nav>
+
+<main id="main">
+<section class="hero" aria-label="Паб Корзо 10">
+  <div class="plate">
+    <div class="plate__in">
+      <p class="plate__top">Паб крафтового пива · вулиця</p>
+      <h1>Корзо 10</h1>
+      <p class="plate__bot">Ужгород, центр міста</p>
+    </div>
+  </div>
+  <div class="hero__row">
+    <div class="hero__info">
+      <p class="lead">16 видів крафтового пива та своя кухня просто на Корзо</p>
+      <ul class="facts">
+        <li><span>Адреса</span><b>вул. Корзо, 10</b></li>
+        <li><span>Щодня</span><b>10:00–01:00</b></li>
+        <li><span>Телефон</span><b>095 570 0438</b></li>
+      </ul>
+      <div class="actions">
+        <a class="btn" href="tel:+380955700438">Забронювати столик</a>
+        <a class="quiet" href="https://menu.ps.me/28ec8p6B9dA" target="_blank" rel="noopener">Відкрити меню</a>
+      </div>
+    </div>
+    <figure class="shot hero__photo">
+      <img src="img/terrace.webp" width="1200" height="1300" alt="Двір пабу восени: виноградне листя та гірлянда лампочок над столиками" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="beer" id="beer">
+  <div class="wrap">
+    <div class="beer__grid">
+      <div>
+        <h2>16 видів крафту. Почніть з дегустації</h2>
+        <p>Паб крафтового пива в самому центрі Ужгорода. Запитайте на барі, що цікавого є сьогодні, і оберіть свій келих.</p>
+        <ul class="taps" aria-label="16 видів крафтового пива">
+          <li style="--i:0"><span class="glass"></span>1</li><li style="--i:1"><span class="glass"></span>2</li><li style="--i:2"><span class="glass"></span>3</li><li style="--i:3"><span class="glass"></span>4</li>
+          <li style="--i:4"><span class="glass"></span>5</li><li style="--i:5"><span class="glass"></span>6</li><li style="--i:6"><span class="glass"></span>7</li><li style="--i:7"><span class="glass"></span>8</li>
+          <li style="--i:8"><span class="glass"></span>9</li><li style="--i:9"><span class="glass"></span>10</li><li style="--i:10"><span class="glass"></span>11</li><li style="--i:11"><span class="glass"></span>12</li>
+          <li style="--i:12"><span class="glass"></span>13</li><li style="--i:13"><span class="glass"></span>14</li><li style="--i:14"><span class="glass"></span>15</li><li style="--i:15"><span class="glass"></span>16</li>
+        </ul>
+      </div>
+      <figure class="shot beer__photo rv">
+        <img src="img/flight.webp" width="900" height="1200" loading="lazy" alt="Гості з дегустаційною дошкою пива біля входу в паб">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="kitchen" id="kitchen">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Кухня до пива і не тільки</h2>
+        <p>Від закусок і страв з хосперу до десертів. Ціни та повний склад — в онлайн-меню.</p>
+      </div>
+      <a class="btn btn--ghost" href="https://menu.ps.me/28ec8p6B9dA" target="_blank" rel="noopener">Повне меню з цінами</a>
+    </div>
+    <ul class="roama-panels" data-roama-panels>
+      <li><figure><span class="crop"><img src="img/seasonal.webp" width="1100" height="770" loading="lazy" alt="Тарілки зі стравами сезонного меню на дерев’яному столі"></span><figcaption><p class="roama-panels__title">Сезонне меню</p><p class="roama-panels__text">Окремий розділ меню, що змінюється разом із сезоном.</p></figcaption></figure></li>
+      <li><figure><span class="crop"><img src="img/salad.webp" width="1100" height="775" loading="lazy" alt="Теплий салат з баклажаном, томатами та сирними кульками"></span><figcaption><p class="roama-panels__title">Теплий салат з баклажаном</p><p class="roama-panels__text">Баклажан, томати, зелень і сирні кульки в кунжуті.</p></figcaption></figure></li>
+      <li><figure><span class="crop"><img src="img/noodles.webp" width="1100" height="833" loading="lazy" alt="Фунчоза з креветками, овочами та кунжутом"></span><figcaption><p class="roama-panels__title">Фунчоза з креветками</p><p class="roama-panels__text">З овочами, зеленою цибулею та кунжутом.</p></figcaption></figure></li>
+    </ul>
+    <div class="cats">
+      <div class="rv"><h3>До пива</h3><ul><li>Закуски до пива</li><li>Холодні закуски</li><li>Гарячі закуски</li><li>Стартери</li><li>Смажена рибка</li></ul></div>
+      <div class="rv"><h3>Ситно</h3><ul><li>Страви з хосперу</li><li>Основні страви</li><li>Лаваш і бургер</li><li>Паста</li><li>Перші страви</li></ul></div>
+      <div class="rv"><h3>Для всіх</h3><ul><li>Страви для компанії</li><li>Салати та гарнір</li><li>Дитяче меню</li><li>Десерти та випічка</li><li>Сезонне меню</li></ul></div>
+      <div class="rv"><h3>Напої</h3><ul><li>Пиво та вино</li><li>Коктейлі</li><li>Фруктові домашні напої</li><li>Гарячі напої</li><li>Холодні напої</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="box" id="box">
+  <figure class="shot box__photo">
+    <img src="img/box.webp" width="1100" height="1467" loading="lazy" alt="Працівник пабу з рибою та випічкою біля святкового столу й ялинки">
+  </figure>
+  <div class="box__text">
+    <h2>Святковий бокс на Святвечір</h2>
+    <p>12 традиційних пісних страв, готових до сервірування. Замовлення приймаємо до 22 грудня включно.</p>
+    <ul class="nums">
+      <li><b>12</b>страв</li>
+      <li><b>5,8</b>кілограма</li>
+      <li><b>1 л</b>узвару в подарунок</li>
+    </ul>
+    <p>Також у подарунок — корачунь та кнедлик.</p>
+    <div class="actions" style="margin-top:28px">
+      <a class="btn" href="tel:+380955700438">Замовити бокс телефоном</a>
+      <a class="quiet" href="https://www.instagram.com/p/DgrmBukiPn8/" target="_blank" rel="noopener">Допис про бокс в Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit__grid">
+    <div class="rv">
+      <h2>Столик або доставка&nbsp;— одним дзвінком</h2>
+      <a class="tel" href="tel:+380955700438">095 570 0438</a>
+      <ul class="facts">
+        <li><span>Адреса</span><b>вулиця Корзо, 10, Ужгород, 88000</b></li>
+        <li><span>Години</span><b>щодня 10:00–01:00</b></li>
+        <li><span>Пошта</span><b><a class="quiet" href="mailto:korzo10uz@gmail.com">korzo10uz@gmail.com</a></b></li>
+        <li><span>Instagram</span><b><a class="quiet" href="https://www.instagram.com/korzo10/" target="_blank" rel="noopener">@korzo10</a></b></li>
+      </ul>
+    </div>
+    <div class="map" data-map>
+      <div class="map__ask">
+        <h3>Ми на Корзо, 10</h3>
+        <p>Карта Google завантажиться лише після натискання.</p>
+        <button class="btn" type="button">Показати карту</button>
+        <a class="quiet" href="https://www.google.com/maps/place/?q=place_id:ChIJOa_iT7EZOUcRoghQBxhpVgI" target="_blank" rel="noopener">Відкрити в Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <p>Корзо 10 · вулиця Корзо, 10, Ужгород · <a href="tel:+380955700438">095 570 0438</a></p>
+  <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+</footer>
+
+<script src="js/vendor/lenis/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) document.querySelector('[data-roama-panels]').removeAttribute('data-roama-panels');
+  if(!reduce && window.Lenis) window.lenis = new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-66}});
+
+  var b=document.querySelector('.burger'), d=document.getElementById('drawer');
+  function setMenu(o){d.hidden=!o;b.setAttribute('aria-expanded',o);if(window.lenis)window.lenis[o?'stop':'start']();}
+  b.addEventListener('click',function(){setMenu(d.hidden)});
+  d.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)},true);
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hidden){setMenu(false);b.focus()}});
+  matchMedia('(min-width:861px)').addEventListener('change',function(e){if(e.matches&&!d.hidden)setMenu(false)});
+
+  var s=document.querySelector('[data-status]');
+  var h=Number(new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:'Europe/Kyiv'}).format(new Date()));
+  var open=h>=10||h<1;
+  s.classList.toggle('is-closed',!open);
+  s.querySelector('span').textContent=open?'Відчинено до 01:00':'Відчинимо о 10:00';
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+  document.querySelectorAll('.rv,.taps').forEach(function(el){io.observe(el)});
+
+  var m=document.querySelector('[data-map]');
+  m.querySelector('button').addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.title='Карта: вулиця Корзо, 10, Ужгород';
+    f.src='https://www.google.com/maps?q=%D0%9A%D0%BE%D1%80%D0%B7%D0%BE+10,+%D0%A3%D0%B6%D0%B3%D0%BE%D1%80%D0%BE%D0%B4&output=embed';
+    m.replaceChildren(f);
+  });
+})();
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
