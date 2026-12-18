@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maemo Prostir — кав'ярня й зали для подій у Дніпрі</title>
+<meta name="description" content="Кав'ярня Maemo Prostir і три зали для подій: основний зал, інстазал, кінозал. Щодня 08:00–20:00. Залиште запит на оренду залу, а до того — подивіться меню сніданків.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311161a'/%3E%3Cpath d='M12 48V16h8l12 17 12-17h8v32h-8V31L32 48 20 31v17z' fill='%237dad6b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Inter+Tight:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Maemo Prostir","url":"https://maemo-prostir.choiceqr.com","telephone":"+380675588770","email":"maemo.prostir@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вул. Сергія Єфремова, 22","addressLocality":"Дніпро","postalCode":"49000","addressCountry":"UA"},"openingHours":"Mo-Su 08:00-20:00","sameAs":["https://www.instagram.com/maemo.prostir/"]}
+</script>
+<style>
+:root{
+  --ink:#11161a; --ink2:#1b2227; --sage:#7dad6b; --sage-d:#3b6a2c; --sage-l:#dcebd5;
+  --white:#fff; --cloud:#f2f5f3; --muted:#4b5750; --line:#cfd8d2;
+  --grade:saturate(.92) contrast(1.02);
+  --ease-hover:cubic-bezier(.45,0,.2,1); --dur:.6s;
+  --pad:clamp(20px,5vw,72px);
+  --display:'Unbounded','Arial Black',sans-serif; --text:'Inter Tight',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:76px}
+body{font:400 17px/1.6 var(--text);color:var(--ink);background:var(--cloud);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;transition:none}
+.on-dark :focus-visible,.hero :focus-visible{outline-color:var(--white)}
+.hero .btn:focus-visible{outline-color:var(--ink)}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin-inline:auto}
+.kicker{font:600 13px/1.3 var(--text);letter-spacing:.08em;text-transform:uppercase}
+h2{font:700 clamp(26px,4.2vw,48px)/1.1 var(--display);letter-spacing:-.01em}
+h3{font:700 clamp(18px,2vw,24px)/1.2 var(--display)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:14px 24px;border:2px solid var(--ink);background:var(--ink);color:var(--white);font:600 16px/1.2 var(--text);text-decoration:none;border-radius:4px;cursor:pointer;transition:background-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover),border-color var(--dur) var(--ease-hover)}
+.btn svg{transition:transform var(--dur) var(--ease-hover)}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn:hover svg{transform:translateX(5px)}
+.btn--sage{background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.btn--sage:hover{background:transparent;color:var(--sage)}
+.link{display:inline-block;position:relative;font-weight:600;text-decoration:none;padding-block:4px}
+.link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(.25);transform-origin:left;transition:transform var(--dur) var(--ease-hover)}
+.link:hover::after{transform:scaleX(1)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--white)}
+.top__in{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto}
+.logo b{font:700 22px/1 var(--display)}
+.logo span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.status{display:flex;align-items:center;gap:8px;font-size:14px;color:#cfd8d2}
+.status i{width:9px;height:9px;border-radius:50%;background:#8a948e;flex:none}
+.status[data-open="1"] i{background:var(--sage)}
+.top .btn{min-height:44px;padding:10px 18px;font-size:15px;background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.top .btn:hover{background:transparent;color:var(--sage)}
+.burger{min-height:44px;padding:0 16px;border:2px solid #3a444a;background:transparent;color:var(--white);font:600 15px var(--text);border-radius:4px;cursor:pointer;transition:border-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover)}
+.burger:hover{border-color:var(--sage);color:var(--sage)}
+.menu{position:absolute;left:0;right:0;top:100%;background:var(--ink2);border-top:1px solid #2c363c;padding:24px var(--pad) 36px;max-height:calc(100vh - 68px);overflow:auto}
+.menu ul{list-style:none;padding:0;max-width:1440px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+.menu li{border-bottom:1px solid #2c363c}
+.menu a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;font:500 clamp(20px,3vw,32px)/1.2 var(--display);text-decoration:none;color:var(--white);transition:color var(--dur) var(--ease-hover),padding var(--dur) var(--ease-hover)}
+.menu a:hover{color:var(--sage);padding-left:12px}
+.menu a:focus-visible{outline-color:var(--white)}
+
+/* hero */
+.hero{background:var(--sage);padding-block:clamp(28px,5vw,64px) 0;container-type:inline-size}
+.hero .wrap{container-type:inline-size}
+.hero .kicker{display:flex;gap:14px;align-items:center;margin-bottom:clamp(14px,2vw,28px)}
+.hero .kicker::before{content:"";width:48px;height:2px;background:var(--ink)}
+.hero h1{font:700 clamp(22px,10cqi,200px)/1 var(--display);letter-spacing:-.035em;white-space:nowrap}
+.hero__grid{display:grid;grid-template-columns:5fr 4fr;gap:clamp(24px,5vw,80px);padding-block:clamp(28px,4vw,56px) clamp(32px,5vw,72px);align-items:end}
+.hero__lead{font:500 clamp(20px,2.4vw,30px)/1.3 var(--text);max-width:22em}
+.facts{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.facts li{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(17,22,26,.35);font-size:17px}
+.facts b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding-top:4px}
+.facts a{text-decoration:none}
+.hero__act{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:28px}
+.hero .btn:hover{color:var(--ink)}
+.hero .btn{box-shadow:none}
+.ruler{background:var(--ink);color:var(--white);padding-block:22px 18px}
+.ruler__bar{position:relative;height:14px;background:#2c363c;border-radius:2px;overflow:visible}
+.ruler__fill{position:absolute;inset:0;background:var(--sage);transform-origin:left;transform:scaleX(0);border-radius:2px;animation:draw 1.8s .3s cubic-bezier(.22,1,.36,1) forwards}
+.ruler__now{position:absolute;top:-8px;width:3px;height:30px;background:var(--white);transform:translateX(-1.5px);display:none}
+.ruler__now::after{content:"зараз";position:absolute;top:34px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.06em;white-space:nowrap}
+.ruler__ticks{display:flex;justify-content:space-between;margin-top:12px;font:500 13px var(--text);letter-spacing:.04em;color:#cfd8d2}
+.ruler__lbl{display:flex;justify-content:space-between;gap:16px;margin-bottom:16px;font-size:15px;color:#cfd8d2}
+.ruler__lbl strong{color:var(--white);font-weight:600}
+@keyframes draw{to{transform:scaleX(1)}}
+
+/* halls */
+.sec{padding-block:clamp(56px,9vw,128px)}
+.sec__head{display:grid;grid-template-columns:5fr 7fr;gap:24px 60px;margin-bottom:clamp(28px,4vw,56px);align-items:end}
+.sec__head p{color:var(--muted);max-width:34em}
+.halls{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.hall{display:grid;grid-template-columns:70px 1fr auto;gap:24px;align-items:center;padding:clamp(20px,3vw,36px) 16px;border-bottom:2px solid var(--ink);margin-inline:-16px;background:transparent;color:var(--ink);transition:background-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover)}
+.hall:hover,.hall:focus-within{background:var(--ink);color:var(--white)}
+.hall__n{font:500 16px var(--display);color:var(--sage-d);transition:color var(--dur) var(--ease-hover)}
+.hall:hover .hall__n,.hall:focus-within .hall__n{color:var(--sage)}
+.hall h3{font-size:clamp(28px,5.2vw,72px);letter-spacing:-.03em;line-height:1.02;transition:transform var(--dur) var(--ease-hover)}
+.hall:hover h3{transform:translateX(14px)}
+.hall p{margin-top:8px;max-width:34em;color:var(--muted);transition:color var(--dur) var(--ease-hover)}
+.hall:hover p,.hall:focus-within p{color:#cfd8d2}
+.hall .btn{background:transparent;color:inherit;border-color:currentColor;min-height:48px}
+.hall .btn:hover{background:var(--sage);border-color:var(--sage);color:var(--ink)}
+.hall:hover .btn{color:var(--white)}
+.hall:hover .btn:hover{color:var(--ink)}
+.hall:focus-within :focus-visible{outline-color:var(--white)}
+
+/* formats */
+.formats{background:var(--ink);color:var(--white)}
+.formats__grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:start}
+.fmt{list-style:none;padding:0;counter-reset:f}
+.fmt li{counter-increment:f;display:flex;align-items:baseline;gap:20px;padding:clamp(14px,2vw,24px) 0;border-bottom:1px solid #35404a;font:700 clamp(28px,5vw,64px)/1.05 var(--display);letter-spacing:-.03em;color:var(--white);transition:color var(--dur) var(--ease-hover),padding var(--dur) var(--ease-hover)}
+.fmt li::before{content:"0" counter(f);font:500 15px var(--text);color:var(--sage);letter-spacing:.05em;flex:none}
+.fmt li:hover{color:var(--sage);padding-left:14px}
+.formats blockquote{border-left:4px solid var(--sage);padding-left:22px;font:500 clamp(20px,2.2vw,28px)/1.35 var(--text)}
+.formats cite{display:block;margin-top:16px;font-style:normal;font-size:15px;color:#cfd8d2}
+.formats cite a{color:var(--sage)}
+
+/* menu */
+.menu-sec{background:var(--white)}
+.menu-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px)}
+.idx{list-style:none;padding:0;columns:2;column-gap:32px;margin-block:28px}
+.idx li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line);font-weight:500}
+.prices{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.prices li{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.prices li span:first-child{font-weight:600}
+.prices li small{color:var(--muted);font-size:14px}
+.prices li::after{content:"";order:1;flex:1;border-bottom:2px dotted #9aa59e;transform:translateY(-4px)}
+.prices li span:last-child{order:2;font:700 18px var(--display);white-space:nowrap}
+.note{margin-top:14px;font-size:14px;color:var(--muted)}
+
+/* form */
+.form-sec{background:var(--sage-l)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f--w{grid-column:1/-1}
+label,.lbl{font-weight:600;font-size:15px}
+input,select,textarea{font:400 17px var(--text);padding:13px 14px;min-height:50px;border:2px solid var(--ink);border-radius:4px;background:var(--white);color:var(--ink);width:100%;transition:background-color var(--dur) var(--ease-hover)}
+input:hover,select:hover,textarea:hover{background:#f7faf6}
+textarea{min-height:120px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sage-d);outline-offset:2px}
+.f[data-err] input,.f[data-err] select{border-color:#b3261e}
+.err{color:#b3261e;font-size:14px;min-height:0}
+.consent{display:flex;gap:12px;align-items:flex-start;font-weight:400}
+.consent input{width:22px;min-height:22px;height:22px;margin-top:3px;accent-color:var(--ink);flex:none}
+.form-msg{grid-column:1/-1;font-weight:500}
+.form-msg[data-ok]{background:var(--white);border-left:4px solid var(--sage-d);padding:14px 18px}
+
+/* contacts */
+.contacts{background:var(--ink);color:var(--white)}
+.contacts__grid{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:start}
+.phone{display:inline-block;font:700 clamp(28px,5.4vw,64px)/1.05 var(--display);letter-spacing:-.03em;text-decoration:none;color:var(--sage);margin-block:20px 28px;transition:color var(--dur) var(--ease-hover)}
+.phone:hover{color:var(--white)}
+.rule{list-style:none;padding:0;border-top:2px solid var(--sage)}
+.rule li{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #35404a}
+.rule b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);padding-top:4px}
+.rule a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#59656c;transition:text-decoration-color var(--dur) var(--ease-hover)}
+.rule a:hover{text-decoration-color:var(--sage)}
+.pet{margin:0;max-width:340px}
+.pet img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:var(--grade);border-radius:4px}
+.pet figcaption{font-size:14px;color:#cfd8d2;margin-top:10px}
+footer{background:#0a0e11;color:#aab5ae;font-size:14px;padding-block:22px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero__grid,.sec__head,.formats__grid,.menu-grid,.contacts__grid{grid-template-columns:1fr}
+  .status{display:none}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .menu ul{grid-template-columns:1fr}
+  .top .btn{padding:8px 12px;font-size:14px}
+  .top .btn .long{display:none}
+  .logo span{display:none}
+  .hall{grid-template-columns:1fr;gap:14px;margin-inline:0;padding-inline:0}
+  .hall .btn{justify-self:start}
+  .hall:hover{padding-inline:12px}
+  .hall__n{display:none}
+  form{grid-template-columns:1fr}
+  .idx{columns:1}
+  .facts li,.rule li{grid-template-columns:78px 1fr}
+  .rule li{grid-template-columns:96px 1fr}
+  .ruler__ticks span:nth-child(even){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .ruler__fill{animation:none;transform:none}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01s!important}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top"><b>Maemo</b><span>простір</span></a>
+    <div class="status" id="status" aria-live="polite"><i></i><span>Щодня 08:00–20:00</span></div>
+    <a class="btn" href="#request"><span><span class="long">Залишити запит на зал</span><span class="short" hidden>Запит</span></span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Меню</button>
+  </div>
+  <nav class="menu" id="menu" aria-label="Розділи сайту" data-lenis-prevent hidden>
+    <ul>
+      <li><a href="#halls">Зали <span aria-hidden="true">→</span></a></li>
+      <li><a href="#formats">Формати заходів <span aria-hidden="true">→</span></a></li>
+      <li><a href="#menu">Сніданки й меню <span aria-hidden="true">→</span></a></li>
+      <li><a href="#request">Запит на оренду <span aria-hidden="true">→</span></a></li>
+      <li><a href="#contacts">Адреса й контакти <span aria-hidden="true">→</span></a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Кав'ярня й зали для подій · Дніпро</p>
+    <h1>Maemo Prostir</h1>
+    <div class="hero__grid">
+      <p class="hero__lead">Кав'ярня, де можна почати день зі сніданку, і три зали — основний зал, інстазал, кінозал — для ваших подій.</p>
+      <div>
+        <ul class="facts">
+          <li><b>Де</b><span>вул. Сергія Єфремова, 22, Дніпро</span></li>
+          <li><b>Коли</b><span>Щодня 08:00–20:00</span></li>
+        </ul>
+        <div class="hero__act">
+          <a class="btn" href="#request">Залишити запит на зал
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link" href="https://maemo-prostir.choiceqr.com" target="_blank" rel="noopener">Поточне меню</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ruler on-dark">
+    <div class="wrap">
+      <div class="ruler__lbl"><span>Кав'ярня щодня</span><strong id="rulerTxt">08:00 — 20:00</strong></div>
+      <div class="ruler__bar" role="img" aria-label="Години роботи щодня з 08:00 до 20:00"><div class="ruler__fill"></div><div class="ruler__now" id="now"></div></div>
+      <div class="ruler__ticks" aria-hidden="true"><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="halls">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2>Три зали<br>під ваш захід</h2>
+      <p>Основна зала Maemo — простір, який легко адаптується під різні формати. Оберіть зал і залиште запит: ми відповімо щодо дати.</p>
+    </div>
+    <ol class="halls">
+      <li class="hall"><span class="hall__n">01</span><div><h3>Основний зал</h3><p>Місце, де святкують, навчаються та народжуються нові ідеї.</p></div><a class="btn" href="#request" data-hall="Основний зал">Запитати</a></li>
+      <li class="hall"><span class="hall__n">02</span><div><h3>Інстазал</h3></div><a class="btn" href="#request" data-hall="Інстазал">Запитати</a></li>
+      <li class="hall"><span class="hall__n">03</span><div><h3>Кінозал</h3></div><a class="btn" href="#request" data-hall="Кінозал">Запитати</a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec formats on-dark" id="formats">
+  <div class="wrap formats__grid">
+    <div>
+      <p class="kicker" style="color:var(--sage);margin-bottom:20px">Формати заходів</p>
+      <ul class="fmt">
+        <li>Майстер-класи</li>
+        <li>Свята</li>
+        <li>Зустрічі</li>
+      </ul>
+    </div>
+    <blockquote class="rv">«Місце, де святкують, навчаються та народжуються нові ідеї.»
+      <cite>З допису Maemo в Instagram, <a href="https://www.instagram.com/reel/DdqVQ2RKWRU/" target="_blank" rel="noopener">відкрити допис</a></cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="sec menu-sec" id="menu">
+  <div class="wrap menu-grid">
+    <div class="rv">
+      <h2>Сніданки й меню</h2>
+      <ul class="idx">
+        <li>Збери сніданок</li><li>Сніданки</li><li>Кава</li><li>Чаї</li><li>Не кава</li><li>Холодні напої</li><li>Десерти</li><li>Фуршетне меню</li>
+      </ul>
+      <a class="btn" href="https://maemo-prostir.choiceqr.com" target="_blank" rel="noopener">Відкрити поточне меню
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="rv">
+      <p class="kicker" style="margin-bottom:12px">З розділу «Збери сніданок»</p>
+      <ul class="prices">
+        <li><span>Скрембл <small>з 2 яєць</small></span><span>95 ₴</span></li>
+        <li><span>Хліб на заквасці <small>60 г</small></span><span>65 ₴</span></li>
+        <li><span>Авокадо <small>50 г</small></span><span>100 ₴</span></li>
+        <li><span>Лосось <small>50 г</small></span><span>160 ₴</span></li>
+        <li><span>Вафля з цукіні <small>80 г</small></span><span>115 ₴</span></li>
+        <li><span>Крем-фета <small>30 г</small></span><span>50 ₴</span></li>
+      </ul>
+      <p class="note">Ціни зі сторінки меню ChoiceQR; актуальні дивіться за кнопкою.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec form-sec" id="request">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2>Запит на оренду залу</h2>
+      <p>Розкажіть, що плануєте. Запит відкриється листом на пошту Maemo — надішліть його з вашої пошти.</p>
+    </div>
+    <form id="form" novalidate class="rv">
+      <div class="f"><label for="name">Ім'я</label><input id="name" name="name" autocomplete="name" required><span class="err" id="e-name"></span></div>
+      <div class="f"><label for="tel">Телефон</label><input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+380" required><span class="err" id="e-tel"></span></div>
+      <div class="f"><label for="hall">Зал</label>
+        <select id="hall" name="hall"><option>Ще не визначився</option><option>Основний зал</option><option>Інстазал</option><option>Кінозал</option></select></div>
+      <div class="f"><label for="fmt">Формат</label>
+        <select id="fmt" name="fmt"><option>Інше</option><option>Майстер-клас</option><option>Свято</option><option>Зустріч</option></select></div>
+      <div class="f"><label for="date">Бажана дата</label><input id="date" name="date" type="date"></div>
+      <div class="f"><label for="guests">Кількість гостей</label><input id="guests" name="guests" type="number" min="1" inputmode="numeric"></div>
+      <div class="f f--w"><label for="msg">Повідомлення</label><textarea id="msg" name="msg"></textarea></div>
+      <div class="f f--w"><label class="consent" for="ok"><input id="ok" type="checkbox" required><span>Погоджуюсь, що мої контакти будуть використані лише для відповіді на запит.</span></label><span class="err" id="e-ok"></span></div>
+      <div class="f--w"><button class="btn" type="submit">Залишити запит на зал</button></div>
+      <p class="form-msg" id="msg-out" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="sec contacts on-dark" id="contacts">
+  <div class="wrap contacts__grid">
+    <div>
+      <h2 class="rv">Адреса й контакти</h2>
+      <a class="phone" href="tel:+380675588770">+38 067 558 87 70</a>
+      <ul class="rule">
+        <li><b>Адреса</b><span><a href="https://www.google.com/maps/place/?q=place_id:ChIJDTnt84bj20AR3QfRnPDAqcU" target="_blank" rel="noopener">вул. Сергія Єфремова, 22, Дніпро</a></span></li>
+        <li><b>Години</b><span>Щодня 08:00–20:00</span></li>
+        <li><b>Instagram</b><span><a href="https://www.instagram.com/maemo.prostir/" target="_blank" rel="noopener">@maemo.prostir</a></span></li>
+        <li><b>E-mail</b><span><a href="mailto:maemo.prostir@gmail.com">maemo.prostir@gmail.com</a></span></li>
+        <li><b>Меню</b><span><a href="https://maemo-prostir.choiceqr.com" target="_blank" rel="noopener">maemo-prostir.choiceqr.com</a></span></li>
+      </ul>
+    </div>
+    <figure class="pet rv"><img src="photos/ig-01.jpg" width="1080" height="1350" loading="lazy" alt="Колаж із чотирьох котів — домашні улюбленці команди Маємо"><figcaption>Домашні улюбленці команди Маємо — з Instagram закладу.</figcaption></figure>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Попередній концепт від Doba Digital - не опублікований сайт</span><span>Maemo Prostir · Дніпро</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var header=document.querySelector('.top');
+  if(window.Lenis&&!reduce){window.lenis=new Lenis({autoRaf:true,lerp:.07});}
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  function setMenu(o){menu.hidden=!o;burger.setAttribute('aria-expanded',o);burger.textContent=o?'Закрити':'Меню';
+    if(window.lenis){o?lenis.stop():lenis.start();}}
+  burger.addEventListener('click',function(){setMenu(menu.hidden)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){setMenu(false);burger.focus();}});
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){
+    var id=a.getAttribute('href');if(id.length<2)return;var t=document.querySelector(id);if(!t)return;e.preventDefault();
+    var wasOpen=!menu.hidden;setMenu(false);
+    if(a.dataset.hall){document.getElementById('hall').value=a.dataset.hall;}
+    if(window.lenis){lenis.scrollTo(t,{offset:-68,immediate:reduce});}else{t.scrollIntoView({behavior:reduce?'auto':'smooth'});}
+  })});
+  var sh=document.querySelector('.top .short');
+  function mq(){var m=matchMedia('(max-width:720px)').matches;document.querySelector('.top .long').hidden=m;sh.hidden=!m;}
+  mq();addEventListener('resize',mq);
+  /* status in Kyiv time */
+  function kyiv(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var h=+p.find(function(x){return x.type==='hour'}).value%24,m=+p.find(function(x){return x.type==='minute'}).value;return h+m/60;}
+  function upd(){var t=kyiv(),st=document.getElementById('status'),open=t>=8&&t<20;
+    st.dataset.open=open?1:0;st.lastElementChild.textContent=open?'Відчинено до 20:00':'Зачинено · відчинимось о 08:00';
+    var now=document.getElementById('now');
+    if(open){now.style.display='block';now.style.left=((t-8)/12*100)+'%';}else now.style.display='none';
+    document.getElementById('rulerTxt').textContent=open?'Відчинено до 20:00':'08:00 — 20:00';}
+  upd();setInterval(upd,60000);
+  /* reveals */
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduce){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
+  else els.forEach(function(e){e.classList.add('in')});
+  /* form */
+  var f=document.getElementById('form');
+  function setErr(id,msg){var el=document.getElementById('e-'+id);el.textContent=msg||'';var box=el.closest('.f');if(msg)box.setAttribute('data-err','');else box.removeAttribute('data-err');}
+  f.addEventListener('submit',function(e){e.preventDefault();
+    var n=f.name.value.trim(),t=f.tel.value.trim(),ok=true;
+    setErr('name',n?'':'Вкажіть ім\'я');if(!n)ok=false;
+    var good=/^\+?[0-9 ()\-]{9,}$/.test(t);setErr('tel',good?'':'Вкажіть телефон, наприклад +380…');if(!good)ok=false;
+    var c=document.getElementById('ok').checked;setErr('ok',c?'':'Потрібна згода');if(!c)ok=false;
+    var out=document.getElementById('msg-out');out.removeAttribute('data-ok');
+    if(!ok){out.textContent='Перевірте виділені поля.';return;}
+    var body=['Ім\'я: '+n,'Телефон: '+t,'Зал: '+f.hall.value,'Формат: '+f.fmt.value,'Дата: '+(f.date.value||'—'),'Гостей: '+(f.guests.value||'—'),'',f.msg.value].join('\n');
+    location.href='mailto:maemo.prostir@gmail.com?subject='+encodeURIComponent('Запит на оренду залу')+'&body='+encodeURIComponent(body);
+    out.setAttribute('data-ok','');out.textContent='Відкрили лист у вашій поштовій програмі — натисніть «Надіслати». Сайт сам нічого не відправляє; якщо лист не відкрився, напишіть на maemo.prostir@gmail.com або зателефонуйте.';
+  });
+})();
+</script>
+</body>
+</html>
