@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Салон краси J'adore у Львові — манікюр, вії, брови, SPA</title>
+<meta name="description" content="Салон краси J'adore у Львові, вулиця Окуневського, 3: манікюр, вії, брови, косметологія, SPA, солярій. Пн–Сб 10:00–20:00, Нд 10:00–17:00. Запис за телефоном.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%234b2bb0'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-style='italic' font-size='44' text-anchor='middle' fill='%23ff8fb7'%3EJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Jadore beauty studio","telephone":"+380971379913","email":"jadorestyle@ukr.net","address":{"@type":"PostalAddress","streetAddress":"вулиця Окуневського, 3","addressLocality":"Львів","postalCode":"79058","addressCountry":"UA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"17:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"148"}}
+</script>
+<style>
+:root{
+  --ink:#1c1230; --ink2:#2a1c47; --violet:#4b2bb0; --violet-d:#37208a;
+  --lilac:#efeafa; --lilac2:#e1d9f5; --white:#fff; --pink:#ff8fb7; --muted:#4e4663; --line:#cfc5ea;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Golos Text',system-ui,sans-serif;
+  --ease-hover:cubic-bezier(.45,0,.2,1); --dur-hover:.6s; --expo:cubic-bezier(.22,1,.36,1);
+  --rail:300px; --pad:clamp(20px,4.5vw,64px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:72px}
+body{font:400 16px/1.6 var(--sans);color:var(--ink);background:var(--lilac);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+ul,ol{list-style:none;padding:0}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+.dark :focus-visible,.rail :focus-visible{outline-color:var(--pink)}
+.rail :focus-visible{outline-color:var(--violet)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:2px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:0;cursor:pointer;
+  transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.btn svg{width:18px;height:18px;transition:transform var(--dur-hover) var(--ease-hover)}
+.btn:hover{background:var(--violet)}
+.btn:hover svg{transform:translateX(5px)}
+.btn--pink{background:var(--pink);color:var(--ink)}
+.btn--pink:hover{background:#fff;color:var(--ink)}
+.link{font-weight:500;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;
+  transition:background-size var(--dur-hover) var(--ease-hover),background-position var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.link:hover{background-size:0 1px;background-position:100% 100%;color:var(--violet)}
+
+/* shell: rail + content */
+.shell{display:block}
+.rail{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.rail__bar{display:flex;align-items:center;gap:10px;height:64px;padding:0 var(--pad)}
+.brand{font:italic 600 30px/1 var(--serif);text-decoration:none;margin-right:auto;letter-spacing:-.01em}
+.brand span{display:block;font:500 11px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-style:normal;margin-top:3px}
+.menu-btn{min-height:44px;padding:0 16px;background:none;border:1px solid var(--ink);border-radius:2px;font:600 15px var(--sans);color:var(--ink);cursor:pointer;
+  transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.menu-btn:hover{background:var(--ink);color:#fff}
+.rail .btn{min-height:44px;padding:0 18px;font-size:15px}
+.rail .btn svg{display:none}
+.rail__panel{display:none;padding:8px var(--pad) 24px;border-top:1px solid var(--line);background:#fff;max-height:calc(100vh - 64px);overflow:auto}
+.rail__panel.open{display:block}
+.nav a{display:block;position:relative;padding:14px 0;font:italic 500 30px/1.1 var(--serif);text-decoration:none;border-bottom:1px solid var(--line)}
+.nav a::after{content:"";position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--violet);transform:scaleX(0);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.status{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;margin:20px 0 4px}
+.status i{width:9px;height:9px;border-radius:50%;background:#8a8399;flex:none}
+.status.on i{background:#1f9d55}
+.rail__foot{margin-top:6px}
+.rail__tel{display:block;margin-top:14px;font:600 20px var(--sans);text-decoration:none;letter-spacing:.01em}
+.rail__addr{font-size:14px;color:var(--muted);margin-top:4px}
+
+@media (min-width:1100px){
+  .shell{display:grid;grid-template-columns:var(--rail) 1fr}
+  .rail{height:100vh;border-bottom:0;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:36px 32px 32px}
+  .rail__bar{height:auto;padding:0;display:block}
+  .rail__bar .btn,.menu-btn{display:none}
+  .brand{font-size:44px;display:block}
+  .rail__panel{display:flex;flex-direction:column;flex:1;border:0;padding:0;margin-top:56px;max-height:none;overflow:visible}
+  .nav a{font-size:28px}
+  .rail__foot{margin-top:auto}
+  .rail__foot .btn{display:flex;width:100%}
+  .rail__foot .btn svg{display:block}
+}
+
+/* hero */
+.hero{container-type:inline-size;padding:clamp(40px,7vw,96px) var(--pad) clamp(48px,6vw,88px);background:var(--lilac);position:relative;overflow:hidden}
+.kicker{display:flex;align-items:center;gap:14px;font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--violet-d)}
+.kicker::after{content:"";height:1px;width:64px;background:var(--violet-d)}
+.hero h1{font:italic 600 clamp(52px,37cqi,300px)/1 var(--serif);white-space:nowrap;letter-spacing:-.02em;margin:10px 0 0 -.03em;color:var(--ink)}
+.hero__grid{display:grid;gap:36px;margin-top:clamp(12px,2vw,28px)}
+.hero__lead{font:500 clamp(24px,3.2vw,38px)/1.15 var(--serif);max-width:20ch}
+.facts{margin-top:24px;display:grid;gap:14px;max-width:460px}
+.facts div{display:grid;grid-template-columns:72px 1fr;gap:12px;padding-top:14px;border-top:1px solid var(--ink)}
+.facts dt{font:600 12px/1.9 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--violet-d)}
+.facts dd{margin:0;font-weight:500}
+.facts dd small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.hero__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:28px}
+.arches{display:none;width:100%;max-width:340px;justify-self:end}
+.arches path{fill:none;stroke:var(--violet);stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1}
+.arches text{font:italic 600 150px var(--serif);fill:var(--violet)}
+@media (max-width:480px){.brand span{display:none}.rail .btn,.menu-btn{white-space:nowrap;padding:0 14px;font-size:14px}.rail__bar{gap:8px}}
+.loaded .arches path{animation:draw 1.6s var(--expo) forwards}
+.loaded .arches path:nth-child(2){animation-delay:.25s}
+.loaded .arches path:nth-child(3){animation-delay:.5s}
+.loaded .arches path:nth-child(4){animation-delay:.75s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (min-width:700px){
+  .hero__grid{grid-template-columns:1fr minmax(220px,320px);align-items:end}
+  .arches{display:block}
+}
+
+/* sections */
+.sec{padding:clamp(56px,8vw,112px) var(--pad)}
+.sec__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 24px;margin-bottom:clamp(28px,4vw,56px)}
+.num{font:600 13px var(--sans);letter-spacing:.14em;color:var(--violet-d)}
+.sec h2{font:italic 600 clamp(40px,6vw,76px)/1 var(--serif);letter-spacing:-.01em}
+.dark{background:var(--ink);color:#fff}
+.dark .num{color:var(--pink)}
+
+/* services */
+.svc li{border-top:1px solid rgba(255,255,255,.28)}
+.svc li:last-child{border-bottom:1px solid rgba(255,255,255,.28)}
+.svc a{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:14px;padding:18px 0;text-decoration:none;position:relative;
+  transition:padding-left var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.svc b{font:600 13px var(--sans);letter-spacing:.1em;color:var(--pink)}
+.svc span{font:italic 500 clamp(36px,6.4vw,84px)/1.05 var(--serif)}
+.svc em{font:600 14px var(--sans);font-style:normal;display:inline-flex;align-items:center;gap:8px;color:var(--pink);opacity:0;transform:translateX(-12px);
+  transition:opacity var(--dur-hover) var(--ease-hover),transform var(--dur-hover) var(--ease-hover)}
+.svc a:hover{padding-left:20px;color:var(--pink)}
+.svc a:hover em,.svc a:focus-visible em{opacity:1;transform:none}
+@media (hover:none){.svc em{opacity:1;transform:none}}
+@media (max-width:599px){.svc a{grid-template-columns:34px 1fr}.svc em{display:none}}
+.svc__note{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+
+/* hours */
+.hours{background:#fff}
+.hours__grid{display:grid;gap:40px}
+.big{font:italic 600 clamp(84px,17vw,220px)/.9 var(--serif);color:var(--violet);letter-spacing:-.03em;white-space:nowrap}
+.big small{display:block;font:600 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.week li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:18px;font-weight:500;
+  transition:background-color var(--dur-hover) var(--ease-hover),padding var(--dur-hover) var(--ease-hover)}
+.week li:last-child{border-bottom:1px solid var(--line)}
+.week li span:last-child{font-variant-numeric:tabular-nums}
+.week li.today{background:var(--lilac);padding-left:14px;padding-right:14px;color:var(--violet-d)}
+.week li.today span:first-child::after{content:" · сьогодні";font-weight:400;font-size:14px}
+@media (min-width:900px){.hours__grid{grid-template-columns:1.1fr 1fr;align-items:center;gap:80px}}
+
+/* contacts */
+.contact{background:var(--violet);color:#fff}
+.contact .num{color:#ffd1e3}
+.contact__grid{display:grid;gap:40px}
+.tel{display:block;font:italic 600 clamp(40px,8.4vw,64px)/1.05 var(--serif);text-decoration:none;letter-spacing:-.01em;margin-bottom:24px;
+  transition:color var(--dur-hover) var(--ease-hover)}
+.tel:hover{color:var(--pink)}
+.list li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.4)}
+.list li:last-child{border-bottom:1px solid rgba(255,255,255,.4)}
+.list h3{font:600 12px/1.9 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#ffd1e3}
+.list a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:1px;transition:background-size var(--dur-hover) var(--ease-hover),background-position var(--dur-hover) var(--ease-hover)}
+.list a:hover{background-size:0 1px;background-position:100% 100%}
+.rate{font:italic 600 clamp(48px,7vw,56px)/1 var(--serif)}
+.rate small{font:500 15px var(--sans);font-style:normal;margin-left:8px}
+.contact .btn{margin-top:28px}
+@media (min-width:900px){.contact__grid{grid-template-columns:1.1fr 1fr;gap:80px}}
+
+footer{background:var(--ink);color:#d9d2ec;padding:22px var(--pad);font-size:14px}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--expo),transform .9s var(--expo)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .arches path{stroke-dashoffset:0;animation:none!important}
+  *{transition-duration:.01s!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<div class="shell">
+<header class="rail" id="top">
+  <div class="rail__bar">
+    <a class="brand" href="#top">J'adore<span>салон краси · Львів</span></a>
+    <a class="btn" href="tel:+380971379913">Записатися</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="panel">Меню</button>
+  </div>
+  <div class="rail__panel" id="panel">
+    <nav class="nav" aria-label="Розділи">
+      <a href="#poslugy">Послуги</a>
+      <a href="#hodyny">Години</a>
+      <a href="#kontakty">Контакти</a>
+    </nav>
+    <div class="rail__foot">
+      <p class="status" id="status"><i></i><span>Години роботи нижче</span></p>
+      <a class="btn" href="tel:+380971379913">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="rail__tel" href="tel:+380971379913">097 137 9913</a>
+      <p class="rail__addr">вулиця Окуневського, 3, Львів</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <p class="kicker">Салон краси · Львів</p>
+    <h1 id="h1">J'adore</h1>
+    <div class="hero__grid">
+      <div>
+        <p class="hero__lead">Манікюр, вії, брови, косметологія, SPA і солярій</p>
+        <dl class="facts">
+          <div><dt>Де</dt><dd>вулиця Окуневського, 3, Львів</dd></div>
+          <div><dt>Коли</dt><dd>Пн–Сб 10:00–20:00, Нд 10:00–17:00<small id="status2"></small></dd></div>
+        </dl>
+        <div class="hero__cta">
+          <a class="btn" href="tel:+380971379913">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="link" href="#poslugy">Усі послуги</a>
+        </div>
+      </div>
+      <svg class="arches" viewBox="0 0 300 400" aria-hidden="true" focusable="false">
+        <path pathLength="1" d="M10 395V150a140 140 0 0 1 280 0v245"/>
+        <path pathLength="1" d="M38 395V152a112 112 0 0 1 224 0v243"/>
+        <path pathLength="1" d="M66 395V154a84 84 0 0 1 168 0v241"/>
+        <text x="150" y="330" text-anchor="middle">J</text>
+      </svg>
+    </div>
+  </section>
+
+  <section class="sec dark" id="poslugy" aria-labelledby="h-svc">
+    <div class="sec__head rv"><h2 id="h-svc">Послуги</h2></div>
+    <ol class="svc">
+      <li><a href="tel:+380971379913"><b>01</b><span>Манікюр</span><em>Записатися →</em></a></li>
+      <li><a href="tel:+380971379913"><b>02</b><span>Вії</span><em>Записатися →</em></a></li>
+      <li><a href="tel:+380971379913"><b>03</b><span>Брови</span><em>Записатися →</em></a></li>
+      <li><a href="tel:+380971379913"><b>04</b><span>Косметологія</span><em>Записатися →</em></a></li>
+      <li><a href="tel:+380971379913"><b>05</b><span>SPA</span><em>Записатися →</em></a></li>
+      <li><a href="tel:+380971379913"><b>06</b><span>Солярій</span><em>Записатися →</em></a></li>
+    </ol>
+  </section>
+
+  <section class="sec hours" id="hodyny" aria-labelledby="h-h">
+    <div class="sec__head rv"><h2 id="h-h">Години роботи</h2></div>
+    <div class="hours__grid">
+      <p class="big rv">10<span aria-hidden="true">–</span>20<small>Пн–Сб · у неділю 10–17</small></p>
+      <ul class="week rv" id="week">
+        <li data-d="1"><span>Понеділок</span><span>10:00–20:00</span></li>
+        <li data-d="2"><span>Вівторок</span><span>10:00–20:00</span></li>
+        <li data-d="3"><span>Середа</span><span>10:00–20:00</span></li>
+        <li data-d="4"><span>Четвер</span><span>10:00–20:00</span></li>
+        <li data-d="5"><span>П'ятниця</span><span>10:00–20:00</span></li>
+        <li data-d="6"><span>Субота</span><span>10:00–20:00</span></li>
+        <li data-d="0"><span>Неділя</span><span>10:00–17:00</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec contact" id="kontakty" aria-labelledby="h-c">
+    <div class="sec__head rv"><h2 id="h-c">Запис і контакти</h2></div>
+    <div class="contact__grid">
+      <div class="rv">
+        <a class="tel" href="tel:+380971379913">097 137 9913</a>
+        <p class="rate" aria-label="Google, рейтинг 4,5, 148 відгуків">4,5<small>Google · 148 відгуків</small></p>
+        <a class="btn btn--pink" href="tel:+380971379913">Записатися <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <ul class="list rv">
+        <li><h3>Адреса</h3><span>вулиця Окуневського, 3, Львів, 79058 · <a href="https://www.google.com/maps/place/?q=place_id:ChIJs0AFUqbdOkcRuGp-UHOD6XU" target="_blank" rel="noopener">Відкрити на карті</a></span></li>
+        <li><h3>Години</h3><span>Пн–Сб 10:00–20:00<br>Нд 10:00–17:00</span></li>
+        <li><h3>E-mail</h3><a href="mailto:jadorestyle@ukr.net">jadorestyle@ukr.net</a></li>
+        <li><h3>Instagram</h3><a href="https://www.instagram.com/jadore.beautystudio?igsh=aHVucml6ZmZldTJw" target="_blank" rel="noopener">jadore.beautystudio</a></li>
+      </ul>
+    </div>
+  </section>
+  <footer>Попередній концепт від Doba Digital - не опублікований сайт</footer>
+</main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!reduce){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-72}});
+    if(!window.lenis.options||!window.lenis.options.autoRaf){(function f(t){lenis.raf(t);requestAnimationFrame(f)})(0)}}
+  else if(!window.Lenis){console.info('lenis not loaded')}
+  requestAnimationFrame(function(){document.documentElement.classList.add('loaded')});
+  document.documentElement.classList.add('loaded');
+
+  // reveals
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    rv.forEach(function(el){io.observe(el)});
+  }else rv.forEach(function(el){el.classList.add('in')});
+
+  // menu
+  var btn=document.querySelector('.menu-btn'),panel=document.getElementById('panel');
+  function setMenu(o){panel.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.textContent=o?'Закрити':'Меню';
+    if(window.lenis){o?lenis.stop():lenis.start()}}
+  btn.addEventListener('click',function(){setMenu(!panel.classList.contains('open'))});
+  panel.addEventListener('click',function(e){if(e.target.closest('a')&&matchMedia('(max-width:1099px)').matches)setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open')){setMenu(false);btn.focus()}});
+
+  // live status, Kyiv time
+  var H={0:[10,17],1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,20],6:[10,20]};
+  var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  var g=function(t){return parts.find(function(p){return p.type===t}).value};
+  var day={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')];
+  var m=(+g('hour')%24)*60+ +g('minute'),h=H[day];
+  var open=m>=h[0]*60&&m<h[1]*60;
+  var txt=open?'Зараз відчинено до '+h[1]+':00':'Зараз зачинено';
+  var st=document.getElementById('status');st.classList.toggle('on',open);st.querySelector('span').textContent=txt;
+  document.getElementById('status2').textContent=txt;
+  var t=document.querySelector('#week [data-d="'+day+'"]');if(t)t.classList.add('today');
+
+  // active nav
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id);if(a.hasAttribute('aria-current'))a.setAttribute('aria-current','true')})}})},{rootMargin:'-40% 0px -55% 0px'});
+    ['poslugy','hodyny','kontakty'].forEach(function(id){so.observe(document.getElementById(id))});
+  }
+})();
+</script>
+</body>
+</html>
