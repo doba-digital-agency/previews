@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TARTA by Mrs.Greenwich — кафе-піцерія на Пекарській, Львів</title>
+<meta name="description" content="TARTA by Mrs.Greenwich — кафе-піцерія у Львові, Пекарська вулиця 24. Щодня 09:00–21:00. Меню на ChoiceQR, новорічний бокс, телефон.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23e8873a'/%3E%3Cpath d='M14 18h36v8H36v22h-8V26H14z' fill='%231b110a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,600;1,500&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+<style>
+:root{
+  --ink:#1b110a; --cocoa:#341f08; --ember:#e8873a; --ember-d:#9a4309;
+  --flour:#eef0f0; --white:#fff; --text-l:#3d2f25; --text-d:#d8cabd; --line-d:rgba(255,255,255,.22); --line-l:rgba(27,17,10,.25);
+  --photo-grade:saturate(.94) contrast(1.03) sepia(.06);
+  --ease-hover:cubic-bezier(.45,0,.2,1); --dur-hover:.6s; --dur-zoom:1.2s;
+  --expo:cubic-bezier(.22,1,.36,1);
+  --serif:'Noto Serif Display',Georgia,serif; --sans:'Golos Text',system-ui,sans-serif;
+  --gut:clamp(20px,4vw,56px); --hdr:68px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:auto}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--text-l);background:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none!important}
+.wrap{width:100%;max-width:1320px;margin-inline:auto;padding-inline:var(--gut)}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* photo crop: shows only the lettering-free window of an own photo */
+.crop{position:relative;overflow:hidden;aspect-ratio:calc(.75 / var(--f));background:var(--cocoa)}
+.crop img{position:absolute;left:0;width:100%;height:auto;top:calc(var(--y0) / var(--f) * -100%);filter:var(--photo-grade);transition:transform var(--dur-zoom) var(--ease-hover)}
+.crop:hover img{transform:scale(1.05)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:0 28px;border-radius:2px;background:var(--ember);color:var(--ink);font:600 16px/1 var(--sans);text-decoration:none;border:2px solid var(--ember);transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover),border-color var(--dur-hover) var(--ease-hover),transform var(--dur-hover) var(--ease-hover)}
+.btn svg{width:18px;height:18px;transition:transform var(--dur-hover) var(--ease-hover)}
+.btn:hover{background:transparent;color:var(--ember)}
+.btn:hover svg{transform:translateX(4px)}
+.btn--dark{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.btn--dark:hover{background:transparent;color:var(--ink)}
+.link{position:relative;display:inline-block;color:inherit;text-decoration:none;font-weight:500}
+.link::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;background:currentColor;transform:scaleX(1);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover),transform-origin var(--dur-hover) var(--ease-hover)}
+.link:hover::after{transform:scaleX(0);transform-origin:right}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--hdr);background:var(--ink);color:var(--white);transition:background-color var(--dur-hover) var(--ease-hover)}
+.hdr__in{height:100%;display:flex;align-items:center;gap:24px}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none;margin-right:auto}
+.logo b{font:600 26px/1 var(--serif);letter-spacing:.04em}
+.logo i{font:italic 500 13px/1.2 var(--serif);color:var(--ember);margin-top:3px}
+.nav{display:none;gap:30px}
+.nav a{position:relative;text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform var(--dur-hover) var(--ease-hover)}
+.nav a:hover::after{transform:scaleX(1)}
+.hdr__tel{display:none;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;padding:8px 0;transition:color var(--dur-hover) var(--ease-hover)}
+.hdr__tel:hover{color:var(--ember)}
+.burger{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;background:transparent;color:var(--white);border:1px solid var(--line-d);border-radius:2px;font:500 15px/1 var(--sans);cursor:pointer;transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover),border-color var(--dur-hover) var(--ease-hover)}
+.burger:hover{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+.burger i{width:16px;height:10px;border-block:2px solid currentColor;position:relative}
+.burger i::after{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:currentColor}
+.panel{position:fixed;inset:var(--hdr) 0 auto 0;z-index:49;background:var(--ink);padding:12px var(--gut) 28px;border-top:1px solid var(--line-d);max-height:calc(100svh - var(--hdr));overflow:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .4s var(--expo),transform .4s var(--expo),visibility 0s .4s}
+.panel.open{transform:none;opacity:1;visibility:visible;transition:opacity .4s var(--expo),transform .4s var(--expo)}
+.panel a{display:block;padding:14px 0;border-bottom:1px solid var(--line-d);color:var(--white);text-decoration:none;font:600 28px/1.2 var(--serif);transition:color var(--dur-hover) var(--ease-hover),padding-left var(--dur-hover) var(--ease-hover)}
+.panel a:hover{color:var(--ember);padding-left:10px}
+.panel .btn{margin-top:20px;width:100%;font-family:var(--sans);font-size:16px;padding:0 28px}
+
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--white);display:flex;flex-direction:column;padding-top:var(--hdr)}
+.hero__body{order:0;padding-block:36px 40px}
+.hero__photo{order:1;--y0:.47;--f:.5}
+.kick{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-d);margin-bottom:14px}
+.kick::before{content:"";width:36px;height:1px;background:var(--ember)}
+h1{font-family:var(--serif);font-weight:600;line-height:.92}
+h1 .t{display:block;white-space:nowrap;font-size:clamp(64px,24vw,240px);letter-spacing:.01em}
+.by{display:block;white-space:nowrap;font:italic 500 clamp(22px,6.4vw,56px)/1.1 var(--serif);color:var(--ember);margin-top:.2em}
+.facts{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line-d)}
+.facts div{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line-d);align-items:baseline}
+.facts dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-d)}
+.facts dd{font-size:18px;font-weight:500}
+.st{display:inline-block;font-size:13px;font-weight:500;margin-left:8px;padding:2px 8px;border:1px solid var(--line-d);color:var(--text-d)}
+.st.on{border-color:var(--ember);color:var(--ember)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:28px}
+.cta .btn{flex:0 0 auto}
+.hero .link{color:var(--white)}
+.wipe{animation:wipe 1.8s var(--expo) both}
+.wipe img{animation:settle 2.4s var(--expo) both}
+@keyframes wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{from{scale:1.14}to{scale:1}}
+
+@media(min-width:901px){
+  :root{--hdr:84px}
+  .hdr{background:linear-gradient(to bottom,rgba(27,17,10,.8),rgba(27,17,10,0))}
+  .hdr.solid{background:var(--ink)}
+  .nav,.hdr__tel{display:flex}
+  .burger,.panel{display:none}
+  .hero{display:block;padding-top:0}
+  .hero__photo{--y0:.49;--f:.42}
+  .hero__photo::after{content:"";position:absolute;left:0;right:0;top:0;bottom:0;background:linear-gradient(to top,rgba(27,17,10,.94) 0,rgba(27,17,10,.62) 40%,rgba(27,17,10,0) 72%)}
+  .hero__body{position:absolute;left:0;right:0;bottom:0;padding-block:0 44px;z-index:2}
+  h1 .t{font-size:clamp(100px,12.5vw,210px)}
+  .by{font-size:clamp(28px,3.6vw,56px)}
+  .hero__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px;align-items:end}
+  .facts{margin-top:0}
+  .facts div{grid-template-columns:90px 1fr}
+}
+
+/* sections */
+section{position:relative}
+.sec{padding-block:clamp(72px,9vw,140px)}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-bottom:22px}
+.eyebrow b{font-family:var(--serif);font-size:15px;letter-spacing:0}
+h2{font-family:var(--serif);font-weight:600;line-height:1.08;font-size:clamp(34px,5vw,64px)}
+h2 em{font-style:italic;font-weight:500}
+
+/* about */
+.about{background:var(--flour);color:var(--ink)}
+.about .eyebrow{color:var(--ember-d)}
+.about__grid{display:grid;gap:36px}
+.num{font:600 clamp(150px,34vw,340px)/.8 var(--serif);color:var(--ink);display:flex;align-items:flex-end;gap:.08em}
+.num small{font:italic 500 clamp(26px,5vw,56px)/1 var(--serif);color:var(--ember-d);padding-bottom:.18em}
+.rows{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:20px 0;border-bottom:1px solid var(--line-l);font:500 clamp(22px,3vw,34px)/1.25 var(--serif);transition:padding-left var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.rows li:hover{padding-left:14px;color:var(--ember-d)}
+.rows span{font:500 14px/2.6 var(--sans);color:var(--ember-d)}
+.src{margin-top:16px;font-size:14px;color:var(--text-l)}
+.src a{color:var(--ember-d)}
+@media(min-width:901px){.about__grid{grid-template-columns:5fr 7fr;gap:64px;align-items:end}}
+
+
+/* menu */
+.menu{background:var(--cocoa);color:var(--white)}
+.menu .eyebrow{color:var(--ember)}
+.menu__grid{display:grid;gap:40px;align-items:center}
+.menu .crop{--y0:.19;--f:.32}
+.menu p{color:var(--text-d);max-width:46ch;margin-top:22px;font-size:18px}
+.menu .btn{margin-top:32px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;list-style:none;padding:0}
+.tags li{padding:6px 14px;border:1px solid var(--line-d);font-size:14px;font-weight:500;transition:background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover),border-color var(--dur-hover) var(--ease-hover)}
+.tags li:hover{background:var(--ember);color:var(--ink);border-color:var(--ember)}
+@media(min-width:901px){.menu__grid{grid-template-columns:7fr 5fr;gap:80px}.menu__img{order:-1}}
+
+/* new year */
+.ny{background:var(--white);color:var(--ink);padding:0 0 clamp(60px,8vw,110px)}
+.ny .crop{--y0:.56;--f:.4}
+.ny .card{position:relative;background:var(--ink);color:var(--white);padding:clamp(28px,4vw,56px);margin:-1px var(--gut) 0}
+.ny h2{font-size:clamp(32px,4.6vw,60px)}
+.ny .eyebrow{color:var(--ember)}
+.ny p{color:var(--text-d);margin-top:18px;max-width:44ch;font-size:18px}
+.ny .cta{margin-top:26px}
+.ny .link{color:var(--white)}
+@media(min-width:901px){
+  .ny .card{margin:-170px 0 0 auto;width:min(560px,46%);margin-right:max(var(--gut),calc((100% - 1320px)/2 + var(--gut)))}
+}
+@media(max-width:600px){.ny .crop{--y0:.5;--f:.5}}
+
+/* contacts */
+.contacts{background:var(--ember);color:var(--ink)}
+.contacts h2{font-size:clamp(34px,5vw,64px)}
+.c__grid{display:grid;gap:44px}
+.hours{font:600 clamp(40px,6.4vw,64px)/1.05 var(--serif);margin-top:20px}
+.hours small{display:block;font:500 16px/1.4 var(--sans);margin-top:10px}
+.addr{margin-top:26px;font-size:20px;font-weight:500;font-style:normal}
+.addr a{margin-top:8px}
+.phone{display:inline-block;margin-top:10px;font:600 clamp(32px,5.6vw,64px)/1.05 var(--serif);text-decoration:none;white-space:nowrap}
+.dl{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.dl li{border-bottom:1px solid rgba(27,17,10,.4)}
+.dl a{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:baseline;padding:18px 0;text-decoration:none;font-weight:500;transition:padding-left var(--dur-hover) var(--ease-hover),background-color var(--dur-hover) var(--ease-hover),color var(--dur-hover) var(--ease-hover)}
+.dl a:hover{padding-left:14px;background:var(--ink);color:var(--white)}
+.dl span{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.dl b{font-weight:500;overflow-wrap:anywhere}
+@media(max-width:600px){.dl a{grid-template-columns:1fr auto;gap:4px 12px}.dl span{grid-column:1/-1}}
+@media(min-width:901px){.c__grid{grid-template-columns:6fr 6fr;gap:80px;align-items:start}}
+
+footer{background:var(--ink);color:var(--text-d);padding:44px 0 40px;font-size:14px}
+.f__in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;justify-content:space-between}
+.f__in b{font:600 22px/1 var(--serif);color:var(--white)}
+.f__in nav{display:flex;gap:24px;flex-wrap:wrap}
+.concept{width:100%;margin-top:18px;padding-top:18px;border-top:1px solid var(--line-d)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--expo),transform .9s var(--expo)}
+.rv.in{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="logo" href="#top"><b>TARTA</b><i>by Mrs.Greenwich</i></a>
+    <nav class="nav" aria-label="Розділи">
+      <a href="#about">Про нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#box">Новорічний бокс</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <a class="hdr__tel" href="tel:+380503722730">+380 50 372 27 30</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="panel"><i aria-hidden="true"></i>Розділи</button>
+  </div>
+</header>
+<div class="panel" id="panel" data-lenis-prevent>
+  <a href="#about">Про нас</a>
+  <a href="#menu">Меню</a>
+  <a href="#box">Новорічний бокс</a>
+  <a href="#contacts">Контакти</a>
+  <a class="btn" href="tel:+380503722730">Зателефонувати</a>
+</div>
+
+<main id="top">
+<section class="hero">
+  <div class="hero__photo crop wipe"><img src="img/ig-04.webp" width="1600" height="2133" alt="Тарілка пасти на дерев’яному столі в теплому світлі" fetchpriority="high"></div>
+  <div class="hero__body">
+    <div class="wrap hero__in">
+      <div>
+        <p class="kick">Кафе-піцерія · Львів</p>
+        <h1><span class="t">TARTA</span><span class="sr"> by Mrs.Greenwich</span></h1>
+        <p class="by" aria-hidden="true">by Mrs.Greenwich</p>
+      </div>
+      <div>
+        <dl class="facts">
+          <div><dt>Що</dt><dd>Піца, паста, кава</dd></div>
+          <div><dt>Де</dt><dd>Пекарська вулиця 24, Львів</dd></div>
+          <div><dt>Коли</dt><dd>Щодня 09:00–21:00<span class="st" id="st" hidden></span></dd></div>
+        </dl>
+        <div class="cta">
+          <a class="btn" href="tel:+380503722730">Зателефонувати <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <a class="link" href="https://tarta.choiceqr.com/section:bar-b-a/coffee-by-mrs.-greenwich" target="_blank" rel="noopener">Меню на ChoiceQR</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about sec" id="about">
+  <div class="wrap about__grid">
+    <div class="rv">
+      <p class="eyebrow"><b>01</b> Про нас</p>
+      <div class="num"><span id="n19" data-to="19">19</span><small>років</small></div>
+    </div>
+    <div class="rv">
+      <ol class="rows">
+        <li><span>—</span>Тисячі зустрічей</li>
+        <li><span>—</span>Сотні тисяч шматочків піци</li>
+        <li><span>—</span>Незліченна кількість історій, про які ми навіть не здогадуємося</li>
+      </ol>
+      <p class="src">З допису Mrs.Greenwich в <a class="link" href="https://www.instagram.com/p/De9UhIykZpA/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="menu sec" id="menu">
+  <div class="wrap menu__grid">
+    <div class="menu__img crop rv"><img src="img/ig-02.webp" width="1400" height="1867" alt="Капучино з малюнком на дерев’яному піднос і склянка води" loading="lazy"></div>
+    <div class="rv">
+      <p class="eyebrow"><b>02</b> Меню</p>
+      <h2>Піца, паста, <em>кава</em></h2>
+      <p>Актуальне меню з цінами відкривається на ChoiceQR — там завжди свіжий перелік страв.</p>
+      <ul class="tags"><li>Піца</li><li>Паста</li><li>Кава</li></ul>
+      <a class="btn" href="https://tarta.choiceqr.com/section:bar-b-a/coffee-by-mrs.-greenwich" target="_blank" rel="noopener">Відкрити меню <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="ny" id="box">
+  <div class="crop"><img src="img/ig-03.webp" width="1800" height="2400" alt="Святковий стіл: запечена картопля, м’ясо, салати та закуски" loading="lazy"></div>
+  <div class="card rv">
+    <p class="eyebrow"><b>03</b> До свят</p>
+    <h2>Новорічний бокс <em>by Mrs.Greenwich</em></h2>
+    <p>Ми подбали про меню, щоб ви могли подбати про своє свято. Склад і умови замовлення — за телефоном.</p>
+    <div class="cta">
+      <a class="btn" href="tel:+380503722730">Зателефонувати <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="link" href="https://www.instagram.com/p/DhDrqd3EcT7/" target="_blank" rel="noopener">Допис в Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="contacts sec" id="contacts">
+  <div class="wrap c__grid">
+    <div class="rv">
+      <p class="eyebrow"><b>04</b> Контакти</p>
+      <h2>Де нас знайти</h2>
+      <p class="hours">09:00–21:00<small>щодня, сім днів на тиждень</small></p>
+      <address class="addr">Пекарська вулиця 24, Львів<br><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9F%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D0%B0+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+24+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2" target="_blank" rel="noopener">Відкрити на мапі</a></address>
+    </div>
+    <div class="rv">
+      <a class="phone" href="tel:+380503722730">+380 50 372 27 30</a>
+      <ul class="dl" style="margin-top:28px">
+        <li><a href="mailto:info@mrsgreenwich.com"><span>E-mail</span><b>info@mrsgreenwich.com</b><i aria-hidden="true">→</i></a></li>
+        <li><a href="https://www.instagram.com/mrsgreenwich_cafe/" target="_blank" rel="noopener"><span>Instagram</span><b>@mrsgreenwich_cafe</b><i aria-hidden="true">→</i></a></li>
+        <li><a href="https://tarta.choiceqr.com/section:bar-b-a/coffee-by-mrs.-greenwich" target="_blank" rel="noopener"><span>Меню</span><b>TARTA на ChoiceQR</b><i aria-hidden="true">→</i></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap f__in">
+    <b>TARTA by Mrs.Greenwich</b>
+    <nav aria-label="Підвал"><a class="link" href="#about">Про нас</a><a class="link" href="#menu">Меню</a><a class="link" href="#box">Новорічний бокс</a><a class="link" href="#contacts">Контакти</a></nav>
+    <p class="concept">Попередній концепт від Doba Digital - не опублікований сайт</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr=document.getElementById('hdr'),panel=document.getElementById('panel'),burger=document.getElementById('burger');
+  if(window.Lenis&&!reduce){window.lenis=new Lenis({autoRaf:true,lerp:.07});}
+  function stop(){window.lenis&&window.lenis.stop()}function go(){window.lenis&&window.lenis.start()}
+  function setMenu(o){panel.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);o?stop():go()}
+  burger.addEventListener('click',function(){setMenu(!panel.classList.contains('open'))});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open')){setMenu(false);burger.focus()}});
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');if(!a)return;
+    var t=document.querySelector(a.getAttribute('href'));if(!t)return;
+    e.preventDefault();if(panel.classList.contains('open'))setMenu(false);
+    var off=-(hdr.offsetHeight-1);
+    if(window.lenis){window.lenis.scrollTo(t,{offset:a.getAttribute('href')==='#top'?0:off})}else{t.scrollIntoView({behavior:reduce?'auto':'smooth'})}
+  });
+  function onScroll(){hdr.classList.toggle('solid',scrollY>40)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // live status, Kyiv time
+  try{
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var h=+p.find(function(x){return x.type==='hour'}).value%24,m=+p.find(function(x){return x.type==='minute'}).value;
+    var open=(h*60+m)>=540&&(h*60+m)<1260;var s=document.getElementById('st');
+    s.hidden=false;s.textContent=open?'зараз відчинено':'зараз зачинено';s.classList.toggle('on',open);
+  }catch(e){}
+
+  // reveals + count-up
+  var n=document.getElementById('n19');
+  function count(){if(reduce)return;var t0=null,to=19;(function f(t){if(!t0)t0=t;var k=Math.min((t-t0)/1400,1);n.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(performance.now())}
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.contains(n))count();io.unobserve(e.target)}})},{threshold:.15});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
