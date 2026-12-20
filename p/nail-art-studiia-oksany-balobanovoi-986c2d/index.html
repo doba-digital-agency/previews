@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nail Art Студія Оксани Балобанової — Львів, Дніпровська 7-Б</title>
+<meta name="description" content="Nail Art Студія Оксани Балобанової у Львові: манікюр, покриття гель-лаком і дизайн нігтів. Дніпровська вулиця 7-Б, Пн–Пт 10:00–19:00, +380 96 733 1369.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c42a44'/%3E%3Cpath d='M20 50V14h6l16 24V14h6v36h-6L26 26v24z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,800;1,500&family=Mulish:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="modules.css">
+<style>
+:root{
+  --roama-color-accent:#c42a44;--roama-color-accent-contrast:#fff;--roama-color-surface:#f6dcd8;--roama-color-muted:#5a4a52;
+  --roama-color-border:#e3c3bf;--roama-color-focus:#231b22;--roama-color-on-media:#fff;--roama-color-on-media-text:#231b22;
+  --roama-font-display:'Alegreya',Georgia,serif;--roama-font-body:'Mulish',system-ui,sans-serif;--roama-radius-l:6px;
+  --ink:#231b22;--poppy:#c42a44;--poppy-d:#9e1f35;--blush:#f6dcd8;--sage:#e4ecdc;--white:#fff;--muted:#5a4a52;
+  --ease:cubic-bezier(.45,0,.2,1);--expo:cubic-bezier(.22,1,.36,1);
+  --photo-grade:saturate(.92) contrast(1.03);
+  --pad:clamp(20px,5vw,72px);
+  --roama-space-1:4px;--roama-space-2:8px;--roama-space-3:12px;--roama-space-4:20px;--roama-space-5:28px;--roama-space-6:40px;
+  --roama-duration-fast:.3s;--roama-duration-base:.5s;--roama-duration-reveal:.6s;--roama-text-s:15px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;font:400 17px/1.6 var(--roama-font-body);color:var(--ink);background:var(--white);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--roama-font-display);font-weight:800;line-height:1.08;margin:0;overflow-wrap:normal}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.on-dark :focus-visible,.contacts :focus-visible{outline-color:#fff}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons & links */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--poppy);color:#fff;font:800 16px/1 var(--roama-font-body);text-decoration:none;border-radius:3px;border:2px solid var(--poppy);transition:background-color .6s var(--ease),color .6s var(--ease),border-color .6s var(--ease)}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn--light{background:#fff;color:var(--ink);border-color:#fff}
+.btn--light:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tlink{position:relative;display:inline-block;padding-block:4px;font-weight:600;text-decoration:none}
+.tlink::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(.25);transform-origin:left;transition:transform .6s var(--ease)}
+.tlink:hover::after{transform:scaleX(1)}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:20;background:#fff;box-shadow:0 1px 0 rgba(35,27,34,.12)}
+.hd__in{display:flex;align-items:center;gap:24px;height:68px}
+.brand{font:italic 500 26px/1 var(--roama-font-display);text-decoration:none;white-space:nowrap}
+.brand b{font-style:normal;font-weight:800}
+.brand small{display:none;font:600 12px/1 var(--roama-font-body);letter-spacing:.08em;text-transform:uppercase;margin-left:12px;color:var(--muted)}
+.nav{display:none;margin-left:auto;gap:28px}
+.nav a{position:relative;text-decoration:none;font-weight:600;font-size:15px;padding-block:6px}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--poppy);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.hd .btn{margin-left:auto;min-height:44px;padding:0 20px;font-size:15px}
+@media(min-width:860px){.nav{display:flex}.hd .btn{margin-left:8px}.brand small{display:inline}}
+
+/* hero */
+.hero{display:grid;background:var(--blush);min-height:100svh}
+.hero__txt{padding:104px var(--pad) 40px;align-self:center}
+.kick{display:flex;flex-wrap:wrap;gap:6px 14px;font:800 13px/1.3 var(--roama-font-body);letter-spacing:.1em;text-transform:uppercase;margin:0 0 20px;color:var(--ink)}
+.kick span+span::before{content:"";display:inline-block;width:22px;height:2px;background:var(--poppy);vertical-align:middle;margin-right:14px}
+.hero h1{font-size:clamp(36px,8.6vw,92px);letter-spacing:-.01em}
+.hero h1 em{font-weight:500;font-style:italic;display:block}
+.lead{font-size:clamp(18px,2.2vw,21px);max-width:34ch;margin:22px 0 26px}
+.facts{display:grid;gap:8px;margin:0 0 30px;padding:0;list-style:none;font-weight:600}
+.facts li{display:flex;gap:10px;align-items:baseline}
+.facts span{min-width:3.4rem;font:800 12px/1 var(--roama-font-body);letter-spacing:.1em;text-transform:uppercase;color:var(--poppy-d)}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:800}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#6b6b6b}
+.status.is-open::before{background:#2f8a3e}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.hero__pic{position:relative;min-height:70vw;overflow:hidden}
+.hero__pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:var(--photo-grade)}
+.polish{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,2vw,18px);padding:0 var(--pad);height:34%;pointer-events:none}
+.polish i{display:block;width:clamp(30px,5vw,56px);height:clamp(54px,9vw,96px);border-radius:50% 50% 12px 12px/42% 42% 12px 12px;background:var(--c);box-shadow:0 -6px 0 rgba(255,255,255,.35) inset;transform:translateY(105%);animation:rise 1.1s var(--expo) forwards;animation-delay:calc(.35s + var(--i)*.12s)}
+@keyframes rise{to{transform:translateY(14%)}}
+@media(min-width:900px){
+  .hero{grid-template-columns:5fr 6fr;grid-template-areas:"pic txt"}
+  .hero__pic{grid-area:pic;min-height:100svh}
+  .hero__txt{grid-area:txt;padding:120px var(--pad) 64px clamp(32px,5vw,88px)}
+}
+
+/* services */
+section{position:relative}
+.sec{padding:clamp(64px,9vw,128px) 0}
+.eyebrow{font:800 13px/1 var(--roama-font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--poppy-d);margin:0 0 16px}
+.sec h2{font-size:clamp(32px,5vw,56px);max-width:16ch}
+.rows{list-style:none;margin:clamp(32px,5vw,56px) 0 0;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;padding:26px 0;border-bottom:1px solid rgba(35,27,34,.25);align-items:baseline}
+.rows .n{font:800 15px/1 var(--roama-font-body);color:var(--poppy-d);min-width:2rem}
+.rows h3{font-size:clamp(28px,4.4vw,48px);font-weight:500;font-style:italic;transition:transform .6s var(--ease),color .6s var(--ease)}
+.rows p{grid-column:2;margin:0;color:var(--muted);max-width:52ch}
+.rows li:hover h3{transform:translateX(14px);color:var(--poppy-d)}
+@media(min-width:860px){.rows li{grid-template-columns:4rem 1.1fr 1fr;align-items:center}.rows p{grid-column:3}}
+
+/* gallery */
+.gal{background:var(--sage)}
+.gal__head{display:grid;gap:12px;margin-bottom:36px}
+.gal .roama-panels{--roama-panels-height:clamp(26rem,66svh,34rem);width:100%}
+.gal .roama-panels.is-init>li{min-width:0}
+@media(min-width:768px){
+  .gal .roama-panels.is-init{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;height:var(--roama-panels-height);transition:grid-template-columns .6s var(--ease)}
+  .gal .roama-panels.is-init:has(>li:nth-child(1).is-active){grid-template-columns:5fr 1fr 1fr}
+  .gal .roama-panels.is-init:has(>li:nth-child(2).is-active){grid-template-columns:1fr 5fr 1fr}
+  .gal .roama-panels.is-init:has(>li:nth-child(3).is-active){grid-template-columns:1fr 1fr 5fr}
+  .gal .roama-panels.is-init>li{width:auto;height:auto;flex:none}
+  .gal .roama-panels.is-init figure,.gal .roama-panels.is-init img{width:100%;min-width:0}
+}
+.roama-panels figcaption{color:#fff}
+.roama-panels img{filter:var(--photo-grade)}
+.gal .roama-panels__title{font:italic 500 24px/1.1 var(--roama-font-display)}
+.gal .roama-panels__text{color:#fff;font-size:15px}
+
+/* hours */
+.hours{background:var(--ink);color:#fff}
+.hours .eyebrow{color:var(--blush)}
+.hours__grid{display:grid;gap:40px}
+.big{font:800 clamp(80px,17vw,200px)/.9 var(--roama-font-display);letter-spacing:-.02em;margin:0;color:var(--blush)}
+.big small{display:block;font:800 14px/1.4 var(--roama-font-body);letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-top:16px}
+.week{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.35)}
+.week li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.35);transition:padding .6s var(--ease),background-color .6s var(--ease)}
+.week li.is-today{color:var(--blush);font-weight:800}
+.week li.is-today span:first-child::after{content:" · сьогодні";font-weight:600}
+.addr{margin:28px 0 0;font-size:20px}
+.addr .tlink{color:var(--blush)}
+@media(min-width:900px){.hours__grid{grid-template-columns:6fr 5fr;align-items:end;gap:80px}}
+
+/* contacts */
+.contacts{background:var(--poppy);color:#fff;padding-bottom:clamp(64px,8vw,112px)}
+.contacts h2{font-size:clamp(30px,4.6vw,52px);max-width:18ch}
+.phone{display:block;font:800 clamp(32px,7.2vw,64px)/1.1 var(--roama-font-display);text-decoration:none;margin:28px 0 10px;white-space:nowrap}
+.phone:hover{text-decoration:none}
+.phone span{background:linear-gradient(currentColor,currentColor) 0 100%/0 3px no-repeat;transition:background-size .6s var(--ease)}
+.phone:hover span{background-size:100% 3px}
+.contacts p{margin:0 0 28px;max-width:46ch}
+.contacts .tlink{font-size:19px;margin-right:26px}
+.foot{background:var(--ink);color:#e9dfe3;padding:22px 0;font-size:14px}
+.foot p{margin:0}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--expo),transform .9s var(--expo)}
+.rv.is-in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .polish i{animation:none;transform:translateY(14%)}
+  *{transition-duration:.01s!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NailSalon","name":"Nail Art Студія Оксани Балобанової","telephone":"+380 96 733 1369","email":"ostudio@ukr.net","address":{"@type":"PostalAddress","streetAddress":"Дніпровська вулиця 7-Б","addressLocality":"Львів","addressCountry":"UA"},"openingHours":"Mo-Fr 10:00-19:00"}
+</script>
+</head>
+<body>
+<header class="hd" id="hd">
+  <div class="wrap hd__in" style="width:100%">
+    <a class="brand" href="#top"><b>Nail Art</b> <i>студія</i><small>Оксани Балобанової · Львів</small></a>
+    <nav class="nav" aria-label="Розділи">
+      <a href="#poslugy">Послуги</a><a href="#roboty">Фото</a><a href="#hodyny">Години</a><a href="#kontakty">Контакти</a>
+    </nav>
+    <a class="btn" href="tel:+380967331369">Зв'язатися</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero__txt">
+    <p class="kick"><span>Студія нігтів</span><span>Дніпровська, 7-Б, Львів</span></p>
+    <h1>Nail Art Студія <em>Оксани Балобанової</em></h1>
+    <p class="lead">Манікюр, гель-лак і дизайн нігтів у Львові.</p>
+    <ul class="facts">
+      <li><span>Де</span>Дніпровська вулиця 7-Б, Львів</li>
+      <li><span>Коли</span><div>Пн–Пт 10:00–19:00<br><b class="status" id="status">за київським часом</b></div></li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="tel:+380967331369">Зв'язатися зі студією</a>
+      <a class="tlink" href="mailto:ostudio@ukr.net">Написати на e-mail</a>
+    </div>
+  </div>
+  <div class="hero__pic">
+    <img src="img/ig-01.jpg" width="1080" height="1350" alt="Рука з ніжним манікюром і дрібним малюнком листя на осінньому тлі парку" fetchpriority="high">
+    <div class="polish" aria-hidden="true">
+      <i style="--i:0;--c:#e9b8aa"></i><i style="--i:1;--c:#c42a44"></i><i style="--i:2;--c:#231b22"></i><i style="--i:3;--c:#9bb67f"></i><i style="--i:4;--c:#cfd9e8"></i>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="poslugy">
+  <div class="wrap">
+    <p class="eyebrow rv">Послуги</p>
+    <h2 class="rv">Від чистої форми до малюнка на нігті</h2>
+    <ol class="rows">
+      <li class="rv"><span class="n">01</span><h3>Манікюр</h3><p>Охайна форма й доглянуті руки.</p></li>
+      <li class="rv"><span class="n">02</span><h3>Покриття гель-лаком</h3><p>Нюдові, класичні чи яскраві відтінки.</p></li>
+      <li class="rv"><span class="n">03</span><h3>Nail art</h3><p>Квіткові мотиви, тонкі лінії та акценти на одному чи кількох нігтях.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec gal" id="roboty">
+  <div class="wrap">
+    <div class="gal__head">
+      <p class="eyebrow">Фото</p>
+      <h2>Нігті, які видно на світлі</h2>
+    </div>
+    <ul class="roama-panels" data-roama-panels>
+      <li><figure><img src="img/ig-01.jpg" width="1080" height="1350" loading="lazy" alt="Нюдовий манікюр із малюнком листя на безіменному пальці"><figcaption><span class="roama-panels__title">Нюд і листя</span><span class="roama-panels__text">Ніжне покриття з тонким малюнком на одному нігті.</span></figcaption></figure></li>
+      <li><figure><img src="img/ig-04.jpg" width="1080" height="1080" loading="lazy" alt="Рожевий манікюр із квітковим малюнком на тлі зеленого живоплоту"><figcaption><span class="roama-panels__title">Квітковий акцент</span><span class="roama-panels__text">Рожеве покриття й гілочка з квітами на одному нігті.</span></figcaption></figure></li>
+      <li><figure><img src="img/ig-06.jpg" width="1080" height="1350" loading="lazy" alt="Рука з нюдовим манікюром на тлі кімнатної рослини"><figcaption><span class="roama-panels__title">Чистий нюд</span><span class="roama-panels__text">Рівне світле покриття й одна тонка лінія.</span></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec hours on-dark" id="hodyny">
+  <div class="wrap hours__grid">
+    <div class="rv">
+      <p class="eyebrow">Години роботи</p>
+      <p class="big">10–19<small>Понеділок – п'ятниця</small></p>
+      <p class="addr">Дніпровська вулиця 7-Б, Львів<br><a class="tlink" href="https://www.openstreetmap.org/node/5067285336" rel="noopener">Показати на карті</a></p>
+    </div>
+    <ul class="week rv" id="week">
+      <li data-d="1"><span>Понеділок</span><span>10:00–19:00</span></li>
+      <li data-d="2"><span>Вівторок</span><span>10:00–19:00</span></li>
+      <li data-d="3"><span>Середа</span><span>10:00–19:00</span></li>
+      <li data-d="4"><span>Четвер</span><span>10:00–19:00</span></li>
+      <li data-d="5"><span>П'ятниця</span><span>10:00–19:00</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec contacts" id="kontakty">
+  <div class="wrap">
+    <p class="eyebrow rv" style="color:#fff">Запис</p>
+    <h2 class="rv">Зателефонуйте — і домовимося про зручний час</h2>
+    <a class="phone rv" href="tel:+380967331369"><span>+380 96 733 1369</span></a>
+    <p class="rv">Дніпровська вулиця 7-Б, Львів. Пн–Пт 10:00–19:00.</p>
+    <div class="rv">
+      <a class="btn btn--light" href="tel:+380967331369" style="margin-right:26px;margin-bottom:12px">Зв'язатися зі студією</a>
+      <a class="tlink" href="mailto:ostudio@ukr.net">ostudio@ukr.net</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><p>Попередній концепт від Doba Digital - не опублікований сайт</p></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && window.Lenis){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-68}});}
+  var hd=document.getElementById('hd');
+  function sc(){hd.classList.toggle('is-solid',scrollY>40)}
+  addEventListener('scroll',sc,{passive:true});sc();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  // live status, Kyiv time
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  var g=function(t){return p.find(function(x){return x.type===t}).value};
+  var map={Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6,Sun:7};
+  var d=map[g('weekday')],m=(+g('hour'))*60+(+g('minute'));
+  var open=d<=5&&m>=600&&m<1140;
+  var st=document.getElementById('status');
+  st.textContent=open?'Зараз відчинено':'Зараз зачинено';
+  st.classList.toggle('is-open',open);
+  var li=document.querySelector('#week [data-d="'+d+'"]');if(li)li.classList.add('is-today');
+})();
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
