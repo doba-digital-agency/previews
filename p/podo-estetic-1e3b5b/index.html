@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Podo-Estetic — косметологічний кабінет в Одесі, Марсельська 48</title>
+<meta name="description" content="Podo-Estetic: косметологічний кабінет в Одесі на вулиці Марсельській, 48. Вт–Сб 09:00–20:00. Запис за телефоном 096 460 6199.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230d3b40'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23ff9a90'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Raleway:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{
+  --ink:#072a2e; --petrol:#0d3b40; --aqua:#cdeeea; --ice:#eef8f7; --rose:#ff9a90; --rose-d:#a82f26; --white:#fff; --muted:#3f5b5e;
+  --ease-hover:cubic-bezier(.45,0,.2,1); --dur:.6s; --expo:cubic-bezier(.22,1,.36,1);
+  --pad:clamp(20px,5vw,72px);
+  --head:'Tenor Sans','Raleway',Georgia,serif; --body:'Raleway',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:70px}
+body{font-family:var(--body);font-size:16px;line-height:1.6;color:var(--ink);background:var(--white);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;transition:none}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto 0;z-index:20;color:var(--white);transition:background-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover)}
+.hd.solid{background:var(--ink)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font-family:var(--head);font-size:20px;text-decoration:none;white-space:nowrap}
+.logo i{font-style:normal;color:var(--rose)}
+.nav{display:flex;gap:34px}
+.nav a,.mn a{position:relative;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.04em;padding:6px 0}
+.nav a::after,.mn a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform var(--dur) var(--ease-hover)}
+.nav a:hover::after,.mn a:hover::after{transform:scaleX(1)}
+.hd-r{display:flex;align-items:center;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;font:700 15px/1 var(--body);text-decoration:none;border:1.5px solid var(--rose);background:var(--rose);color:var(--ink);border-radius:2px;cursor:pointer;transition:background-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover),border-color var(--dur) var(--ease-hover)}
+.btn:hover{background:transparent;color:var(--rose)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:14px}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}
+.btn.line:hover{background:var(--rose);border-color:var(--rose);color:var(--ink)}
+.burger{display:none;align-items:center;justify-content:center;min-height:44px;padding:0 16px;background:transparent;border:1.5px solid currentColor;color:inherit;font:600 14px/1 var(--body);border-radius:2px;cursor:pointer;transition:background-color var(--dur) var(--ease-hover),color var(--dur) var(--ease-hover)}
+.burger:hover{background:var(--white);color:var(--ink)}
+.mn{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--petrol);color:var(--white);min-height:100svh;padding-top:68px;display:flex;flex-direction:column;overflow:hidden}
+.hero .wrap{width:100%;flex:1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(28px,5vh,64px)}
+.kick{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-bottom:22px}
+.lead{font-family:var(--head);font-size:clamp(28px,3.4vw,48px);line-height:1.12;max-width:15em;margin-bottom:30px}
+.facts{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.28);margin-bottom:32px;max-width:560px}
+.facts div{display:grid;grid-template-columns:70px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.facts dt{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);padding-top:3px}
+.facts dd{font-size:17px}
+.st{display:inline-block;margin-left:8px;font-size:13px;font-weight:700;padding:2px 10px;border:1px solid currentColor;border-radius:2px}
+.st[data-open="1"]{color:#8fe3c4}.st[data-open="0"]{color:var(--rose)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.qt{font-size:15px;font-weight:600;text-decoration:none;position:relative;padding:6px 0}
+.qt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform-origin:left;transition:transform var(--dur) var(--ease-hover)}
+.qt:hover::after{transform:scaleX(.25)}
+.drop{justify-self:center;width:min(100%,380px);position:relative}
+.drop svg{display:block;width:100%;height:auto;overflow:visible}
+.drop path{fill:none;stroke:var(--rose);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s var(--expo) .3s forwards}
+.drop path.in{stroke:var(--aqua);stroke-width:1;opacity:.5;animation-delay:.8s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.drop .rt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:14%;text-align:center;opacity:0;animation:fade 1s var(--expo) 1.6s forwards}
+.rt b{font-family:var(--head);font-weight:400;font-size:clamp(64px,7vw,104px);line-height:1}
+.rt span{font-size:14px;color:var(--aqua);max-width:12em}
+@keyframes fade{to{opacity:1}}
+.name{container-type:inline-size;padding-inline:var(--pad);padding-bottom:clamp(8px,2vh,24px);max-width:1440px;margin-inline:auto;width:100%}
+h1{font-family:var(--head);font-weight:400;white-space:nowrap;line-height:1.05;font-size:clamp(26px,13.4cqi,230px);letter-spacing:-.01em}
+h1 i{font-style:normal;color:var(--rose)}
+
+/* sections */
+.sec{padding-block:clamp(64px,9vw,136px)}
+.num{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);margin-bottom:18px}
+h2{font-family:var(--head);font-weight:400;font-size:clamp(30px,4.2vw,56px);line-height:1.1}
+.about{background:var(--ice)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,7vw,120px)}
+.about p{font-size:18px;color:var(--muted);max-width:34em;margin-top:24px}
+.rules{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.rules li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #b6d4d0;font-size:17px}
+.rules span{color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:4px}
+.rules b{font-weight:500;text-align:right;overflow-wrap:anywhere}
+.hours{background:var(--aqua)}
+.hours .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.week{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.week li{display:grid;grid-template-columns:clamp(110px,16vw,200px) 1fr auto;gap:clamp(12px,3vw,40px);align-items:center;padding:20px 0;border-bottom:1px solid rgba(7,42,46,.25)}
+.week .d{font-family:var(--head);font-size:clamp(20px,2.2vw,30px)}
+.week .tag{display:inline-block;margin-left:10px;font:700 11px var(--body);letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;background:var(--ink);color:var(--white);border-radius:2px;vertical-align:middle}
+.trk{height:14px;background:rgba(7,42,46,.1);position:relative}
+.trk i{position:absolute;inset:0;background:var(--petrol);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--expo)}
+.week.on .trk i{transform:scaleX(1)}
+.week li:nth-child(2) .trk i{transition-delay:.08s}.week li:nth-child(3) .trk i{transition-delay:.16s}.week li:nth-child(4) .trk i{transition-delay:.24s}.week li:nth-child(5) .trk i{transition-delay:.32s}
+.week .t{font-weight:700;font-size:17px;white-space:nowrap;min-width:6.5em;text-align:right}
+.week .off{color:var(--muted);font-weight:500}
+.week li.today .d{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.scale{display:grid;grid-template-columns:clamp(110px,16vw,200px) 1fr 6.5em;gap:clamp(12px,3vw,40px);font-size:12px;color:var(--muted);margin-top:10px}
+.scale div{display:flex;justify-content:space-between}
+.contact{background:var(--ink);color:var(--white)}
+.contact .num{color:var(--rose)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,100px)}
+.tel{display:inline-block;font-family:var(--head);font-size:clamp(32px,6.2vw,64px);line-height:1.1;text-decoration:none;margin:22px 0 28px;position:relative;white-space:nowrap}
+.tel::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--rose);transform-origin:left;transition:transform var(--dur) var(--ease-hover)}
+.tel:hover::after{transform:scaleX(.3)}
+.clist{list-style:none;padding:0;border-top:1px solid rgba(255,255,255,.3)}
+.clist li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:100px 1fr;gap:12px;font-size:17px}
+.clist span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);padding-top:4px}
+.clist a{overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px;transition:text-decoration-color var(--dur) var(--ease-hover)}
+.clist a:hover{text-decoration-color:var(--rose)}
+.map{background:var(--petrol);min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;padding:clamp(24px,4vw,44px);border:1px solid rgba(255,255,255,.25)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.map p{font-family:var(--head);font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+.map small{color:var(--aqua);font-size:14px}
+.map.loaded{padding:0;border:0}
+footer{background:var(--ink);color:#b7d3d0;border-top:1px solid rgba(255,255,255,.18);padding-block:22px;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--expo),transform .9s var(--expo)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .nav{display:none}.burger{display:inline-flex}
+  .mn{position:fixed;inset:68px 0 auto 0;z-index:19;background:var(--ink);color:var(--white);padding:12px var(--pad) 28px;flex-direction:column;border-top:1px solid rgba(255,255,255,.2);transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity var(--dur) var(--ease-hover),transform var(--dur) var(--ease-hover),visibility 0s linear var(--dur)}
+  .mn.open{display:flex;opacity:1;transform:none;visibility:visible;transition-delay:0s}
+  .mn{display:flex}
+  .mn a{font-family:var(--head);font-size:28px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+  .hero .wrap{grid-template-columns:1fr}
+  .drop{width:min(78%,300px);justify-self:start;order:-1;margin-bottom:-8px}
+  .about .wrap,.contact .wrap{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hd .btn{display:none}
+  .hero{min-height:auto}
+  .drop{display:none}
+  .lead{font-size:30px}
+  .facts div{grid-template-columns:62px 1fr}
+  .acts .btn{width:100%}
+  .week li{grid-template-columns:1fr auto;row-gap:10px}
+  .week .trk{grid-column:1/-1;grid-row:2}
+  .scale{display:none}
+  .clist li{grid-template-columns:1fr;gap:2px}
+  .rules li{flex-direction:column;gap:2px}.rules b{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  .drop path{animation:none;stroke-dashoffset:0}.drop .rt{animation:none;opacity:1}
+  .rv{opacity:1;transform:none;transition:none}.trk i{transform:scaleX(1);transition:none}
+  *{transition-duration:.01s!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Podo-Estetic","telephone":"+380964606199","email":"podo.estetic18@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вулиця Марсельська, 48","addressLocality":"Одеса","postalCode":"65000","addressCountry":"UA"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"20:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"69"},"hasMap":"https://www.google.com/maps/place/?q=place_id:ChIJfZhheNY6xkARsnKQjbqi-kw"}
+</script>
+</head>
+<body>
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Podo-Estetic, на початок">Podo<i>-</i>Estetic</a>
+    <nav class="nav" aria-label="Розділи"><a href="#about">Про кабінет</a><a href="#hours">Години</a><a href="#contacts">Контакти</a></nav>
+    <div class="hd-r">
+      <a class="btn sm" href="tel:+380964606199">Записатися</a>
+      <button class="burger" id="bg" aria-expanded="false" aria-controls="mn">Меню</button>
+    </div>
+  </div>
+</header>
+<nav class="mn" id="mn" aria-label="Розділи сайту"><a href="#about">Про кабінет</a><a href="#hours">Години</a><a href="#contacts">Контакти</a></nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kick">Косметологічний кабінет · Одеса</p>
+      <p class="lead">Догляд за шкірою на Марсельській, 48</p>
+      <dl class="facts">
+        <div><dt>Що</dt><dd>Косметологічний кабінет</dd></div>
+        <div><dt>Де</dt><dd>вул. Марсельська, 48, Одеса</dd></div>
+        <div><dt>Коли</dt><dd>Вт–Сб 09:00–20:00 <span class="st" id="st" hidden></span></dd></div>
+      </dl>
+      <div class="acts">
+        <a class="btn" href="tel:+380964606199">Записатися за телефоном</a>
+        <a class="qt" href="#contacts">Як нас знайти</a>
+      </div>
+    </div>
+    <div class="drop" aria-label="Оцінка в Google 4,8 за 69 відгуками" role="img">
+      <svg viewBox="0 0 300 380" aria-hidden="true"><path pathLength="1" d="M150 12 C150 12 24 150 24 246 C24 316 80 366 150 366 C220 366 276 316 276 246 C276 150 150 12 150 12 Z"/><path class="in" pathLength="1" d="M150 48 C150 48 56 160 56 244 C56 298 98 336 150 336 C202 336 244 298 244 244 C244 160 150 48 150 48 Z"/></svg>
+      <div class="rt"><b>4,8</b><span>Google · 69 відгуків</span></div>
+    </div>
+  </div>
+  <div class="name"><h1>Podo<i>-</i>Estetic</h1></div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="rv">
+      <p class="num">01 · Про кабінет</p>
+      <h2>Косметологічний кабінет в Одесі</h2>
+      <p>Podo-Estetic приймає на вулиці Марсельській, 48. Працюємо з вівторка по суботу, з 09:00 до 20:00. Записатися можна за телефоном — відповімо й підберемо час.</p>
+    </div>
+    <ul class="rules rv" aria-label="Коротко про кабінет">
+      <li><span>Адреса</span><b>вул. Марсельська, 48, Одеса</b></li>
+      <li><span>Графік</span><b>Вт–Сб, 09:00–20:00</b></li>
+      <li><span>Google</span><b>4,8 · 69 відгуків</b></li>
+      <li><span>Запис</span><b><a href="tel:+380964606199">096 460 6199</a></b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec hours" id="hours">
+  <div class="wrap">
+    <div class="top rv"><div><p class="num">02 · Години роботи</p><h2>Вт–Сб, 09:00–20:00</h2></div><a class="btn" style="--x:0" href="tel:+380964606199">Записатися за телефоном</a></div>
+    <ul class="week" id="week">
+      <li data-d="1"><span class="d">Понеділок</span><span class="trk"></span><span class="t off">вихідний</span></li>
+      <li data-d="2"><span class="d">Вівторок</span><span class="trk"><i></i></span><span class="t">09:00–20:00</span></li>
+      <li data-d="3"><span class="d">Середа</span><span class="trk"><i></i></span><span class="t">09:00–20:00</span></li>
+      <li data-d="4"><span class="d">Четвер</span><span class="trk"><i></i></span><span class="t">09:00–20:00</span></li>
+      <li data-d="5"><span class="d">П’ятниця</span><span class="trk"><i></i></span><span class="t">09:00–20:00</span></li>
+      <li data-d="6"><span class="d">Субота</span><span class="trk"><i></i></span><span class="t">09:00–20:00</span></li>
+      <li data-d="0"><span class="d">Неділя</span><span class="trk"></span><span class="t off">вихідний</span></li>
+    </ul>
+    <div class="scale" aria-hidden="true"><span></span><div><span>09</span><span>12</span><span>15</span><span>18</span><span>20</span></div><span></span></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contacts">
+  <div class="wrap">
+    <div class="rv">
+      <p class="num">03 · Контакти</p>
+      <h2>Запишіться за телефоном</h2>
+      <a class="tel" href="tel:+380964606199">096 460 6199</a>
+      <ul class="clist">
+        <li><span>Адреса</span><div>вулиця Марсельська, 48, Одеса, 65000</div></li>
+        <li><span>Години</span><div>Вт–Сб, 09:00–20:00</div></li>
+        <li><span>E-mail</span><div><a href="mailto:podo.estetic18@gmail.com">podo.estetic18@gmail.com</a></div></li>
+        <li><span>Google</span><div><a href="https://www.google.com/maps/place/?q=place_id:ChIJfZhheNY6xkARsnKQjbqi-kw" rel="noopener" target="_blank">Відкрити в Google Maps</a></div></li>
+      </ul>
+    </div>
+    <div class="map rv" id="map">
+      <p>Марсельська, 48</p><small>Мапа завантажиться після натискання</small>
+      <button class="btn line" id="mapbtn" type="button">Показати мапу</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Podo-Estetic · Одеса, вул. Марсельська, 48</span><span>Попередній концепт від Doba Digital - не опублікований сайт</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!rm&&window.Lenis){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-68}});}
+  var hd=document.getElementById('hd'),bg=document.getElementById('bg'),mn=document.getElementById('mn');
+  function sc(){hd.classList.toggle('solid',scrollY>40||mn.classList.contains('open'))}
+  addEventListener('scroll',sc,{passive:true});sc();
+  function menu(o){mn.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.textContent=o?'Закрити':'Меню';if(window.lenis){o?lenis.stop():lenis.start()}sc()}
+  bg.addEventListener('click',function(){menu(!mn.classList.contains('open'))});
+  mn.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&mn.classList.contains('open')){menu(false);bg.focus()}});
+  /* live status, Kyiv time */
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+  var g=function(t){return p.find(function(x){return x.type===t}).value};
+  var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},day=map[g('weekday')],min=(+g('hour'))*60+(+g('minute'));
+  var open=day>=2&&day<=6&&min>=540&&min<1200,st=document.getElementById('st');
+  st.hidden=false;st.dataset.open=open?1:0;st.textContent=open?'зараз відчинено':'зараз зачинено';
+  var td=document.querySelector('.week li[data-d="'+day+'"]');
+  if(td){td.classList.add('today');td.querySelector('.d').insertAdjacentHTML('beforeend','<span class="tag">сьогодні</span>')}
+  /* reveals */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  var wk=document.getElementById('week');
+  new IntersectionObserver(function(es,o){if(es[0].isIntersecting){wk.classList.add('on');o.disconnect()}},{threshold:.3}).observe(wk);
+  /* map after click */
+  document.getElementById('mapbtn').addEventListener('click',function(){
+    var m=document.getElementById('map');m.innerHTML='<iframe title="Мапа: Марсельська, 48, Одеса" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%9C%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B0%2C%2048%2C%20%D0%9E%D0%B4%D0%B5%D1%81%D0%B0&output=embed"></iframe>';m.classList.add('loaded');
+  });
+})();
+</script>
+</body>
+</html>
