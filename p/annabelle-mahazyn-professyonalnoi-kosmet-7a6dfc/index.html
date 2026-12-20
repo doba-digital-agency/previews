@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnnaBelle — магазин професійної косметики в Одесі</title>
+<meta name="description" content="AnnaBelle — магазин професійної косметики на Райдужному масиві 8В в Одесі. Пн–Пт 11:00–19:00, Сб 11:00–17:00. Телефон +380 93 512 1711.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2315171c'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23ff8fb7'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+<style>
+:root{
+  --ink:#15171c; --ink2:#20232b; --rose:#c2255c; --rose-d:#a01b4a; --rose-l:#ff8fb7;
+  --blush:#fbe9f0; --silver:#eceef1; --white:#fff; --muted:#4d525e; --line:#d6d9de;
+  --ease-hover:cubic-bezier(.45,0,.2,1); --ease-out:cubic-bezier(.22,1,.36,1);
+  --display:'Tenor Sans','Georgia',serif; --text:'Onest',system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:72px}
+body{font:400 16px/1.6 var(--text);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose-l);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:var(--pad)}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;border-bottom:1px solid #ffffff22}
+.hd .wrap{display:flex;align-items:center;gap:24px;min-height:64px}
+.logo{font:400 22px/1 var(--display);text-decoration:none;letter-spacing:.02em;margin-right:auto}
+.logo i{color:var(--rose-l);font-style:normal}
+.nav{display:flex;gap:28px}
+.nav a,.lk{position:relative;text-decoration:none;font-size:14px;padding:6px 0;display:inline-block}
+.nav a::after,.lk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease-hover)}
+.nav a:hover::after,.lk:hover::after{transform:scaleX(1)}
+.st{font-size:13px;display:flex;align-items:center;gap:8px;color:#d7dae0}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:#8b909b}
+.st.on::before{background:#5fd48a}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border:1.5px solid var(--rose);background:var(--rose);color:#fff;text-decoration:none;font-weight:600;font-size:16px;border-radius:2px;transition:background-color .6s var(--ease-hover),color .6s var(--ease-hover),border-color .6s var(--ease-hover),transform .6s var(--ease-hover)}
+.btn:hover{background:#fff;color:var(--rose-d);border-color:#fff}
+.btn--ghost{background:transparent;border-color:#ffffff66;color:#fff}
+.btn--ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+.hd .btn{min-height:40px;padding:0 18px;font-size:14px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:clamp(28px,5vw,64px) 0 clamp(40px,6vw,88px);overflow:hidden}
+.kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-l);display:flex;gap:14px;align-items:center;margin-bottom:clamp(8px,2vw,24px)}
+.kick::after{content:"";height:1px;flex:1;background:#ffffff33}
+h1{font:400 clamp(44px,15.2vw,220px)/1 var(--display);white-space:nowrap;letter-spacing:-.01em;margin-left:-.04em}
+.hero__grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,5vw,80px);align-items:end;margin-top:clamp(16px,3vw,40px)}
+.lead{font:400 clamp(20px,2.4vw,30px)/1.3 var(--display);max-width:22ch}
+.facts{margin:24px 0 28px;border-top:1px solid #ffffff33}
+.facts div{display:grid;grid-template-columns:78px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff33;font-size:16px}
+.facts dt{color:var(--rose-l);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding-top:4px}
+.facts dd{margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.lk{color:#fff}
+.bottles{width:100%;max-width:460px;justify-self:end}
+.bottles path,.bottles rect,.bottles ellipse,.bottles line{fill:none;stroke:var(--rose-l);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.bottles .liq{stroke:none;fill:var(--rose);animation:rise 1.2s var(--ease-out) .2s both;transform-origin:50% 100%;transform-box:fill-box}
+@keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+/* sections */
+section{padding:clamp(56px,9vw,128px) 0}
+.num{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);margin-bottom:16px;display:block}
+h2{font:400 clamp(30px,4.6vw,60px)/1.1 var(--display);max-width:20ch}
+.cat{background:var(--blush)}
+.cat .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,6vw,96px);align-items:end}
+.cat p{font-size:18px;color:var(--muted);max-width:44ch;margin:20px 0 28px}
+.cat .btn{background:var(--ink);border-color:var(--ink)}
+.cat .btn:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+.ticks{list-style:none;padding:0;border-top:1.5px solid var(--ink)}
+.ticks li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #15171c33;font:400 clamp(20px,2.4vw,30px)/1.2 var(--display)}
+.ticks span{font:500 13px var(--text);color:var(--rose-d);align-self:center;letter-spacing:.1em;text-transform:uppercase}
+
+.info{background:var(--silver)}
+.label{background:#fff;border:1.5px solid var(--ink);display:grid;grid-template-columns:1fr 1fr;margin-top:40px}
+.label>div{padding:clamp(22px,3.4vw,48px)}
+.label>div+div{border-left:1.5px solid var(--ink)}
+.label h3{font:400 13px var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d);margin-bottom:18px}
+.week{list-style:none;padding:0}
+.week li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font:400 clamp(22px,2.6vw,34px)/1.1 var(--display)}
+.week li.today{color:var(--rose-d)}
+.week li.today em{font:500 12px var(--text);font-style:normal;background:var(--rose);color:#fff;padding:3px 8px;align-self:center;border-radius:2px;order:-1;margin-right:auto;margin-left:12px}
+.week b{font-weight:400}
+.addr{font:400 clamp(24px,3vw,38px)/1.2 var(--display);margin-bottom:20px}
+.addr small{display:block;font:400 15px var(--text);color:var(--muted);margin-top:8px}
+.maplk{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.btn--dark{background:var(--ink);border-color:var(--ink)}
+.btn--dark:hover{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.map{margin-top:28px;height:0;overflow:hidden;border:0}
+.map.open{height:min(420px,70vw);border:1.5px solid var(--ink)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+
+.contact{background:var(--rose);color:#fff}
+.contact .num{color:#fff;opacity:.9}
+.tel{display:block;font:400 clamp(34px,7.4vw,64px)/1.05 var(--display);text-decoration:none;margin:12px 0 36px;width:max-content;max-width:100%;position:relative}
+.tel::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:#fff;transform:scaleX(.0);transform-origin:left;transition:transform .6s var(--ease-hover)}
+.tel:hover::after{transform:scaleX(1)}
+.rows{border-top:1px solid #ffffff66;max-width:760px}
+.rows a,.rows div{display:grid;grid-template-columns:120px 1fr auto;gap:16px;padding:16px 0;border-bottom:1px solid #ffffff66;text-decoration:none;font-size:17px;transition:padding .6s var(--ease-hover)}
+.rows a:hover{padding-left:12px}
+.rows span:first-child{font-size:12px;letter-spacing:.12em;text-transform:uppercase;align-self:center}
+.rows a::after{content:"→"}
+.rows div::after{content:""}
+.ft{background:var(--ink);color:#c9ccd4;font-size:14px;padding:28px 0}
+.ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nav,.st{display:none}
+  .hero__grid,.cat .wrap,.label{grid-template-columns:1fr}
+  .bottles{max-width:340px;justify-self:start;order:-1}
+  .hero__grid{align-items:start}
+  .label>div+div{border-left:0;border-top:1.5px solid var(--ink)}
+}
+@media (max-width:560px){
+  .hd .wrap{gap:12px;min-height:58px}
+  .logo{font-size:20px}
+  .hd .btn{padding:0 14px}
+  .bottles{display:none}
+  .facts div{grid-template-columns:64px 1fr}
+  .acts .btn{width:100%}
+  .rows a,.rows div{grid-template-columns:84px 1fr auto;font-size:15px}
+  .rows a span:nth-child(2),.rows div span:nth-child(2){overflow-wrap:anywhere}
+}
+@media (prefers-reduced-motion:reduce){
+  .bottles,.bottles *{animation:none!important;transform:none!important}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01s!important}
+}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap">
+    <a class="logo" href="#top">Anna<i>Belle</i></a>
+    <nav class="nav" aria-label="Розділи">
+      <a href="#catalog">Каталог</a><a href="#info">Години й адреса</a><a href="#contacts">Контакти</a>
+    </nav>
+    <span class="st" id="st" aria-live="polite">Пн–Пт 11–19 · Сб 11–17</span>
+    <a class="btn" href="tel:+380935121711">Подзвонити</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <p class="kick">Магазин професійної косметики · Одеса</p>
+    <h1>AnnaBelle</h1>
+    <div class="hero__grid">
+      <div>
+        <p class="lead">Професійна косметика — каталог, адреса й години в одному місці.</p>
+        <dl class="facts">
+          <div><dt>Де</dt><dd>Райдужний масив 8В, Одеса</dd></div>
+          <div><dt>Коли</dt><dd>Пн–Пт 11:00–19:00, Сб 11:00–17:00</dd></div>
+        </dl>
+        <div class="acts">
+          <a class="btn" href="tel:+380935121711">Зателефонувати</a>
+          <a class="lk" href="#info">Знайти магазин на мапі →</a>
+        </div>
+      </div>
+      <svg class="bottles" viewBox="0 0 460 360" role="img" aria-label="Контури флакона з дозатором, баночки та тюбика">
+        <g class="b1">
+          <rect pathLength="1" x="40" y="130" width="96" height="210" rx="10"/>
+          <rect class="liq" x="43" y="250" width="90" height="87" rx="8"/>
+          <path pathLength="1" d="M72 130v-30h32v30M64 100h48M88 100V70h44"/>
+        </g>
+        <g class="b2">
+          <rect pathLength="1" x="168" y="240" width="130" height="100" rx="8"/>
+          <rect pathLength="1" x="162" y="212" width="142" height="28" rx="5"/>
+          <rect class="liq" x="171" y="288" width="124" height="49" rx="6"/>
+        </g>
+        <g class="b3">
+          <path pathLength="1" d="M330 340l12-200h50l12 200z"/>
+          <path pathLength="1" d="M346 140l-3-30h42l-3 30M350 110v-22h34v22"/>
+        </g>
+        <line pathLength="1" x1="20" y1="342" x2="440" y2="342"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<section class="cat" id="catalog">
+  <div class="wrap">
+    <div class="rv">
+      <span class="num">01 · Каталог</span>
+      <h2>Професійна косметика</h2>
+      <p>Повний каталог товарів магазин веде на власному сайті. Питання про наявність — телефоном у години роботи.</p>
+      <a class="btn" href="http://www.annabelle.com.ua" target="_blank" rel="noopener">Відкрити каталог ↗</a>
+    </div>
+    <ul class="ticks rv">
+      <li>Каталог онлайн <span>annabelle.com.ua</span></li>
+      <li>Магазин в Одесі <span>Райдужний масив 8В</span></li>
+      <li>Питання телефоном <span>093 512 17 11</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="info" id="info">
+  <div class="wrap">
+    <span class="num rv">02 · Як знайти</span>
+    <h2 class="rv">Години роботи й адреса</h2>
+    <div class="label rv">
+      <div>
+        <h3>Години роботи</h3>
+        <ul class="week" id="week">
+          <li data-d="1,2,3,4,5"><span>Пн–Пт</span><b>11:00–19:00</b></li>
+          <li data-d="6"><span>Сб</span><b>11:00–17:00</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Адреса</h3>
+        <p class="addr">Райдужний масив, 8В<small>Одеса, Лиманка, 65125</small></p>
+        <div class="maplk">
+          <button class="btn btn--dark" id="mapbtn" type="button" aria-expanded="false" aria-controls="map">Показати мапу</button>
+          <a class="btn btn--line" href="https://www.google.com/maps/place/?q=place_id:ChIJkwcYEwEzxkARQKUXaLnfhZA" target="_blank" rel="noopener">Відкрити в Google Maps</a>
+        </div>
+      </div>
+    </div>
+    <div class="map" id="map" role="region" aria-label="Мапа магазину"></div>
+  </div>
+</section>
+
+<section class="contact" id="contacts">
+  <div class="wrap">
+    <span class="num">03 · Контакти</span>
+    <a class="tel" href="tel:+380935121711">+380 93 512 1711</a>
+    <div class="rows">
+      <a href="mailto:annabellekosm@gmail.com"><span>E-mail</span><span>annabellekosm@gmail.com</span></a>
+      <a href="http://www.annabelle.com.ua" target="_blank" rel="noopener"><span>Сайт</span><span>annabelle.com.ua</span></a>
+      <div><span>Адреса</span><span>Райдужний масив 8В, Одеса</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ft"><div class="wrap"><span>AnnaBelle · Одеса</span><span>Попередній концепт від Doba Digital - не опублікований сайт</span></div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(window.Lenis&&!rm){window.lenis=new Lenis({autoRaf:true,lerp:.07});
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();window.lenis.scrollTo(t,{offset:-64})}})})}
+  // live status, Kyiv time
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),g={};
+  p.forEach(function(x){g[x.type]=x.value});
+  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g.weekday],m=(+g.hour%24)*60+(+g.minute),open=false,close=0;
+  if(wd>=1&&wd<=5){open=m>=660&&m<1140;close=19}else if(wd===6){open=m>=660&&m<1020;close=17}
+  var st=document.getElementById('st');
+  st.textContent=open?'Зараз відчинено · до '+close+':00':'Зараз зачинено';
+  st.classList.toggle('on',open);
+  document.querySelectorAll('#week li').forEach(function(li){if(li.dataset.d.split(',').indexOf(String(wd))>-1){li.classList.add('today');li.insertAdjacentHTML('beforeend','<em>сьогодні</em>')}});
+  // map after click
+  var b=document.getElementById('mapbtn'),mp=document.getElementById('map');
+  b.addEventListener('click',function(){
+    var o=!mp.classList.contains('open');
+    if(o&&!mp.firstChild){mp.innerHTML='<iframe title="Мапа: Райдужний масив 8В, Одеса" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q='+encodeURIComponent('Райдужний масив 8В, Одеса')+'&hl=uk&z=16&output=embed"></iframe>'}
+    mp.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Сховати мапу':'Показати мапу';
+  });
+  // reveals
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
