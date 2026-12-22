@@ -1,0 +1,2 @@
+- pour.webp - https://stocksnap.io/photo/barista-latte-DTKOOFPC06 - Burst - CC0 1.0
+- table.webp - https://stocksnap.io/photo/coffee-cappuccino-9QUVG8OY1I - Vicky Gu - CC0 1.0
