@@ -14,10 +14,10 @@
 <style>
 :root{
   --ink:#0b1724; --navy:#17314a; --amber:#ffb44a; --amber-d:#7a4300; --mist:#eef1f4; --white:#fff; --muted:#43515f; --line:rgba(255,255,255,.22);
-  --roama-color-bg:var(--mist); --roama-color-surface:var(--white); --roama-color-text:var(--ink); --roama-color-muted:var(--muted);
-  --roama-color-accent:var(--amber); --roama-color-accent-contrast:var(--ink); --roama-color-border:var(--line); --roama-color-focus:var(--amber);
-  --roama-color-on-media:#fff; --roama-color-on-media-text:#0b1724; --roama-color-stage:var(--navy); --roama-color-on-stage:#fff; --roama-color-accent-on-stage:var(--amber);
-  --roama-font-display:'Old Standard TT',Georgia,serif; --roama-font-body:'Jost',system-ui,sans-serif;
+  --pageui-color-bg:var(--mist); --pageui-color-surface:var(--white); --pageui-color-text:var(--ink); --pageui-color-muted:var(--muted);
+  --pageui-color-accent:var(--amber); --pageui-color-accent-contrast:var(--ink); --pageui-color-border:var(--line); --pageui-color-focus:var(--amber);
+  --pageui-color-on-media:#fff; --pageui-color-on-media-text:#0b1724; --pageui-color-stage:var(--navy); --pageui-color-on-stage:#fff; --pageui-color-accent-on-stage:var(--amber);
+  --pageui-font-display:'Old Standard TT',Georgia,serif; --pageui-font-body:'Jost',system-ui,sans-serif;
   --photo-grade:saturate(.9) contrast(1.04) brightness(.97);
   --ease:cubic-bezier(.45,0,.2,1); --hov:.6s;
   --gut:clamp(20px,4vw,48px); --maxw:1240px;
@@ -95,14 +95,14 @@ h1{font-size:clamp(44px,25cqi,360px);white-space:nowrap;line-height:.95;letter-s
 .resto h2{font:italic 400 clamp(56px,10vw,140px)/.9 'Old Standard TT',serif}
 .resto__head p{font-size:clamp(18px,1.8vw,22px);margin:0 0 20px;max-width:34ch}
 .resto__head .tl{color:#fff}
-.roama-panels img{filter:var(--photo-grade)}
-.roama-panels{width:100%;--roama-panels-height:clamp(340px,52vw,520px)}
+.pageui-panels img{filter:var(--photo-grade)}
+.pageui-panels{width:100%;--pageui-panels-height:clamp(340px,52vw,520px)}
 @media (min-width:768px){
-  .roama-panels.is-init{display:grid;grid-template-columns:5fr 1fr 1fr 1fr;grid-auto-flow:column;transition:grid-template-columns var(--hov) var(--ease)}
-  .roama-panels.is-init:has(>li:nth-child(2).is-active){grid-template-columns:1fr 5fr 1fr 1fr}
-  .roama-panels.is-init:has(>li:nth-child(3).is-active){grid-template-columns:1fr 1fr 5fr 1fr}
-  .roama-panels.is-init:has(>li:nth-child(4).is-active){grid-template-columns:1fr 1fr 1fr 5fr}
-  .roama-panels.is-init>li{min-width:0;height:100%}
+  .pageui-panels.is-init{display:grid;grid-template-columns:5fr 1fr 1fr 1fr;grid-auto-flow:column;transition:grid-template-columns var(--hov) var(--ease)}
+  .pageui-panels.is-init:has(>li:nth-child(2).is-active){grid-template-columns:1fr 5fr 1fr 1fr}
+  .pageui-panels.is-init:has(>li:nth-child(3).is-active){grid-template-columns:1fr 1fr 5fr 1fr}
+  .pageui-panels.is-init:has(>li:nth-child(4).is-active){grid-template-columns:1fr 1fr 1fr 5fr}
+  .pageui-panels.is-init>li{min-width:0;height:100%}
 }
 
 /* promos */
@@ -245,11 +245,11 @@ footer{background:var(--ink);color:#c9d3dc;padding:22px 0;font-size:14px}
         <a class="tl" href="tel:+380577867120">Замовити столик за телефоном</a>
       </div>
     </div>
-    <ul class="roama-panels" data-roama-panels>
-      <li><figure><img src="photos/04.jpg" width="1140" height="481" loading="lazy" alt="Зал ресторану Personage з білими скатертинами та темними колонами"><figcaption><span class="roama-panels__title">Зал</span><span class="roama-panels__text">Ресторан Personage, цілодобово.</span></figcaption></figure></li>
-      <li><figure><img src="photos/06.jpg" width="1140" height="481" loading="lazy" alt="Барна стійка ресторану на тлі червоної стіни"><figcaption><span class="roama-panels__title">Бар</span><span class="roama-panels__text">Барна стійка ресторану.</span></figcaption></figure></li>
-      <li><figure><img src="photos/05.jpg" width="1140" height="481" loading="lazy" alt="Карпаччо з лосося з ікрою щуки та листям салату"><figcaption><span class="roama-panels__title">Карпаччо з лосося</span><span class="roama-panels__text">З ікрою щуки та салатним листям.</span></figcaption></figure></li>
-      <li><figure><img src="photos/07.jpg" width="1140" height="481" loading="lazy" alt="Крем-брюле з ягодами та цукровою павутинкою"><figcaption><span class="roama-panels__title">Крем-брюле</span><span class="roama-panels__text">З ягодами та грушами із шафраном.</span></figcaption></figure></li>
+    <ul class="pageui-panels" data-pageui-panels>
+      <li><figure><img src="photos/04.jpg" width="1140" height="481" loading="lazy" alt="Зал ресторану Personage з білими скатертинами та темними колонами"><figcaption><span class="pageui-panels__title">Зал</span><span class="pageui-panels__text">Ресторан Personage, цілодобово.</span></figcaption></figure></li>
+      <li><figure><img src="photos/06.jpg" width="1140" height="481" loading="lazy" alt="Барна стійка ресторану на тлі червоної стіни"><figcaption><span class="pageui-panels__title">Бар</span><span class="pageui-panels__text">Барна стійка ресторану.</span></figcaption></figure></li>
+      <li><figure><img src="photos/05.jpg" width="1140" height="481" loading="lazy" alt="Карпаччо з лосося з ікрою щуки та листям салату"><figcaption><span class="pageui-panels__title">Карпаччо з лосося</span><span class="pageui-panels__text">З ікрою щуки та салатним листям.</span></figcaption></figure></li>
+      <li><figure><img src="photos/07.jpg" width="1140" height="481" loading="lazy" alt="Крем-брюле з ягодами та цукровою павутинкою"><figcaption><span class="pageui-panels__title">Крем-брюле</span><span class="pageui-panels__text">З ягодами та грушами із шафраном.</span></figcaption></figure></li>
     </ul>
   </div>
 </section>
