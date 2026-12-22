@@ -4,12 +4,12 @@ const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
 export function isModule(value) {
   return Boolean(value && typeof value.name === 'string' && typeof value.selector === 'string' && typeof value.init === 'function');
 }
-export function createModuleRegistry({ win, roama, modules }) {
+export function createModuleRegistry({ win, pageui, modules }) {
   const doc = win.document;
   const reducedQuery = win.matchMedia(REDUCED_MOTION);
   const list = modules.filter((module) => {
     if (isModule(module)) return true;
-    win.console.error('[roama] a module must export { name, selector, init(root, ctx) }', module);
+    win.console.error('[pageui] a module must export { name, selector, init(root, ctx) }', module);
     return false;
   });
   const running = new Map();
@@ -18,7 +18,7 @@ export function createModuleRegistry({ win, roama, modules }) {
       throw error;
     });
   const context = (module, root, cleanups) => ({
-    roama,
+    pageui,
     reducedMotion: () => reducedQuery.matches,
     media(spec) {
       const media = createMedia(win, spec);
@@ -28,7 +28,7 @@ export function createModuleRegistry({ win, roama, modules }) {
     options: (schema) => readOptions(root, module.name, schema, (message) => win.console.warn(message)),
     label: (key, fallback) => label(root, module.name, key, fallback),
     emit(type, detail = {}, target = root) {
-      target.dispatchEvent(new win.CustomEvent(`roama:${module.name}:${type}`, { bubbles: true, detail }));
+      target.dispatchEvent(new win.CustomEvent(`pageui:${module.name}:${type}`, { bubbles: true, detail }));
     },
   });
   const rootsIn = (container, selector) => {
