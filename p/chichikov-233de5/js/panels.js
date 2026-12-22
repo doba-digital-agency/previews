@@ -11,21 +11,21 @@ const HOVER_INTENT = 90;
 const KEEP_IN_PLACE = 700;
 export default {
   name: 'panels',
-  selector: '[data-roama-panels]',
+  selector: '[data-pageui-panels]',
   init(root, ctx) {
     const items = [...root.children].filter((child) => child.tagName === 'LI');
     if (items.length < 2) {
-      root.ownerDocument.defaultView.console.warn('[roama] data-roama-panels needs at least two <li> items');
+      root.ownerDocument.defaultView.console.warn('[pageui] data-pageui-panels needs at least two <li> items');
       return { destroy() {} };
     }
     const options = ctx.options({ start: { type: 'number', min: 0, default: 0 } });
-    root.style.setProperty('--roama-panels-count', String(items.length));
+    root.style.setProperty('--pageui-panels-count', String(items.length));
     const targets = items.map((item) => {
-      item.classList.add('roama-panels__item');
+      item.classList.add('pageui-panels__item');
       const own = item.querySelector(FOCUSABLE);
       if (own) return own;
       item.tabIndex = 0;
-      item.dataset.roamaPanelsTab = '';
+      item.dataset.pageuiPanelsTab = '';
       return item;
     });
     let active = -1;
@@ -59,7 +59,7 @@ export default {
         const moved = item.getBoundingClientRect().top - top;
         if (Math.abs(moved) > 0.5) {
           const y = win.scrollY + moved;
-          if (ctx.roama?.scroll?.to) ctx.roama.scroll.to(y, { immediate: true });
+          if (ctx.pageui?.scroll?.to) ctx.pageui.scroll.to(y, { immediate: true });
           else win.scrollTo(0, y);
         }
         anchorFrame = now < until ? win.requestAnimationFrame(step) : 0;
@@ -111,10 +111,10 @@ export default {
         for (const item of items) {
           item.removeEventListener('pointerenter', onPointerEnter);
           item.removeEventListener('pointerleave', onPointerLeave);
-          item.classList.remove('roama-panels__item', 'is-active');
-          if (item.dataset.roamaPanelsTab !== undefined) {
+          item.classList.remove('pageui-panels__item', 'is-active');
+          if (item.dataset.pageuiPanelsTab !== undefined) {
             item.removeAttribute('tabindex');
-            delete item.dataset.roamaPanelsTab;
+            delete item.dataset.pageuiPanelsTab;
           }
         }
         win.clearTimeout(hoverTimer);
@@ -123,7 +123,7 @@ export default {
         root.removeEventListener('focusin', onFocusIn);
         root.removeEventListener('click', onClick);
         root.removeEventListener('keydown', onKeyDown);
-        root.style.removeProperty('--roama-panels-count');
+        root.style.removeProperty('--pageui-panels-count');
       },
     };
   },
