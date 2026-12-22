@@ -2,7 +2,7 @@ const BREAKPOINT = /^\s*(\d+(?:\.\d+)?)\s*(?:px)?\s*,\s*(min|max)\s*$/i;
 export function parseBreakpoint(spec) {
   const match = BREAKPOINT.exec(String(spec ?? ''));
   if (!match) {
-    throw new RangeError(`[roama] breakpoint "${spec}" must be "<px>,<min|max>", for example "767,max" or "768,min"`);
+    throw new RangeError(`[pageui] breakpoint "${spec}" must be "<px>,<min|max>", for example "767,max" or "768,min"`);
   }
   const px = Number(match[1]);
   const type =  (match[2].toLowerCase());
@@ -10,7 +10,7 @@ export function parseBreakpoint(spec) {
   return { px, type, query };
 }
 export const kebab = (name) => name.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
-export const attributeName = (module, option) => `data-roama-${module}${option ? `-${kebab(option)}` : ''}`;
+export const attributeName = (module, option) => `data-pageui-${module}${option ? `-${kebab(option)}` : ''}`;
 export function readOptions(element, module, schema, warn = () => {}) {
   const options = {};
   for (const [name, spec] of Object.entries(schema)) {
@@ -18,7 +18,7 @@ export function readOptions(element, module, schema, warn = () => {}) {
     const raw = element.getAttribute(attribute);
     const fallback = spec.default ?? (spec.type === 'boolean' ? false : null);
     const invalid = (why) => {
-      warn(`[roama] ${attribute}="${raw}": ${why}; using ${JSON.stringify(fallback)}`);
+      warn(`[pageui] ${attribute}="${raw}": ${why}; using ${JSON.stringify(fallback)}`);
       return fallback;
     };
     if (raw === null) {
