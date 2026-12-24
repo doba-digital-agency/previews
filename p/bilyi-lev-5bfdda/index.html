@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Білий Лев: ресторан у Львові, вулиця Лесі Українки, 15</title>
+<meta name="description" content="Ресторан «Білий Лев» на вулиці Лесі Українки, 15 у Львові. Щодня з 12:00 до 02:00. Забронюйте стіл телефоном 067 675 5123, а дорогу знайдіть на карті.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff7a2f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23141a2e'%3E%D0%91%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Commissioner:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Білий Лев","telephone":"067 675 5123","email":"whitelion.lviv@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вулиця Лесі Українки, 15","addressLocality":"Львів","postalCode":"79000","addressCountry":"UA"},"openingHours":"Mo-Su 12:00-02:00"}</script>
+</head>
+<body>
+
+<header class="top">
+  <nav aria-label="Розділи сторінки">
+    <a href="#hours">Години</a>
+    <a href="#table">Стіл</a>
+    <a href="#way">Адреса</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="hours" aria-labelledby="name">
+  <div class="hero__name"><h1 id="name">Білий Лев</h1></div>
+  <div class="hero__info">
+    <p class="hero__what">Ресторан у Львові на вулиці Лесі Українки, 15</p>
+    <p class="hero__when">Щодня з 12:00 до 02:00</p>
+    <a class="btn" id="heroCall" href="tel:+380676755123">Подзвонити, щоб забронювати стіл</a>
+    <p><a class="link" href="#way">Як дістатися</a></p>
+  </div>
+  <figure class="dial">
+    <svg viewBox="0 0 400 400" role="img" aria-label="Добовий циферблат: ресторан відчинений з 12:00 до 02:00">
+      <circle class="dial__face" cx="200" cy="200" r="190"/>
+      <g id="ticks"></g>
+      <circle class="dial__track" cx="200" cy="200" r="142"/>
+      <path class="dial__open" pathLength="100" d="M200 342 A142 142 0 1 1 271 77"/>
+      <g class="dial__nums">
+        <text x="200" y="36">00</text><text x="370" y="206">06</text><text x="200" y="378">12</text><text x="30" y="206">18</text>
+        <text x="288" y="55">02</text>
+      </g>
+      <g id="hand" hidden><line x1="200" y1="200" x2="200" y2="200" /><circle cx="200" cy="58" r="11"/></g>
+    </svg>
+    <figcaption class="dial__center">
+      <span class="dial__state" id="state">12:00–02:00</span>
+      <span class="dial__until" id="until">щодня</span>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="night" aria-labelledby="late">
+  <h2 id="late">Вечір не закінчується опівночі</h2>
+  <div class="night__cols">
+    <p>Двері відчинені з полудня і до другої години ночі, усі сім днів тижня.</p>
+    <p class="night__rate">Оцінка гостей у Google: 4,4 з 5.<br>Відгуків: 4579.</p>
+  </div>
+</section>
+
+<section class="table" id="table" aria-labelledby="tableTitle">
+  <div>
+    <h2 id="tableTitle">Підготуйте бронь за пів хвилини</h2>
+    <p>Виберіть гостей і час, а потім прочитайте готову фразу телефоном. Сторінка нічого не надсилає.</p>
+  </div>
+  <form class="book" id="book">
+    <fieldset>
+      <legend>Скільки вас буде</legend>
+      <div class="chips">
+        <label><input type="radio" name="guests" value="двох" checked><span>2</span></label>
+        <label><input type="radio" name="guests" value="трьох"><span>3</span></label>
+        <label><input type="radio" name="guests" value="чотирьох"><span>4</span></label>
+        <label><input type="radio" name="guests" value="шістьох"><span>6</span></label>
+        <label><input type="radio" name="guests" value="вісьмох"><span>8</span></label>
+      </div>
+    </fieldset>
+    <label class="field">О котрій
+      <select name="time" id="time"></select>
+    </label>
+    <output class="phrase" id="phrase" aria-live="polite">«Доброго дня! Хочу забронювати стіл для двох на 19:00».</output>
+    <a class="btn" href="tel:+380676755123">Подзвонити 067 675 5123</a>
+  </form>
+</section>
+
+<section class="way" id="way" aria-labelledby="wayTitle">
+  <div class="way__text">
+    <h2 id="wayTitle">вулиця Лесі Українки,&nbsp;15</h2>
+    <p>Львів, 79000</p>
+    <p><a class="link" href="https://www.google.com/maps/place/?q=place_id:ChIJA_XGYG3dOkcRJGZ2h5WD3ng" target="_blank" rel="noopener">Відкрити в Google Maps ↗</a></p>
+  </div>
+  <div class="way__map" id="map">
+    <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <path d="M-20 210 L420 120M60 -20 L150 320M290 -20 L330 320M-20 60 L420 30" />
+      <circle cx="196" cy="166" r="26"/><circle class="dot" cx="196" cy="166" r="9"/>
+    </svg>
+    <button type="button" class="btn btn--ink" id="showMap">Показати карту</button>
+  </div>
+</section>
+
+<section class="contacts" id="contacts" aria-labelledby="cTitle">
+  <h2 id="cTitle">Чекаємо на ваш дзвінок</h2>
+  <p class="contacts__phone"><a href="tel:+380676755123">067 675 5123</a></p>
+  <ul>
+    <li><a class="link" href="mailto:whitelion.lviv@gmail.com">whitelion.lviv@gmail.com</a></li>
+    <li>вулиця Лесі Українки, 15, Львів</li>
+    <li>Щодня з 12:00 до 02:00</li>
+  </ul>
+  <p class="concept">Попередній концепт від Doba Digital - не опублікований сайт</p>
+</section>
+</main>
+
+<div class="dock" id="dock">
+  <a class="dock__name" href="#hours">Білий Лев</a>
+  <nav aria-label="Швидка навігація">
+    <a href="#table">Стіл</a>
+    <a href="#way">Адреса</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+  <a class="btn" href="tel:+380676755123">Подзвонити</a>
+</div>
+
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
