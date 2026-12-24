@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beer Park, Івано-Франківськ: гриль, бургери, пиво, свята</title>
+<meta name="description" content="Beer Park на вулиці Молодіжній, 40 в Івано-Франківську: гриль-меню, бургери, живе пиво, дні народження та корпоративи. Телефон +380 68 187 7777.">
+<meta name="theme-color" content="#ff6a1a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff6a1a'/%3E%3Cpath d='M18 12h18c8 0 13 4 13 10 0 4-2 7-6 9 6 1 9 5 9 10 0 7-6 11-15 11H18z M29 21v7h6c3 0 4-1 4-4s-1-3-4-3z M29 35v8h7c4 0 5-1 5-4s-1-4-5-4z' fill='%23171312' fill-rule='evenodd'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Commissioner:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<style>
+:root{
+  --fire:#ff6a1a;--ink:#171312;--ink-2:#262020;--foam:#fff8ee;--white:#fff;--mist:#eef0ef;--muted:#554c48;--amber:#ffc247;
+  --photo-grade:saturate(.94) contrast(1.05) brightness(.97);
+  --ease-hover:cubic-bezier(.45,0,.2,1);--ease-out:cubic-bezier(.22,1,.36,1);
+  --pad:clamp(16px,5vw,64px);
+  --head:'Dela Gothic One','Arial Black',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font:400 17px/1.55 Commissioner,system-ui,sans-serif;color:var(--ink);background:var(--white);overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1312px;margin:0 auto;width:100%}
+h2{font-family:var(--head);font-weight:400;font-size:clamp(27px,4.2vw,52px);line-height:1.15;text-wrap:balance}
+h3{font-family:var(--head);font-weight:400;font-size:clamp(20px,2.2vw,28px);line-height:1.2}
+
+/* hero */
+.hero{background:var(--fire);padding:0 var(--pad) clamp(32px,5vw,64px);min-height:100svh;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;gap:4px 24px;flex-wrap:wrap;padding:14px 0;border-bottom:3px solid var(--ink)}
+.mark{font-family:var(--head);font-size:17px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.top nav{display:flex;gap:4px clamp(16px,3vw,40px);flex-wrap:wrap}
+.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;position:relative}
+.lnk::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease-hover)}
+.lnk:hover::after{transform:scaleX(1)}
+h1{font-family:var(--head);font-weight:400;font-size:clamp(34px,11.5vw,166px);line-height:1.1;white-space:nowrap;position:relative;width:max-content;max-width:100%;margin:clamp(20px,4vh,44px) auto clamp(16px,3vh,32px)}
+h1::after{content:attr(data-text);position:absolute;inset:0;color:var(--foam);pointer-events:none;clip-path:inset(0 0 100% 0);animation:pour 1.8s .2s var(--ease-out) backwards}
+@keyframes pour{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 100% 0)}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px);flex:1;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(18px,3vh,32px)}
+.claim{font-family:var(--head);font-size:clamp(20px,2.7vw,37px);line-height:1.28;max-width:19em}
+.where{font-size:clamp(17px,1.5vw,21px);font-weight:600;max-width:32em}
+.act{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;background:var(--ink);color:var(--white);font:700 18px/1.3 Commissioner,sans-serif;text-decoration:none;text-align:center;border:2px solid var(--ink);border-radius:4px;cursor:pointer;transition:background-color .6s var(--ease-hover),color .6s var(--ease-hover),border-color .6s var(--ease-hover)}
+.btn:hover{background:var(--foam);color:var(--ink)}
+figure.ill{position:relative;min-height:240px}
+figure.ill img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:8% 50%;filter:var(--photo-grade)}
+.hero figure{border:3px solid var(--ink)}
+
+/* menu */
+.menu{padding:clamp(56px,8vw,120px) var(--pad)}
+.menu-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);margin-top:clamp(24px,4vw,48px);align-items:start}
+.menu dl div{border-top:3px solid var(--ink);padding:22px 0 26px}
+.menu dt{font-family:var(--head);font-size:clamp(21px,2.2vw,28px);line-height:1.25;margin-bottom:6px}
+.menu dd{color:var(--muted);max-width:30em}
+.menu figure img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:var(--photo-grade)}
+figcaption{font-size:14px;color:var(--muted);padding-top:8px}
+
+/* parties */
+.party{background:var(--ink);color:var(--foam);padding:clamp(56px,8vw,120px) var(--pad)}
+.party p.sub{margin-top:14px;max-width:34em;color:#d9cfc8}
+.rows{list-style:none;margin-top:clamp(28px,4vw,52px);border-bottom:1px solid #5a4c46}
+.rows a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:clamp(20px,3vw,36px) 0;border-top:1px solid #5a4c46;text-decoration:none;transition:color .6s var(--ease-hover)}
+.rows b{font-family:var(--head);font-weight:400;font-size:clamp(23px,4.6vw,58px);line-height:1.2;transition:transform .6s var(--ease-hover)}
+.rows span{font-weight:700;color:var(--amber)}
+.rows a:hover{color:var(--fire)}
+.rows a:hover b{transform:translateX(14px)}
+
+/* fun */
+.fun{background:var(--mist);padding:clamp(56px,8vw,120px) var(--pad)}
+.fun-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(16px,2vw,28px);margin-top:clamp(24px,4vw,48px)}
+.tv{background:var(--ink);color:var(--foam);padding:clamp(14px,1.6vw,22px);border-radius:8px}
+.tv svg{display:block;width:100%;height:auto;background:#1d5c3a}
+.tv h3{margin:18px 0 4px}
+.ps{background:var(--fire);border-radius:8px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.ps h3{font-size:clamp(24px,2.7vw,36px)}
+.ps svg{width:min(100%,300px);height:auto;align-self:center}
+.ps p{font-weight:600}
+
+/* atmosphere */
+.vibe{padding:clamp(56px,8vw,120px) var(--pad)}
+.vibe-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,88px);align-items:center}
+.vibe img{width:100%;filter:var(--photo-grade)}
+.vibe p{margin:18px 0 24px;max-width:28em;color:var(--muted)}
+
+/* contacts */
+.contact{background:var(--fire);padding:clamp(56px,8vw,112px) var(--pad)}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);margin-top:clamp(24px,4vw,44px)}
+.phone{font-family:var(--head);font-size:clamp(25px,3.8vw,52px);line-height:1.3;text-decoration:none;display:inline-block;white-space:nowrap;transition:color .6s var(--ease-hover)}
+.phone:hover{color:var(--white)}
+.info p{border-top:2px solid var(--ink);padding:14px 0;font-weight:600}
+.info p a{display:inline-block;padding:4px 0;text-underline-offset:4px;transition:color .6s var(--ease-hover)}
+.info p a:hover{color:var(--white)}
+.map{background:var(--ink);color:var(--foam);min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;padding:clamp(22px,3vw,44px);border-radius:8px;position:relative;overflow:hidden}
+.map .btn{background:var(--fire);border-color:var(--fire);color:var(--ink)}
+.map .btn:hover{background:var(--foam)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{background:var(--ink);color:#d9cfc8;padding:24px var(--pad);font-size:14px}
+
+/* dock */
+.dock{position:fixed;z-index:20;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);animation:dock .5s var(--ease-out);display:flex;align-items:center;gap:clamp(12px,2.4vw,32px);background:var(--ink);color:var(--foam);padding:8px 8px 8px 24px;border-radius:8px;width:max-content;max-width:calc(100vw - 24px)}
+@keyframes dock{from{transform:translate(-50%,160%)}}
+.dock .btn{min-height:48px;background:var(--fire);border-color:var(--fire);color:var(--ink);padding:8px 22px;font-size:16px;white-space:nowrap}
+.dock .btn:hover{background:var(--foam);border-color:var(--foam)}
+
+@media (max-width:860px){
+  .hero-grid,.menu-grid,.fun-grid,.vibe-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-copy{justify-content:flex-start;gap:18px}
+  figure.ill{min-height:300px}
+  .hero figure img{object-position:12% 50%}
+  .rows a{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .top{justify-content:flex-start}
+  .top nav{width:100%;justify-content:space-between;gap:0 10px;font-size:15px}
+  .act{width:100%;gap:4px}
+  .act .btn{width:100%}
+  .dock{padding:8px;gap:8px;width:calc(100vw - 24px);justify-content:space-between}
+  .dock .lnk{padding:0 8px;font-size:15px}
+  .dock .wide{display:none}
+  .dock .btn{flex:1}
+  footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+}
+@media (min-width:601px){ footer{padding-bottom:96px} }
+@media (prefers-reduced-motion:reduce){
+  h1::after,.dock{animation:none}
+  *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="wrap top">
+    <a class="mark" href="#top">Молодіжна, 40</a>
+    <nav aria-label="Розділи">
+      <a class="lnk" href="#kitchen">Кухня</a>
+      <a class="lnk" href="#party">Свята</a>
+      <a class="lnk" href="#fun">Дозвілля</a>
+      <a class="lnk" href="#contacts">Контакти</a>
+    </nav>
+  </div>
+  <h1 data-text="Beer Park">Beer Park</h1>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="claim">Свята, гриль і живе пиво в Івано-Франківську</p>
+      <p class="where">Гриль-меню та бургери на вулиці Молодіжній, 40. Дні народження й корпоративи для вашої компанії.</p>
+      <div class="act" id="heroAct">
+        <a class="btn" href="tel:+380681877777">Зателефонувати й забронювати свято</a>
+        <a class="lnk" href="#contacts">Як нас знайти</a>
+      </div>
+    </div>
+    <figure class="ill">
+      <img src="img/beer.jpg" alt="Кухоль світлого пива з піною на дерев'яному столі, ілюстрація" width="1024" height="683" fetchpriority="high">
+    </figure>
+  </div>
+</header>
+
+<main>
+<section class="menu" id="kitchen">
+  <div class="wrap">
+    <h2>Кухня та напої</h2>
+    <div class="menu-grid">
+      <dl>
+        <div><dt>Гриль-меню</dt><dd>Страви з гриля до столу компанії.</dd></div>
+        <div><dt>Соковиті бургери</dt><dd>Бургери з гриль-меню для вас і вашої компанії.</dd></div>
+        <div><dt>Живе пиво</dt><dd>Що налито сьогодні та що є в меню, запитайте телефоном.</dd></div>
+      </dl>
+      <figure>
+        <img src="img/grill.jpg" alt="Котлети для бургерів і булочки на гриль-решітці в диму, ілюстрація" width="1024" height="683" loading="lazy">
+        <figcaption>Фото ілюстративне.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="party" id="party">
+  <div class="wrap">
+    <h2>Святкуйте в Beer Park</h2>
+    <p class="sub">Оберіть свою подію та зателефонуйте, щоб домовитися про дату.</p>
+    <ul class="rows">
+      <li><a href="tel:+380681877777"><b>День народження</b><span>Подзвонити про дату</span></a></li>
+      <li><a href="tel:+380681877777"><b>Корпоратив</b><span>Подзвонити про дату</span></a></li>
+      <li><a href="tel:+380681877777"><b>Закрита вечірка для однієї компанії</b><span>Подзвонити про дату</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fun" id="fun">
+  <div class="wrap">
+    <h2>Футбол і приставка</h2>
+    <div class="fun-grid">
+      <div class="tv">
+        <svg viewBox="0 0 640 300" role="img" aria-label="Намальований екран із футбольним полем">
+          <g fill="none" stroke="#fff8ee" stroke-width="3">
+            <path d="M24 20H616V280H24zM320 20V280M24 80h82v140H24M616 80h-82v140h82M24 118h34v64H24M616 118h-34v64h34"/>
+            <circle cx="320" cy="150" r="52"/>
+          </g>
+          <circle cx="370" cy="134" r="10" fill="#ffc247"/>
+        </svg>
+        <h3>Футбол на великому екрані</h3>
+        <p>Дивіться матч разом із друзями за столом.</p>
+      </div>
+      <div class="ps">
+        <h3>PlayStation&nbsp;5</h3>
+        <svg viewBox="0 0 240 150" aria-hidden="true" fill="none" stroke="#171312" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M70 28h100c30 0 46 30 54 76 5 28-22 40-40 18l-18-22H74l-18 22c-18 22-45 10-40-18 8-46 24-76 54-76z"/><path d="M62 56v30M47 71h30"/><circle cx="165" cy="60" r="3"/><circle cx="185" cy="76" r="3"/></svg>
+        <p>Для тих, хто хоче зіграти власний матч між тостами. Про вільний час запитайте телефоном.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vibe">
+  <div class="wrap vibe-grid">
+    <a href="https://www.instagram.com/p/DDzvDHfoXbl/" aria-label="Допис Beer Park в Instagram">
+      <img src="photos/ig-01.webp" alt="Чорний пес на пухнастому пледі під святковою гірляндою з написом «Де мій бургер?»" width="1440" height="1800" loading="lazy">
+    </a>
+    <div>
+      <h2>Атмосфера з нашого Instagram</h2>
+      <p>Святкова гірлянда, пухнастий плед і пес, який запитує про бургер.</p>
+      <a class="btn" href="https://www.instagram.com/beerpark.if/">Відкрити Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contacts">
+  <div class="wrap">
+    <h2>Забронюйте свято</h2>
+    <div class="contact-grid">
+      <div class="info">
+        <a class="phone" href="tel:+380681877777">+380 68 187 7777</a>
+        <p>вулиця Молодіжна, 40, Івано-Франківськ, 76000</p>
+        <p><a href="mailto:beerparkif@gmail.com">beerparkif@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/beerpark.if/">Instagram @beerpark.if</a></p>
+        <p>Оцінка в Google 4,3. Відгуків: 26.</p>
+      </div>
+      <div class="map" id="map">
+        <h3>вул. Молодіжна, 40</h3>
+        <button class="btn" type="button" id="mapBtn">Показати карту</button>
+        <a class="lnk" href="https://www.google.com/maps/place/?q=place_id:ChIJ0zE2TQDBMEcRHmaHxbvs29Y">Відкрити в Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Попередній концепт від Doba Digital - не опублікований сайт</div></footer>
+
+<nav class="dock" id="dock" hidden aria-label="Швидкі дії">
+  <a class="lnk wide" href="#top">Beer Park</a>
+  <a class="lnk wide" href="#kitchen">Кухня</a>
+  <a class="lnk" href="#party">Свята</a>
+  <a class="lnk" href="#contacts">Контакти</a>
+  <a class="btn" href="tel:+380681877777">Зателефонувати</a>
+</nav>
+
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: .07, anchors: true });
+}
+new IntersectionObserver(([e]) => {
+  document.getElementById('dock').hidden = e.isIntersecting || e.boundingClientRect.top >= 0;
+}).observe(document.getElementById('heroAct'));
+document.getElementById('mapBtn').addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.title = 'Карта: Beer Park, вулиця Молодіжна, 40';
+  f.src = 'https://www.google.com/maps?q=' + encodeURIComponent('Beer Park, вулиця Молодіжна, 40, Івано-Франківськ') + '&output=embed';
+  document.getElementById('map').appendChild(f);
+});
+</script>
+</body>
+</html>
