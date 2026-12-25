@@ -1,0 +1,1 @@
+cream.jpg — https://www.rawpixel.com/image/5915411/image-background-texture-public-domain — author not stated (rawpixel) — CC0 1.0. Stock, illustrative only (cream texture); colour grade applied in CSS.
