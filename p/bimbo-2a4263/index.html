@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bimbo, кафе в Києві: щодня 08:00–21:00</title>
+<meta name="description" content="Кафе Bimbo на Володимиро-Либідській вулиці, 16 у Києві. Відчинено щодня з 08:00 до 21:00. Телефон +380 67 763 5775.">
+<meta property="og:title" content="Bimbo, кафе в Києві">
+<meta property="og:description" content="Володимиро-Либідська вулиця, 16. Щодня з 08:00 до 21:00.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2335124a'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='900' font-size='40' text-anchor='middle' fill='%23d4f34a'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Bimbo","telephone":"+380677635775","email":"bimbokava@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Володимиро-Либідська вулиця 16","addressLocality":"Київ","addressCountry":"UA"},"openingHours":"Mo-Su 08:00-21:00","sameAs":["https://www.facebook.com/bimbokava"]}</script>
+<style>
+:root{--plum:#35124a;--plum-deep:#240b33;--lime:#d4f34a;--white:#fff;--lilac:#f2eef8;--ink:#1c1026;--muted:#53465f;--ease:cubic-bezier(.45,0,.2,1);--out:cubic-bezier(.22,1,.36,1);--photo-grade:saturate(.95) contrast(1.04);--head:"Unbounded","Arial Black",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Golos Text",system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--white);overflow-wrap:break-word}
+img{display:block;max-width:100%}
+h1,h2{font-family:var(--head);line-height:1.1;font-weight:700}
+h2{font-size:clamp(28px,3.6vw,46px);text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.u{text-decoration:none;background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;padding-bottom:3px;transition:background-size .6s var(--ease)}
+.u:hover{background-size:100% 2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:8px;border:2px solid var(--plum);background:var(--plum);color:var(--white);font:700 18px "Golos Text",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .6s var(--ease),color .6s var(--ease)}
+.btn:hover{background:transparent;color:var(--plum)}
+.btn--lime{background:var(--lime);border-color:var(--lime);color:var(--plum-deep)}
+.btn--lime:hover{color:var(--lime)}
+
+.hero{display:grid;grid-template-columns:minmax(0,40fr) 128px minmax(0,60fr);min-height:calc(100svh - 68px);background:var(--lime)}
+.hero__photo{position:relative;overflow:hidden;min-height:320px}
+.hero__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:23% 50%;filter:var(--photo-grade)}
+.cap{position:absolute;left:0;right:0;bottom:0;background:var(--white);color:var(--muted);font-size:13px;padding:6px 12px}
+
+/* day ruler: the one signature motion */
+.ruler{background:var(--plum);color:var(--white);display:flex;flex-direction:column;align-items:center;gap:14px;padding:28px 0;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.ruler__track{position:relative;flex:1;width:14px;background:rgba(255,255,255,.18);border-radius:7px}
+.ruler__fill{position:absolute;inset:0;border-radius:7px;background:var(--lime);bottom:auto;height:calc(var(--p,0)*100%);animation:fill 1.4s var(--out) backwards}
+.ruler__now{position:absolute;left:50%;top:calc(var(--p,0)*100%);width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--white);border:7px solid var(--lime);animation:pop .5s var(--out) 1.1s both}
+/* one keyframe for both directions, so a resize does not restart it */
+@keyframes fill{from{clip-path:inset(0 100% 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}}
+
+.hero__text{align-self:center;padding:56px clamp(20px,5vw,88px);color:var(--plum-deep);min-width:0}
+h1 .name{display:block;white-space:nowrap;font-size:clamp(52px,11vw,176px);letter-spacing:-.03em;line-height:1}
+h1 .what{display:block;font-size:clamp(19px,1.9vw,30px);line-height:1.3;margin-top:18px;text-wrap:balance}
+.hours-line{margin-top:22px;font-size:20px;font-weight:500}
+.status{font-weight:700;min-height:1.55em}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:28px}
+.quiet{font-weight:700}
+.nw{white-space:nowrap}
+
+.nav{position:sticky;top:0;z-index:5;background:var(--plum-deep);color:var(--white);height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(16px,4vw,56px)}
+.nav ul{display:flex;gap:clamp(18px,4vw,48px);list-style:none}
+.nav a{font-weight:500;display:inline-block;min-height:44px;line-height:40px}
+.nav .brand{font-family:var(--head);color:var(--lime);text-decoration:none;font-size:18px}
+
+.wrap{max-width:1280px;margin:0 auto;padding:clamp(64px,9vw,128px) clamp(20px,4vw,56px)}
+.day{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.day p{margin-top:22px;max-width:34ch;font-size:19px}
+.times{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;margin-top:34px;color:var(--plum);font:700 clamp(24px,2.8vw,38px) var(--head)}
+.times i{height:12px;border-radius:6px;background:var(--lime)}
+figure{position:relative}
+.day figure img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%;filter:var(--photo-grade)}
+
+.place{background:var(--plum);color:var(--white)}
+.place .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,7vw,120px);align-items:start}
+.plate{font:700 clamp(130px,22vw,300px)/.85 var(--head);color:var(--lime);letter-spacing:-.05em}
+.place address{font-style:normal;font-size:clamp(20px,2vw,28px);margin-top:20px}
+.place .actions{margin-top:32px}
+.map{margin-top:32px;width:100%;height:380px;border:0;border-radius:8px;background:var(--lilac)}
+.note{font-size:14px;margin-top:14px;color:#ddd0e6}
+
+.contact{background:var(--lilac)}
+.rows{list-style:none;margin-top:40px;border-top:2px solid var(--plum)}
+.rows li{border-bottom:2px solid var(--plum)}
+.rows a{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px;align-items:baseline;padding:28px 12px;text-decoration:none;color:var(--plum);transition:background-color .6s var(--ease),padding-left .6s var(--ease)}
+.rows a:hover{background:var(--lime);padding-left:28px}
+.rows span{font-size:16px;color:var(--muted)}
+.rows strong{font:700 clamp(19px,3.4vw,44px)/1.25 var(--head);min-width:0;overflow-wrap:anywhere}
+footer{background:var(--plum-deep);color:var(--white);padding:36px clamp(20px,4vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px;font-size:14px}
+
+@media (max-width:899px){
+ .hero{display:flex;flex-direction:column;min-height:0}
+ .hero__photo{min-height:0;height:27svh;flex:none}
+ .hero__photo img{object-position:20% 62%}
+ .ruler{flex-direction:row;padding:14px 20px}
+ .ruler__track{width:auto;height:10px}
+ .ruler__fill{bottom:0;right:auto;height:auto;width:calc(var(--p,0)*100%)}
+ .ruler__now{top:50%;left:calc(var(--p,0)*100%);width:24px;height:24px;margin:-12px 0 0 -12px;border-width:6px}
+ .hero__text{padding:24px 20px 32px}
+ h1 .name{font-size:clamp(52px,15vw,110px)}
+ h1 .what{margin-top:10px;font-size:clamp(15px,4.6vw,19px)}
+ .hours-line{margin-top:12px;font-size:18px}
+ .actions{margin-top:18px}
+ .day,.place .wrap{grid-template-columns:minmax(0,1fr)}
+ .nav .brand{display:none}
+ .nav ul{width:100%;justify-content:space-between}
+ .rows a{grid-template-columns:minmax(0,1fr);padding:22px 4px}
+ .rows a:hover{padding-left:14px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" aria-labelledby="title">
+  <figure class="hero__photo">
+    <img src="img/cups.jpg" width="1024" height="683" alt="Дві чашки кави з корицею на плитковому столі" fetchpriority="high">
+    <figcaption class="cap">Фото для ілюстрації</figcaption>
+  </figure>
+  <div class="ruler" aria-hidden="true">
+    <span>08:00</span>
+    <div class="ruler__track"><div class="ruler__fill"></div><div class="ruler__now" hidden></div></div>
+    <span>21:00</span>
+  </div>
+  <div class="hero__text">
+    <h1 id="title"><span class="name">Bimbo</span> <span class="what">Кафе на <span class="nw">Володимиро-Либідській,</span> 16 у&nbsp;Києві</span></h1>
+    <p class="hours-line">Щодня з 08:00 до 21:00</p>
+    <p class="status" data-status></p>
+    <div class="actions">
+      <a class="btn" href="tel:+380677635775">Зателефонувати</a>
+      <a class="quiet u" href="#place">Як нас знайти</a>
+    </div>
+  </div>
+</section>
+
+<nav class="nav" aria-label="Розділи">
+  <a class="brand" href="#title">Bimbo</a>
+  <ul>
+    <li><a class="u" href="#day">Години</a></li>
+    <li><a class="u" href="#place">Адреса</a></li>
+    <li><a class="u" href="#contact">Контакти</a></li>
+  </ul>
+</nav>
+
+<section id="day">
+  <div class="wrap day">
+    <div>
+      <h2>Від ранкової кави до вечора</h2>
+      <div class="times"><span>08:00</span><i></i><span>21:00</span></div>
+      <p>Bimbo відчинене щодня, і в будні, і у вихідні. Хочете знати, що є в меню сьогодні? <a class="u quiet" href="tel:+380677635775">Запитайте телефоном</a>.</p>
+    </div>
+    <figure>
+      <img src="img/breakfast.jpg" width="1024" height="683" alt="Миска з фруктами та чорна кава на світлому столі" loading="lazy">
+      <figcaption class="cap">Фото для ілюстрації</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="place" id="place">
+  <div class="wrap">
+    <p class="plate" aria-hidden="true">16</p>
+    <div>
+      <h2>Де ми</h2>
+      <address><span class="nw">Володимиро-Либідська</span> <span class="nw">вулиця 16</span><br>Київ</address>
+      <div class="actions">
+        <button class="btn btn--lime" type="button" data-map>Показати мапу</button>
+        <a class="quiet u" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE-%D0%9B%D0%B8%D0%B1%D1%96%D0%B4%D1%81%D1%8C%D0%BA%D0%B0+%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+16%2C+%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener">Відкрити в Google Maps ↗</a>
+      </div>
+      <p class="note">Мапа від Google завантажиться лише після натискання.</p>
+      <div data-map-box></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Напишіть або подзвоніть</h2>
+    <ul class="rows">
+      <li><a href="tel:+380677635775"><span>Телефон</span><strong>+380 67 763 5775</strong></a></li>
+      <li><a href="mailto:bimbokava@gmail.com"><span>Електронна пошта</span><strong>bimbokava@gmail.com</strong></a></li>
+      <li><a href="https://www.facebook.com/bimbokava" target="_blank" rel="noopener"><span>Новини кафе</span><strong>Bimbo у Facebook</strong></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Bimbo, кафе. Київ, Володимиро-Либідська вулиця, 16</p>
+  <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+(() => {
+  if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.lenis = new Lenis({ autoRaf: true, lerp: .07, anchors: true });
+  }
+  // open/closed and the marker on the day ruler, by Kyiv time
+  const tick = () => {
+    const t = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Kyiv', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date()).split(':');
+    const m = +t[0] * 60 + +t[1], open = m >= 480 && m < 1260;
+    const p = Math.min(1, Math.max(0, (m - 480) / 780));
+    document.querySelector('.ruler').style.setProperty('--p', open ? p : 1);
+    document.querySelector('.ruler__now').hidden = !open;
+    document.querySelector('[data-status]').textContent = open ? 'Зараз відчинено, до 21:00' : 'Зараз зачинено, відчинимо о 08:00';
+  };
+  tick(); setInterval(tick, 60000);
+  const button = document.querySelector('[data-map]');
+  button.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.className = 'map';
+    f.title = 'Мапа: Володимиро-Либідська вулиця, 16';
+    f.src = 'https://www.google.com/maps?output=embed&q=' + encodeURIComponent('Володимиро-Либідська вулиця 16, Київ');
+    document.querySelector('[data-map-box]').replaceChildren(f);
+    button.disabled = true;
+    button.textContent = 'Мапу показано';
+    window.lenis?.resize();
+  });
+})();
+</script>
+</body>
+</html>
