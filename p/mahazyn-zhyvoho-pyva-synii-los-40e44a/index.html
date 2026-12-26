@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Синій лось: магазин живого пива на Білецького, 11</title>
+<meta name="description" content="Магазин живого пива «Синій лось» у Києві, вулиця Академіка Білецького, 11. Щодня з 11:00 до 23:00. Маршрут і пошта магазину. 18+.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--amber:#ffb627;--blue:#0b3f73;--deep:#072a4f;--ice:#eaf3f8;--white:#fff;--ink:#0a1c2e;--muted:#43566b;
+--ease:cubic-bezier(.45,0,.2,1);--pad:clamp(20px,5vw,72px);
+--disp:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font:400 18px/1.55 "Sofia Sans",system-ui,sans-serif;background:var(--white);color:var(--ink);overflow-wrap:break-word}
+h1,h2,.big{font-family:var(--disp);font-weight:900;line-height:1.02}
+h2{font-size:clamp(44px,6vw,80px)}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+section{scroll-margin-top:64px}
+
+.top{position:sticky;top:0;z-index:10;background:var(--amber);color:var(--blue)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.age{display:grid;place-items:center;width:42px;height:42px;border:3px solid currentColor;border-radius:50%;font:900 20px/1 var(--disp);flex:none}
+.top nav{display:flex;gap:clamp(14px,3vw,40px)}
+.link{display:inline-block;position:relative;text-decoration:none;font-weight:700;padding:10px 0}
+.link::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.link:hover::after{transform:scaleX(1)}
+
+.hero{background:var(--amber);color:var(--blue);text-align:center}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100svh - 64px);padding-top:8px;padding-bottom:24px}
+.moose{display:block;width:min(100%,760px,82svh);height:auto;fill:currentColor}
+.antler{transform-box:view-box;transform-origin:462px 255px;animation:grow 1.1s cubic-bezier(.22,1,.36,1) .15s backwards}
+.antler.r{transform-origin:538px 255px}
+@keyframes grow{from{transform:scale(.25) rotate(28deg)}}
+@keyframes growR{from{transform:scale(.25) rotate(-28deg)}}
+.antler.r{animation-name:growR}
+h1{font-size:clamp(68px,min(17vw,23svh),230px);white-space:nowrap;line-height:1;margin-top:-2px}
+.facts{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:24px;width:100%;max-width:1100px;border-top:3px solid currentColor;padding-top:22px;margin-top:12px;text-align:left}
+.facts p{font-size:20px;line-height:1.35}
+.facts strong{display:block;font:900 clamp(28px,2.6vw,36px)/1.05 var(--disp)}
+.act{display:flex;flex-direction:column;align-items:center;gap:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 34px;border:3px solid var(--blue);border-radius:999px;background:var(--blue);color:var(--white);font:700 19px/1.2 "Sofia Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .6s var(--ease),color .6s var(--ease),border-color .6s var(--ease)}
+.btn:hover{background:var(--deep);border-color:var(--deep)}
+.btn.line{background:transparent;color:var(--blue)}
+.btn.line:hover{background:var(--blue);border-color:var(--blue);color:var(--white)}
+
+.hours{background:var(--blue);color:var(--white);padding:clamp(64px,9vw,128px) 0}
+.hours .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:48px;align-items:center}
+.hours .big{font-size:clamp(84px,13vw,190px);color:var(--amber);white-space:nowrap;margin:14px 0 8px}
+.hours p{font-size:21px;max-width:30em}
+.status{margin-top:22px;font-weight:700}
+.dial{width:100%;height:auto;display:block}
+.dial text{fill:var(--white);font:800 30px var(--disp)}
+
+.find{padding:clamp(64px,9vw,128px) 0;background:var(--white)}
+.find h2{color:var(--blue);font-size:clamp(46px,8.4vw,124px);max-width:11em;text-wrap:balance}
+.find .row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;margin-top:36px}
+.find .row>div:first-child p{margin-bottom:24px;color:var(--muted);font-size:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.copied{min-height:28px;margin-top:10px;font-weight:600;color:var(--blue)}
+.map{position:relative;min-height:360px;background:var(--ice);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map p{color:var(--muted);font-size:16px;max-width:28em}
+
+.ask{background:var(--ice);padding:clamp(64px,9vw,128px) 0;color:var(--blue)}
+.ask p{font-size:21px;max-width:32em;color:var(--ink);margin-top:18px}
+.mail{display:inline-block;margin-top:32px;font:900 clamp(30px,6vw,64px)/1.1 var(--disp);text-decoration:none;overflow-wrap:anywhere;background:linear-gradient(currentColor,currentColor) left bottom/100% 3px no-repeat;padding-bottom:6px;transition:background-size .6s var(--ease)}
+.mail:hover{background-size:35% 3px}
+
+footer{background:var(--deep);color:var(--white);padding:48px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;align-items:center}
+footer .warn{font-weight:700;font-size:18px}
+footer small{grid-column:1/-1;font-size:14px;color:#c4d6e8;margin-top:20px}
+
+@media(max-width:860px){
+ .facts{grid-template-columns:1fr 1fr;gap:14px}
+ .act{grid-column:1/-1}
+ .hours .wrap,.find .row{grid-template-columns:minmax(0,1fr)}
+ .dial{max-width:420px;margin:0 auto}
+}
+@media(max-width:520px){
+ .top .age{width:36px;height:36px;font-size:18px}
+ .top nav{gap:18px;font-size:16px}
+ .hero .wrap{min-height:0;padding-bottom:40px}
+ .moose{width:100%;margin-top:4px}
+ h1{font-size:clamp(64px,21vw,104px)}
+ .facts{grid-template-columns:minmax(0,1fr);text-align:center;padding-top:16px;gap:12px}
+ .facts p{font-size:17px}
+ .facts strong{font-size:28px}
+ .btn{width:100%}
+ .btns .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ .antler{animation:none}
+ .link::after,.btn,.mail{transition:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="age" role="img" aria-label="Лише для повнолітніх, 18+">18+</span>
+    <nav aria-label="Розділи">
+      <a class="link" href="#hours">Години</a>
+      <a class="link" href="#find">Як знайти</a>
+      <a class="link" href="#mail">Пошта</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="name">
+  <div class="wrap">
+    <svg class="moose" viewBox="60 25 880 460" role="img" aria-label="Синій лось з великими рогами">
+      <path class="antler" d="M466 268C430 250 400 248 370 250C300 252 230 240 170 205C120 175 85 130 70 75C100 95 118 118 140 132C133 100 135 70 150 35C172 70 182 105 200 138C205 105 218 70 242 40C252 80 250 115 262 150C275 120 295 92 324 72C314 110 312 140 322 168C340 150 362 135 394 128C376 150 368 180 373 200C392 215 432 224 470 238Z"/>
+      <path class="antler r" d="M534 268C570 250 600 248 630 250C700 252 770 240 830 205C880 175 915 130 930 75C900 95 882 118 860 132C867 100 865 70 850 35C828 70 818 105 800 138C795 105 782 70 758 40C748 80 750 115 738 150C725 120 705 92 676 72C686 110 688 140 678 168C660 150 638 135 606 128C624 150 632 180 627 200C608 215 568 224 530 238Z"/>
+      <path d="M456 262C424 248 396 262 384 292C414 302 446 298 466 282ZM544 262C576 248 604 262 616 292C586 302 554 298 534 282Z"/>
+      <path d="M500 222C538 222 566 244 562 290C559 325 548 345 556 368C576 390 572 436 542 454C520 468 480 468 458 454C428 436 424 390 444 368C452 345 441 325 438 290C434 244 462 222 500 222Z"/>
+      <path d="M486 462C486 486 514 486 514 462Z"/>
+      <g fill="#ffb627"><circle cx="470" cy="292" r="8"/><circle cx="530" cy="292" r="8"/><ellipse cx="474" cy="426" rx="9" ry="14" transform="rotate(35 474 426)"/><ellipse cx="526" cy="426" rx="9" ry="14" transform="rotate(-35 526 426)"/></g>
+    </svg>
+    <h1 id="name">Синій лось</h1>
+    <div class="facts">
+      <p><strong>Магазин живого пива</strong>вулиця Академіка Білецького, 11, Київ</p>
+      <p><strong>Щодня 11:00–23:00</strong><span class="now">У будні та вихідні</span></p>
+      <div class="act">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D0%BA%D0%B0+%D0%91%D1%96%D0%BB%D0%B5%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+11%2C+%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener">Прокласти маршрут</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="hours" aria-labelledby="h-hours">
+  <div class="wrap">
+    <div>
+      <h2 id="h-hours">Коли відчинено</h2>
+      <p class="big">11–23</p>
+      <p>Щодня з 11:00 до 23:00, у будні та вихідні.</p>
+      <p class="status" id="status" aria-live="polite"></p>
+    </div>
+    <svg class="dial" viewBox="0 0 440 440" role="img" aria-label="Добовий циферблат: відчинено з 11:00 до 23:00">
+      <circle cx="220" cy="220" r="150" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="44"/>
+      <circle cx="220" cy="220" r="150" fill="none" stroke="#ffb627" stroke-width="44" pathLength="24" stroke-dasharray="12 12" transform="rotate(75 220 220)"/>
+      <text x="220" y="34" text-anchor="middle">00</text><text x="420" y="230" text-anchor="middle">06</text><text x="220" y="430" text-anchor="middle">12</text><text x="20" y="230" text-anchor="middle">18</text>
+      <g id="hand" hidden><line x1="220" y1="220" x2="220" y2="92" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="220" cy="220" r="14" fill="#fff"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="find" id="find" aria-labelledby="h-find">
+  <div class="wrap">
+    <h2 id="h-find">Академіка Білецького, 11</h2>
+    <div class="row">
+      <div>
+        <p>Магазин «Синій лось» чекає за цією адресою в Києві. Маршрут відкриється в Google Картах.</p>
+        <div class="btns">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F+%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D0%BA%D0%B0+%D0%91%D1%96%D0%BB%D0%B5%D1%86%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE+11%2C+%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener">Прокласти маршрут</a>
+          <button class="btn line" type="button" id="copy">Скопіювати адресу</button>
+        </div>
+        <p class="copied" id="copied" aria-live="polite"></p>
+      </div>
+      <div class="map" id="map">
+        <button class="btn line" type="button" id="show-map">Показати карту</button>
+        <p>Карта Google завантажиться лише після натискання.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ask" id="mail" aria-labelledby="h-mail">
+  <div class="wrap">
+    <h2 id="h-mail">Що сьогодні на кранах?</h2>
+    <p>Запитати про сорти можна листом на пошту магазину.</p>
+    <a class="mail" href="mailto:siniylos.beer@gmail.com?subject=%D0%A9%D0%BE%20%D0%BD%D0%B0%20%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%D1%85">siniylos.beer@<wbr>gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="age" aria-hidden="true">18+</span>
+    <p class="warn">Надмірне споживання алкоголю шкідливе для вашого здоров’я.</p>
+    <small>Попередній концепт від Doba Digital - не опублікований сайт</small>
+  </div>
+</footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LiquorStore","name":"Магазин живого пива «Синій лось»","address":{"@type":"PostalAddress","streetAddress":"вулиця Академіка Білецького, 11","addressLocality":"Київ","addressCountry":"UA"},"email":"siniylos.beer@gmail.com","openingHours":"Mo-Su 11:00-23:00"}</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+if(window.Lenis&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-64}});
+}
+(function(){
+  var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Kyiv',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()).split(':');
+  var h=+p[0],open=h>=11&&h<23;
+  var text=open?'Зараз відчинено, до 23:00':'Зараз зачинено, відкриття об 11:00';
+  document.getElementById('status').textContent=text+' (за київським часом)';
+  document.querySelector('.now').textContent=text;
+  var hand=document.getElementById('hand');
+  hand.setAttribute('transform','rotate('+((h+p[1]/60)*15)+' 220 220)');
+  hand.removeAttribute('hidden');
+})();
+document.getElementById('copy').addEventListener('click',function(){
+  var out=document.getElementById('copied'),a='вулиця Академіка Білецького, 11, Київ';
+  var fail=function(){out.textContent='Не вдалося скопіювати. Адреса: '+a};
+  if(!navigator.clipboard)return fail();
+  navigator.clipboard.writeText(a).then(function(){out.textContent='Адресу скопійовано'},fail);
+});
+document.getElementById('show-map').addEventListener('click',function(){
+  var f=document.createElement('iframe');
+  f.title='Карта: вулиця Академіка Білецького, 11, Київ';
+  f.src='https://www.google.com/maps?q='+encodeURIComponent('вулиця Академіка Білецького 11, Київ')+'&hl=uk&output=embed';
+  var m=document.getElementById('map');m.replaceChildren(f);f.tabIndex=0;f.focus();
+});
+</script>
+</body>
+</html>
