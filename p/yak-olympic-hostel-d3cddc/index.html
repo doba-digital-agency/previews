@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAK Olympic: хостел на Великій Васильківській, Київ</title>
+<meta name="description" content="Хостел YAK Olympic у Києві на Великій Васильківській вулиці. Запитайте про вільні місця телефоном +380 98 607 7702 або листом на olympichostel@ukr.net.">
+<meta property="og:title" content="YAK Olympic: хостел у Києві">
+<meta property="og:description" content="Велика Васильківська вулиця. Запитайте про вільні місця телефоном або листом.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#c23a17">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Unbounded:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Hostel","name":"YAK Olympic hostel","telephone":"+380986077702","email":"olympichostel@ukr.net","address":{"@type":"PostalAddress","streetAddress":"Велика Васильківська вулиця","addressLocality":"Київ","addressCountry":"UA"}}</script>
+<style>
+:root{
+  --track:#c23a17;--track-deep:#9d2c0e;--navy:#111d3c;--lime:#d9f55c;--white:#fff;--mist:#eef1f6;--muted:#4a5270;
+  --ease:cubic-bezier(.45,0,.2,1);--reveal:cubic-bezier(.22,1,.36,1);
+  --head:'Unbounded','Arial Black',sans-serif;--body:'Golos Text',system-ui,sans-serif;
+  --pad:clamp(16px,4vw,56px);--nav:56px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--body);font-size:1.0625rem;line-height:1.55;color:var(--navy);background:var(--white);-webkit-text-size-adjust:100%}
+h1,h2{font-family:var(--head);line-height:1.12}
+h2{font-size:clamp(1.5rem,3.4vw,2.75rem);font-weight:600;text-wrap:balance}
+a{color:inherit}
+p,a,h2,output{overflow-wrap:break-word}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.skip{position:absolute;left:8px;top:-80px;background:var(--lime);padding:12px 16px;z-index:30}
+.skip:focus{top:8px}
+
+/* header: three equal lanes */
+.lanes{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:3px solid var(--navy)}
+.lanes ul{display:grid;grid-template-columns:repeat(3,1fr);list-style:none}
+.lanes li+li{border-left:3px solid var(--navy)}
+.lanes a{display:flex;align-items:center;justify-content:center;min-height:var(--nav);padding:6px 8px;text-decoration:none;font-weight:700;text-align:center;line-height:1.2;transition:background-color .6s var(--ease)}
+.lanes a:hover{background-color:var(--lime)}
+.lanes a:focus-visible{outline-offset:-6px}
+
+/* hero: a stadium seen from above */
+.stadium{background:var(--track);padding:var(--pad);min-height:calc(100svh - var(--nav) - 3px);display:flex}
+.ring{flex:1;display:flex;border:3px solid rgba(255,255,255,.85);border-radius:999px;padding:clamp(8px,1.5vw,20px);position:relative}
+.ring .ring{border-color:rgba(255,255,255,.6)}
+.field{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--navy);color:var(--white);border-radius:999px;padding:48px clamp(14px,4vw,48px);min-width:0;container-type:inline-size}
+.field h1{font-size:clamp(26px,9.4cqi,112px);font-weight:800;white-space:nowrap;letter-spacing:-.01em;line-height:1.05}
+.what{font-size:clamp(1.125rem,2.2vw,1.625rem);margin-top:20px;max-width:26ch;text-wrap:balance}
+.where{margin-top:8px;color:#c9d2ee;max-width:30ch;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:14px 24px;border:3px solid var(--lime);border-radius:8px;background:var(--lime);color:var(--navy);font:700 1.0625rem/1.25 var(--body);text-decoration:none;cursor:pointer;transition:background-color .6s var(--ease),color .6s var(--ease),border-color .6s var(--ease)}
+.btn:hover{background-color:var(--white);border-color:var(--white)}
+.field .btn{margin-top:32px}
+.field :focus-visible{outline-color:var(--lime)}
+.quiet{display:inline-block;margin-top:14px;padding:10px 4px;text-underline-offset:5px;text-decoration-thickness:2px;transition:color .6s var(--ease)}
+.quiet:hover{color:var(--lime)}
+
+section{scroll-margin-top:var(--nav)}
+.ask{padding:clamp(56px,8vw,112px) var(--pad);background:var(--mist)}
+.wrap{max-width:1200px;margin:0 auto}
+.ask .wrap{display:grid;gap:40px}
+.lead{margin-top:16px;color:var(--muted);max-width:40ch}
+form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-content:start}
+label{display:grid;gap:6px;font-weight:700;min-width:0}
+input{width:100%;min-width:0;min-height:52px;border:2px solid var(--navy);border-radius:8px;background:var(--white);color:var(--navy);font:500 1rem var(--body);padding:10px 12px}
+.msg{grid-column:1/-1;background:var(--white);border-left:8px solid var(--track);padding:20px;font-size:1.1875rem;min-height:96px}
+.error{grid-column:1/-1;color:var(--track-deep);font-weight:700}
+.error[hidden]{display:none}
+.actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px}
+.actions .btn{border-color:var(--navy);background:var(--navy);color:var(--white)}
+.actions .btn:hover{background-color:var(--track-deep);border-color:var(--track-deep)}
+.actions .btn.alt{background:transparent;color:var(--navy)}
+.actions .btn.alt:hover{background-color:var(--navy);border-color:var(--navy);color:var(--white)}
+.note{grid-column:1/-1;font-size:.875rem;color:var(--muted)}
+
+.find{background:var(--track);color:var(--white);padding:clamp(56px,8vw,112px) var(--pad);overflow:hidden}
+.find h2{font-size:clamp(1.125rem,2vw,1.5rem)}
+.street{font-family:var(--head);font-weight:800;font-size:clamp(1.6rem,8.4vw,6rem);line-height:1.1;margin-top:20px}
+.street span{display:block}
+.road{height:20px;margin:32px 0;background:linear-gradient(90deg,var(--white) 60%,transparent 60%) 0 0/80px 100% round}
+.find p{max-width:44ch}
+.find .btn{margin-top:24px}
+.find :focus-visible{outline-color:var(--white)}
+
+.contacts{padding:clamp(56px,8vw,112px) var(--pad)}
+.rows{list-style:none;margin-top:32px;border-top:3px solid var(--navy)}
+.rows li{border-bottom:3px solid var(--navy)}
+.rows a{display:grid;gap:4px 32px;padding:24px 8px;text-decoration:none;transition:background-color .6s var(--ease)}
+.rows a:hover{background-color:var(--lime)}
+.rows b{font-family:var(--head);font-weight:600;font-size:clamp(1.15rem,4vw,3rem);line-height:1.2;min-width:0}
+.rows small{font-size:1rem;color:var(--muted);align-self:center}
+footer{background:var(--navy);color:var(--white);padding:32px var(--pad);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:.9375rem}
+
+@media (min-width:720px){
+  .rows a{grid-template-columns:200px 1fr;align-items:center}
+}
+@media (min-width:960px){
+  .ask .wrap{grid-template-columns:5fr 7fr;gap:72px}
+}
+@media (max-width:719px){
+  :root{--pad:16px}
+  .stadium{padding:12px}
+  .ring{border-radius:180px;padding:7px}
+  .field{border-radius:158px;padding:48px 14px}
+  .ring .ring{border-radius:172px}
+  .field h1{font-size:clamp(24px,10.8cqi,68px)}
+  .stadium{min-height:0}
+  .field{padding:88px 10px}
+  .field .btn{font-size:1rem;padding:14px 12px;max-width:100%}
+  form{grid-template-columns:1fr 1fr}
+  form label:last-of-type{grid-column:1/-1}
+  .actions .btn{width:100%}
+}
+@media (max-width:359px){form{grid-template-columns:1fr}}
+
+/* one signature motion: the lanes close in around the field */
+@media (prefers-reduced-motion:no-preference){
+  .ring,.field{animation:settle 1.4s var(--reveal) backwards}
+  .ring .ring{animation-delay:.14s}
+  .field{animation-delay:.28s}
+  @keyframes settle{from{clip-path:inset(0 50% 0 50% round 999px)}to{clip-path:inset(-8px -8px -8px -8px round 0px)}}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="lanes">
+  <nav aria-label="Розділи">
+    <ul>
+      <li><a href="#ask">Вільні місця</a></li>
+      <li><a href="#find">Як знайти</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <div class="stadium">
+    <div class="ring">
+      <div class="ring">
+        <div class="field">
+          <h1>YAK Olympic</h1>
+          <p class="what">Хостел у Києві на Великій Васильківській вулиці</p>
+          <p class="where">Бронювання телефоном або листом</p>
+          <a class="btn" href="tel:+380986077702">Запитати про вільні місця</a>
+          <a class="quiet" href="#ask">Або скласти лист</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="ask" id="ask" aria-labelledby="ask-title">
+    <div class="wrap">
+      <div>
+        <h2 id="ask-title">Коли приїжджаєте?</h2>
+        <p class="lead">Оберіть дати й кількість гостей. Готовий текст можна надіслати листом або прочитати телефоном.</p>
+      </div>
+      <form id="request" novalidate>
+        <label>Заїзд<input type="date" name="from"></label>
+        <label>Виїзд<input type="date" name="to"></label>
+        <label>Гостей<input type="number" name="guests" min="1" max="30" value="1" inputmode="numeric"></label>
+        <p class="error" id="error" role="alert" hidden></p>
+        <output class="msg" id="msg">Добрий день! Чи є вільні місця у хостелі? Гостей: 1.</output>
+        <div class="actions">
+          <a class="btn" id="mail" href="mailto:olympichostel@ukr.net">Надіслати листом</a>
+          <a class="btn alt" href="tel:+380986077702">Подзвонити</a>
+        </div>
+        <p class="note">Лист відкриється у вашій поштовій програмі. Сайт не зберігає введені дані.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="find" id="find" aria-labelledby="find-title">
+    <div class="wrap">
+      <h2 id="find-title">Як нас знайти</h2>
+      <p class="street"><span>Велика</span> <span>Васильківська</span></p>
+      <div class="road" aria-hidden="true"></div>
+      <p>Київ, Велика Васильківська вулиця. Перед дорогою зателефонуйте й уточніть, як зайти.</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=YAK%20Olympic%20hostel%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%20%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noopener">Шукати на Google Maps</a>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="wrap">
+      <h2 id="contacts-title">Контакти для бронювання</h2>
+      <ul class="rows">
+        <li><a href="tel:+380986077702"><small>Телефон</small><b>+380 98 607 7702</b></a></li>
+        <li><a href="mailto:olympichostel@ukr.net"><small>Пошта</small><b>olympichostel@<wbr>ukr.net</b></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>YAK Olympic hostel, Київ</p>
+  <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+</footer>
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: .07, anchors: { offset: -56 } });
+}
+(function () {
+  var form = document.getElementById('request'), msg = document.getElementById('msg'),
+      err = document.getElementById('error'), mail = document.getElementById('mail');
+  var f = form.elements;
+  var now = new Date();
+  var today = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  f.from.min = f.to.min = today;
+  var nice = function (v) { return v.split('-').reverse().join('.'); };
+  function problem() {
+    if (f.from.value && f.from.value < today) return 'Дата заїзду вже минула. Оберіть іншу.';
+    if (f.from.value && f.to.value && f.to.value <= f.from.value) return 'Дата виїзду має бути пізнішою за дату заїзду.';
+    var n = Number(f.guests.value);
+    if (!Number.isInteger(n) || n < 1 || n > 30) return 'Вкажіть кількість гостей від 1 до 30.';
+    return '';
+  }
+  function update() {
+    var p = problem();
+    err.textContent = p;
+    err.hidden = !p;
+    var text = 'Добрий день! Чи є вільні місця у хостелі?';
+    if (!p) {
+      if (f.from.value) text += ' Заїзд ' + nice(f.from.value) + '.';
+      if (f.to.value) text += ' Виїзд ' + nice(f.to.value) + '.';
+      text += ' Гостей: ' + f.guests.value + '.';
+    }
+    msg.textContent = text;
+    mail.href = 'mailto:olympichostel@ukr.net?subject=' + encodeURIComponent('Вільні місця') + '&body=' + encodeURIComponent(text);
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  mail.addEventListener('click', function (e) { update(); if (problem()) e.preventDefault(); });
+  update();
+})();
+</script>
+</body>
+</html>
