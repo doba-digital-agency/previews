@@ -1,0 +1,1 @@
+- borshch.jpg | https://www.flickr.com/photos/53133240@N00/5032795097 | Muffet | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) | ілюстративне стокове фото, обрізане колом, з корекцією кольору
