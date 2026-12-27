@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кооператива молока, молочне кафе на Друкарській, 3 у Львові</title>
+<meta name="description" content="Молочні коктейлі, крафтове морозиво, кава з вершками та сніданки з сирними закусками. Львів, Друкарська, 3, кафе приймає гостей з 09:00 до 21:30.">
+<meta property="og:title" content="Кооператива молока, кафе у Львові">
+<meta property="og:description" content="Коктейлі, морозиво та сніданки на Друкарській, 3.">
+<meta property="og:image" content="img/morozyvo.jpg">
+<link rel="icon" href="img/logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Manrope:wght@400..800&display=swap">
+<link rel="stylesheet" href="modules.css">
+<style>
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+:root{
+  --pink:#ffc9d5; --milk:#fff; --choc:#3a160a; --brown:#7a3a1d; --rasp:#a90f3c; --rasp-deep:#7f0a2c; --soft:#6b4136;
+  --pageui-color-bg:#fff; --pageui-color-text:#3a160a; --pageui-color-accent:#a90f3c; --pageui-color-surface:#ffc9d5;
+  --ease:cubic-bezier(.45,0,.2,1);
+  --photo-grade:saturate(1.04) contrast(1.03);
+  --pad:clamp(1rem,4.5vw,4rem);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--milk);color:var(--choc);font:400 1.0625rem/1.6 Manrope,system-ui,sans-serif;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rasp);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+h1,h2,h3{font-family:Lobster,cursive;font-weight:400;line-height:1.1;margin:0}
+h2{font-size:clamp(1.75rem,5.6vw,4.5rem)}
+h3{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+p{margin:0}
+.wrap{width:100%;max-width:86rem;margin:0 auto;padding-inline:var(--pad)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;z-index:30;background:#fff;padding:.5rem 1rem}
+
+.top{position:sticky;top:0;z-index:10;background:var(--milk)}
+.top .wrap{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.brand{display:block;flex:none;width:3.25rem;height:3.25rem}
+.brand img{width:100%;height:100%;object-fit:contain}
+.top nav{display:flex;gap:clamp(.25rem,2.4vw,2.25rem);margin-left:auto}
+.top nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;text-decoration:none;font-weight:700;font-size:.95rem}
+.top nav a::after{content:"";position:absolute;left:.35rem;right:.35rem;bottom:7px;height:2px;background:var(--rasp);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.top nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:44px;padding:.5rem 1.2rem;font-size:.95rem;background:transparent;color:var(--rasp)}
+.top .btn:hover{background:var(--pink)}
+.top.swap .btn{background:var(--rasp);color:#fff}
+.top.swap .btn:hover{background:var(--rasp-deep)}
+.drips{position:absolute;left:0;top:100%;width:100%;height:clamp(30px,4.5vw,64px);fill:var(--milk);transform-origin:top;animation:pour 1.4s cubic-bezier(.22,1,.36,1) .15s both;pointer-events:none;transition:opacity .6s var(--ease)}
+.top.swap .drips{opacity:0}
+@keyframes pour{from{transform:scaleY(0)}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.8rem 2rem;border-radius:2rem 2rem 2rem .35rem;background:var(--rasp);color:#fff;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:1.05rem;transition:background-color .6s var(--ease)}
+.btn:hover{background:var(--rasp-deep)}
+.btn--milk{background:#fff;color:var(--rasp-deep)}
+.btn--milk:hover{background:var(--pink)}
+.quiet{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:rgb(169 15 60 / .35);transition:text-decoration-color .6s var(--ease)}
+.quiet:hover{text-decoration-color:var(--rasp)}
+.dark .quiet{text-decoration-color:rgb(255 255 255 / .45)}
+.dark .quiet:hover{text-decoration-color:#fff}
+
+.hero{background:var(--pink);padding:clamp(2.6rem,5.5vw,5rem) 0 clamp(2.5rem,6vw,5rem);overflow:hidden}
+h1{white-space:nowrap;text-align:center;font-size:clamp(1.6rem,9.1vw,7.8rem);line-height:1.2;color:var(--choc)}
+.hero__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.5rem,5vw,5rem);align-items:center;margin-top:clamp(.5rem,2vw,1.75rem)}
+.lead{font-size:clamp(1.1rem,1.7vw,1.4rem);font-weight:600;line-height:1.5;max-width:28rem}
+.when{margin-top:1rem;font-size:clamp(1.05rem,1.5vw,1.25rem)}
+.when strong{display:block;font-weight:800}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;margin-top:1.5rem}
+.shot{position:relative;margin:0}
+.scallop{padding:0;aspect-ratio:16/11;--s:clamp(26px,3vw,40px);
+  -webkit-mask:radial-gradient(farthest-side,#000 97%,#0000) 0 0/var(--s) var(--s) round,linear-gradient(#000 0 0) center/calc(100% - var(--s)) calc(100% - var(--s)) no-repeat;
+  mask:radial-gradient(farthest-side,#000 97%,#0000) 0 0/var(--s) var(--s) round,linear-gradient(#000 0 0) center/calc(100% - var(--s)) calc(100% - var(--s)) no-repeat}
+.scallop img{width:100%;height:100%;object-fit:cover;object-position:68% 55%;filter:var(--photo-grade);transform:scale(1.22);transform-origin:82% 62%}
+.scallop{overflow:hidden}
+.cow{position:absolute;left:calc(clamp(5.5rem,11vw,10rem) * -.35);bottom:-1.25rem;width:clamp(5.5rem,11vw,10rem);aspect-ratio:1;border-radius:50%;background:#fff;padding:.7rem}
+.cow img{width:100%;height:100%;object-fit:contain}
+
+section{scroll-margin-top:4.25rem}
+.sec{padding-block:clamp(3.5rem,8vw,7.5rem)}
+.intro{max-width:38rem;margin-top:1rem;color:var(--soft)}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,7vw,7rem);margin-top:clamp(2rem,4vw,3.5rem)}
+.times h3{color:var(--rasp)}
+.times ul{list-style:none;margin:1rem 0 0;padding:0}
+.times li{padding:1.1rem 0;border-top:2px solid var(--pink)}
+.times li b{display:block;font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:800;line-height:1.3}
+.times li span{color:var(--soft)}
+.more{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:2.5rem;align-items:center}
+
+.gallery{padding-bottom:clamp(3.5rem,8vw,7.5rem)}
+.gallery h2{margin-bottom:2rem}
+.pageui-panels{list-style:none;margin:0;padding:0;--pageui-panels-height:clamp(24rem,62svh,36rem)}
+.pageui-panels:not(.ready)>li{transition:none}
+.pageui-panels img{filter:var(--photo-grade);object-fit:cover}
+.pageui-panels__title{font-family:Lobster,cursive;font-size:1.7rem;font-weight:400}
+
+.dark{background:var(--choc);color:#fff}
+.milk__grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(2.5rem,7vw,7rem);align-items:start}
+.milk h2{color:var(--pink)}
+.milk p{margin-top:1.25rem;max-width:36rem}
+.facts{margin:0;padding:0;list-style:none}
+.facts li{padding:1.5rem 0;border-bottom:1px solid rgb(255 255 255 / .25)}
+.facts li:first-child{padding-top:0}
+.facts b{display:block;font-family:Lobster,cursive;font-weight:400;font-size:clamp(3rem,6vw,5rem);line-height:1.15;color:var(--pink)}
+.note{font-size:.9rem;opacity:.85}
+
+.where{background:var(--rasp)}
+.where__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:stretch}
+.street{font-size:clamp(2rem,7vw,6rem)}
+.where p{margin-top:1rem}
+.where .actions{align-items:flex-start}
+.map{position:relative;min-height:20rem;background:var(--rasp-deep);border-radius:1.5rem;overflow:hidden;display:grid;place-items:center;padding:1.5rem;text-align:center}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.contacts{background:var(--pink);padding-block:clamp(3.5rem,7vw,6rem)}
+.phone{display:inline-block;margin-top:1.25rem;font-weight:800;font-size:clamp(1.9rem,6vw,4rem);text-decoration:none;white-space:nowrap;transition:color .6s var(--ease)}
+.phone:hover{color:var(--rasp-deep)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:1.25rem}
+footer{padding:2rem 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+
+@media (max-width:899px){
+  .hero__grid,.milk__grid,.where__grid{grid-template-columns:1fr}
+  .hero__grid{text-align:center}
+  .lead{margin-inline:auto}
+  .actions{justify-content:center}
+  .cow{left:-.25rem}
+}
+@media (max-width:599px){
+  .hero{padding-bottom:2.5rem}
+  .hero__grid{gap:1.5rem}
+  .when{margin-top:.6rem}
+  .actions{margin-top:1rem;gap:.25rem;flex-direction:column}
+  .times{grid-template-columns:1fr}
+  .brand{width:2.75rem;height:2.75rem}
+  .top .wrap{gap:.5rem}
+  .top nav{gap:.25rem}
+  .top .btn{display:none;position:absolute;right:var(--pad);top:.75rem}
+  .top.swap .btn{display:inline-flex}
+  .top.swap nav{visibility:hidden}
+  .top nav a{font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:0s!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Кооператива молока","address":{"@type":"PostalAddress","streetAddress":"вулиця Друкарська, 3","addressLocality":"Львів","postalCode":"79000","addressCountry":"UA"},"telephone":"+380504347148","email":"milkcafe@fest.foundation","openingHours":"Mo-Su 09:00-21:30","sameAs":["https://www.instagram.com/milkcafe.lviv/","https://www.facebook.com/milkcafe.lviv"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Кооператива молока, на початок"><img src="img/logo.jpg" alt="" width="240" height="240"></a>
+    <nav aria-label="Розділи"><a href="#menu">Меню</a><a href="#milk">Молоко</a><a href="#hall">Фото</a><a href="#where">Адреса</a></nav>
+    <a class="btn" href="https://linktr.ee/milkcafelviv.delivery" target="_blank" rel="noopener">Доставка</a>
+  </div>
+  <svg class="drips" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V8C1170 8 1168 34 1150 34S1132 8 1100 8H960C925 8 930 56 905 56S885 8 850 8H720C695 8 694 24 678 24S662 8 640 8H470C440 8 444 46 422 46S402 8 372 8H250C222 8 224 30 206 30S190 8 162 8H90C62 8 64 52 42 52S24 8 0 8Z"/></svg>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <h1>Кооператива молока</h1>
+    <div class="hero__grid">
+      <div>
+        <p class="lead">Молочні коктейлі, крафтове морозиво з молока джерсейських корів і сніданки.</p>
+        <p class="when"><strong>Львів, Друкарська, 3</strong>Години: 09:00–21:30</p>
+        <div class="actions">
+          <a class="btn" id="order" href="https://linktr.ee/milkcafelviv.delivery" target="_blank" rel="noopener">Замовити доставку</a>
+          <a class="quiet" href="#menu">Що в меню</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <div class="scallop"><img src="img/morozyvo.jpg" srcset="img/morozyvo-640.jpg 640w, img/morozyvo.jpg 1200w" sizes="(max-width: 899px) 92vw, 55vw" alt="Чотири металеві креманки з морозивом: з ягодами, полуничним соусом і шоколадною крихтою" width="1200" height="900" fetchpriority="high"></div>
+        <div class="cow"><img src="img/logo.jpg" alt="Крилата корова, знак Кооперативи молока" width="240" height="240"></div>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<section id="menu" class="sec">
+  <div class="wrap">
+    <h2>Вдень десерт, увечері коктейль</h2>
+    <p class="intro">Сімейне кафе: сюди приходять і по солодке, і на вечір зі смачним коктейлем.</p>
+    <div class="times">
+      <div>
+        <h3>Зранку та вдень</h3>
+        <ul>
+          <li><b>Сніданки</b><span>і сирні закуски</span></li>
+          <li><b>Крафтове морозиво</b><span>з молока власного виробництва</span></li>
+          <li><b>Кава з вершками</b><span>вершки з того самого молока</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Увечері</h3>
+        <ul>
+          <li><b>Молочні коктейлі</b><span>класичні мілкшейки</span></li>
+          <li><b>Алкогольні молочні коктейлі</b><span>кілька варіантів для дорослих</span></li>
+          <li><b>Milk Stout</b><span>пиво від броварні Pravda</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="more">
+      <a class="btn" href="https://expz.menu/e38f1edc-e35f-4eeb-80ae-885ac88dde13" target="_blank" rel="noopener">Відкрити меню</a>
+      <a class="quiet" href="https://kooperatyva.wayforpay.shop" target="_blank" rel="noopener">Ірис, грильяж і сувеніри</a>
+    </div>
+  </div>
+</section>
+
+<section id="hall" class="gallery">
+  <div class="wrap">
+    <h2>На столі та в залі</h2>
+    <ul class="pageui-panels" data-pageui-panels>
+      <li><figure><img src="img/sniadanok.jpg" alt="Дві таці зі сніданком: тости, сир, яйця, зелень і дві чашки кави" width="1600" height="1200" loading="lazy"><figcaption><p class="pageui-panels__title">Сніданки</p><p class="pageui-panels__text">Тости, сир, яйця, зелень і чашка кави.</p></figcaption></figure></li>
+      <li><figure><img src="img/syrni.jpg" alt="Сирні закуски на білих емальованих тарілках із синім обідком" width="1600" height="1200" loading="lazy"><figcaption><p class="pageui-panels__title">Сирні закуски</p><p class="pageui-panels__text">Сир у спеціях і зелені, хрусткі коржики.</p></figcaption></figure></li>
+      <li><figure><img src="img/zala.jpg" alt="Зала з цегляною стіною, круглими столиками та світною вивіскою Кооперативи молока" width="1600" height="1200" loading="lazy"><figcaption><p class="pageui-panels__title">Зала</p><p class="pageui-panels__text">Цегляні стіни, світна вивіска й дитячий стілець.</p></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section id="milk" class="sec dark milk">
+  <div class="wrap milk__grid">
+    <div>
+      <h2>Звідки наше молоко</h2>
+      <p>Західноукраїнська народна молочна кооператива об’єднує фермерів. Ідея народилася в селі Поляни на Львівщині.</p>
+      <p>Молоко дають корови джерсейської породи. Їх доять автоматично, склад і якість контролюють на фермах, а кожну партію перед переробкою перевіряють у лабораторії.</p>
+      <p>З такого молока добре виходять вершки, масло, сир, а коктейлі й морозиво виходять особливо смачними.</p>
+    </div>
+    <ul class="facts">
+      <li><b>на 18%</b>більше білка</li>
+      <li><b>на 20%</b>більше кальцію</li>
+      <li><b>A, B, D, E</b>вітаміни, а ще цинк і йод<p class="note">За даними кооперативу про молоко джерсейських корів.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="where" class="sec dark where">
+  <div class="wrap where__grid">
+    <div>
+      <h2 class="street">Друкарська,&nbsp;3</h2>
+      <p>вулиця Друкарська, 3, Львів, 79000. Кафе працює з 09:00 до 21:30.</p>
+      <p>Оцінка в Google: 4,5. Відгуків: 3110.</p>
+      <div class="actions" style="justify-content:flex-start">
+        <a class="btn btn--milk" href="https://www.google.com/maps/place/?q=place_id:ChIJKU8yDm3dOkcRDoA1pmN9Sxg" target="_blank" rel="noopener">Прокласти маршрут</a>
+      </div>
+    </div>
+    <div class="map" id="map">
+      <button type="button" class="btn btn--milk" id="showmap">Показати карту</button>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" aria-labelledby="c-h">
+  <div class="wrap">
+    <h2 id="c-h">Напишіть або подзвоніть</h2>
+    <a class="phone" href="tel:+380504347148">050 434 7148</a>
+    <div class="links">
+      <a class="quiet" href="mailto:milkcafe@fest.foundation">milkcafe@fest.foundation</a>
+      <a class="quiet" href="https://www.instagram.com/milkcafe.lviv/" target="_blank" rel="noopener">Instagram</a>
+      <a class="quiet" href="https://www.facebook.com/milkcafe.lviv" target="_blank" rel="noopener">Facebook</a>
+      <a class="quiet" href="https://tiktok.com/@milkcafe" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Кооператива молока, Львів</p>
+    <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+  </div>
+</footer>
+
+<script src="js/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: 0.07, anchors: { offset: -68 } });
+}
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelector('[data-pageui-panels]').removeAttribute('data-pageui-panels');
+const gal = document.querySelector('.pageui-panels');
+for (const ev of ['pointerenter', 'pointerdown', 'focusin']) gal.addEventListener(ev, () => gal.classList.add('ready'), { capture: ev !== 'pointerenter', once: true });
+const top_ = document.querySelector('.top');
+new IntersectionObserver(([e]) => top_.classList.toggle('swap', !e.isIntersecting && e.boundingClientRect.top < 100), { rootMargin: '-68px 0px 0px 0px' }).observe(document.getElementById('order'));
+document.getElementById('showmap').addEventListener('click', () => {
+  const f = document.createElement('iframe');
+  f.title = 'Карта: Львів, вулиця Друкарська, 3';
+  f.src = 'https://www.google.com/maps?q=' + encodeURIComponent('Кооператива молока, вулиця Друкарська, 3, Львів') + '&output=embed';
+  document.getElementById('map').replaceChildren(f);
+});
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
