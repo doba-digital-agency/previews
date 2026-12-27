@@ -1,0 +1,6 @@
+- logo.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&maxx=240&maxy=240
+- morozyvo.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&fileno=3&maxx=1200&maxy=900&fit=fitmin
+- sniadanok.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&fileno=4&maxx=1200&maxy=900&fit=fitmin
+- zala.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&fileno=5&maxx=1600&maxy=1200&fit=fitmin
+- syrni.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&fileno=6&maxx=1600&maxy=1200&fit=fitmin
+- morozyvo-640.jpg: own, https://www.fest.lviv.ua/image.php?portfolioid=82&fileno=3&maxx=640&maxy=480&fit=fitmin
