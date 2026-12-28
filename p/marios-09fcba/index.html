@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trattoria Maria, Одеса: піца та паста на Садовій, 15</title>
+<meta name="description" content="Trattoria Maria в Одесі, Садова вулиця, 15: піца на дровах, домашня паста, італійське вино. Меню з цінами, години роботи, телефон столика.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23FFA11B'/%3E%3Cpath d='M18 12v14q0 6 5 7v19h5V33q5-1 5-7V12h-3v13h-3V12h-3v13h-3V12zM46 12q-9 5-8 24h5v16h5V12z' fill='%231d1512'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/margherita-s.webp" media="(max-width:639px)">
+<link rel="preload" as="image" href="img/pizza-margherita.webp" media="(min-width:640px)">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="vendor/lenis.css">
+<link rel="stylesheet" href="modules.css">
+<style>
+:root{--soot:#17100d;--soot2:#241a15;--amber:#ffa11b;--brick:#9e3b18;--white:#fff;--ash:#f3f1ef;--ink:#1d1512;--muted:#5c504a;--mist:#d9cfc9;
+--hover:cubic-bezier(.45,0,.2,1);--out:cubic-bezier(.22,1,.36,1);--grade:saturate(1.06) contrast(1.04) brightness(.98);
+--pageui-color-text:#1d1512;--pageui-color-bg:#ffa11b;--pageui-color-accent:#9e3b18;--pad:clamp(16px,4vw,48px)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+body{font:400 17px/1.55 "Alegreya Sans",system-ui,sans-serif;background:var(--soot);color:var(--white);overflow-wrap:break-word}
+h1,h2,h3,h4{font-family:Alegreya,Georgia,serif;line-height:1.1}
+h2{font-size:clamp(32px,4.4vw,54px);text-wrap:balance}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.light :focus-visible,.amber :focus-visible{outline-color:var(--ink)}
+.wrap{max-width:1320px;margin:0 auto;padding-inline:var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:var(--amber);color:var(--ink);padding:10px 14px}
+header{position:sticky;top:0;z-index:20;background:var(--soot);border-bottom:1px solid #3b2c24}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;min-height:72px}
+.bar nav{display:flex;gap:32px}.bar nav:last-child{justify-content:flex-end}
+.bar nav a{position:relative;text-decoration:none;font-weight:500;padding:10px 0;transition:color .6s var(--hover)}
+.bar nav a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--hover)}
+.bar nav a:hover{color:var(--amber)}.bar nav a:hover::after{transform:scaleX(1)}
+.mark{display:grid;place-items:center;width:52px;height:52px}
+.mark img{width:48px;height:48px}
+.hero{padding-top:clamp(18px,3.5vh,40px);text-align:center}
+.hero h1{white-space:nowrap;font-size:clamp(35px,11vw,156px);font-weight:800;letter-spacing:-.015em;line-height:1}
+.trip{display:grid;grid-template-columns:1fr minmax(0,560px) 1fr;gap:clamp(20px,3vw,48px);align-items:end;margin-top:clamp(16px,3vh,32px)}
+.what,.book{padding-bottom:clamp(32px,6vh,72px);text-align:left}
+.what p:first-child{font-size:clamp(20px,1.9vw,27px);line-height:1.3;font-family:Alegreya,serif;font-weight:700}
+.what p+p{margin-top:14px;color:var(--mist)}
+.book dl{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 18px;margin-bottom:22px}
+.book dt{color:var(--mist)}.book dd{font-weight:700;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border:2px solid var(--amber);border-radius:27px 27px 6px 6px;background:var(--amber);color:var(--ink);font:700 18px "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .6s var(--hover),color .6s var(--hover)}
+.btn:hover{background:transparent;color:var(--amber)}
+.quiet{display:inline-block;margin-top:14px;padding:6px 0;text-underline-offset:5px;text-decoration-thickness:1px;transition:color .6s var(--hover),text-underline-offset .6s var(--hover)}
+.quiet:hover{color:var(--amber);text-underline-offset:8px}
+.oven{position:relative;aspect-ratio:600/330;align-self:end}
+.arch{position:absolute;left:0;top:0;width:100%;height:auto;z-index:2}
+.arch path{animation:lay .7s var(--out) backwards;animation-delay:calc(var(--i)*55ms)}
+@keyframes lay{from{opacity:0;transform:translateY(-22px)}}
+.mouth{position:absolute;left:11%;right:11%;bottom:0;top:12%;border-radius:999px 999px 0 0;overflow:hidden;background:radial-gradient(80% 75% at 50% 100%,#ff8a1b,#8a2c0c 55%,#2a120a)}
+.mouth img{position:absolute;left:7%;width:86%;top:24%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;filter:var(--grade);box-shadow:0 0 50px #2a0c00}
+.hearth{position:absolute;left:0;right:0;bottom:0;height:12px;background:var(--brick);z-index:3}
+section{scroll-margin-top:72px}
+.light{background:var(--ash);color:var(--ink)}
+.sec{padding-block:clamp(56px,8vw,112px)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:28px}
+.head p{max-width:44ch;color:var(--muted)}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:32px}
+[role=tab]{min-height:44px;padding:0 18px;border:1px solid #8a7b73;border-radius:22px 22px 4px 4px;background:transparent;color:var(--ink);font:700 17px "Alegreya Sans",sans-serif;cursor:pointer;transition:background-color .6s var(--hover),color .6s var(--hover),border-color .6s var(--hover)}
+[role=tab]:hover{border-color:var(--brick);color:var(--brick)}
+[role=tab][aria-selected=true]{background:var(--brick);border-color:var(--brick);color:var(--white)}
+.mp{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,4vw,64px);align-items:start}
+.mp.nofig{grid-template-columns:minmax(0,900px)}
+.figs{display:grid;gap:20px}
+.figs figure{overflow:hidden}
+.figs img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px;filter:var(--grade)}
+.figs figcaption{font:700 19px Alegreya,serif;padding-top:8px}
+.dishes{list-style:none;padding:0}
+.dishes li{display:grid;grid-template-columns:minmax(0,1fr) 70px 80px;gap:14px;align-items:baseline;padding:16px 0;border-bottom:1px solid #cfc6c0}
+.dishes h4{font-size:21px}.dishes p{color:var(--muted);font-size:16px}
+.w{color:var(--muted);text-align:right;font-size:15px}.p{text-align:right;font-weight:700;font-size:19px;white-space:nowrap}
+.more{margin-top:28px;color:var(--muted)}
+.amber{background:var(--amber);color:var(--ink)}
+.amber .head p{color:var(--ink)}
+.pageui-panels img{filter:var(--grade)}
+/* no opening animation on load or resize, only when someone uses the gallery */
+.pageui-panels.is-init:not(:hover):not(:focus-within)>li{transition:none}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px)}
+.hours{margin-top:32px;border-top:1px solid #4a372d}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #4a372d;font-size:20px}
+.hours li.today{color:var(--amber);font-weight:700}
+.hours{list-style:none;padding:0}
+.note{color:var(--mist);font-size:15px;margin-top:12px}
+form{background:var(--white);color:var(--ink);padding:clamp(20px,3vw,36px);border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+form h3,form .full{grid-column:1/-1}
+form h3{font-size:28px}
+label{display:grid;gap:4px;font-weight:700;font-size:15px}
+input,select{width:100%;min-width:0;min-height:48px;border:1px solid #8a7b73;border-radius:4px;padding:8px 12px;font:400 17px "Alegreya Sans",sans-serif;color:var(--ink);background:#fff}
+input[aria-invalid=true]{border:2px solid #b3261e}
+.err{color:#b3261e;font-weight:500;font-size:14px}
+form .btn{border-color:var(--ink);background:var(--ink);color:#fff}
+form .btn:hover{background:transparent;color:var(--ink)}
+.out{background:var(--ash);padding:14px;border-radius:4px}
+form .small{font-size:15px;color:var(--muted)}
+.where{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:stretch}
+.where h2{font-size:clamp(40px,6vw,84px);line-height:1;margin-bottom:24px}
+.lines{list-style:none;padding:0;margin-top:24px}
+.lines li{border-bottom:1px solid #cfc6c0}
+.lines a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:14px 0;text-decoration:none;font-weight:700;font-size:21px;overflow-wrap:anywhere;transition:color .6s var(--hover)}
+.lines a span{font-weight:400;color:var(--muted);font-size:16px}
+.lines a:hover{color:var(--brick)}
+.map{min-height:380px;background:var(--soot2);color:#fff;border-radius:999px 999px 6px 6px / 180px 180px 6px 6px;overflow:hidden;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding:24px}
+.map.on{padding:0;display:block}.map iframe{width:100%;height:100%;min-height:420px;border:0}
+footer{padding-block:40px;color:var(--mist)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+@media(max-width:1023px){
+.trip{grid-template-columns:1fr 1fr;align-items:start}
+.oven{grid-column:1/-1;grid-row:2;width:min(620px,100%);justify-self:center}
+.what,.book{padding-bottom:12px}
+.mp,.where{grid-template-columns:minmax(0,1fr)}
+.figs.f2{grid-template-columns:1fr 1fr}
+.res{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:639px){
+.bar{grid-template-columns:1fr;gap:0;justify-items:center;padding-top:6px}
+.mark{order:-1;width:44px;height:44px}.mark img{width:40px;height:40px}
+.bar nav{display:contents}
+.links{display:flex;justify-content:space-between;width:100%}
+.links a{min-height:44px}
+section{scroll-margin-top:100px}
+.trip{display:flex;flex-direction:column;text-align:center;align-items:center;gap:14px;margin-top:14px}
+.what,.book{text-align:center;padding:0;width:100%}
+.what p+p{margin-top:6px}
+.book dl{justify-content:center;margin-bottom:14px;text-align:left}
+.book .btn{width:100%}
+.quiet{margin-top:6px}
+.oven{order:3}
+.figs.f2{grid-template-columns:1fr}
+.dishes li{grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}
+.dishes .d{grid-column:1/-1}.w{text-align:left}
+form{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.arch path{animation:none}*{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header>
+<div class="wrap bar">
+<nav aria-label="Розділи" class="n1"></nav>
+<a class="mark" href="#main" aria-label="Trattoria Maria, на початок"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23FFA11B'/%3E%3Cpath d='M18 12v14q0 6 5 7v19h5V33q5-1 5-7V12h-3v13h-3V12h-3v13h-3V12zM46 12q-9 5-8 24h5v16h5V12z' fill='%231d1512'/%3E%3C/svg%3E" alt="" width="48" height="48"></a>
+<nav aria-label="Візит" class="n2"></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="h">
+<h1 id="h">Trattoria Maria</h1>
+<div class="trip">
+<div class="what">
+<p>Піца на дровах, домашня паста та італійське вино</p>
+<p>Одеса, Садова вулиця, 15</p>
+</div>
+<div class="oven">
+<div class="mouth"><picture><source media="(max-width:639px)" srcset="img/margherita-s.webp" width="320" height="240"><img src="img/pizza-margherita.webp" alt="Піца Маргарита з Trattoria Maria" width="960" height="721" fetchpriority="high"></picture></div>
+<svg class="arch" viewBox="0 0 600 302" aria-hidden="true"><path style="--i:0" fill="#b4481f" d="M4.0 297.6A296 296 0 0 1 8.6 247.9L65.7 258.1A238 238 0 0 0 62.0 298.1Z"/><path style="--i:1" fill="#a8421b" d="M9.5 243.3A296 296 0 0 1 23.1 195.3L77.4 215.8A238 238 0 0 0 66.4 254.4Z"/><path style="--i:2" fill="#c35526" d="M24.9 190.9A296 296 0 0 1 47.1 146.2L96.7 176.3A238 238 0 0 0 78.8 212.3Z"/><path style="--i:3" fill="#9e3b18" d="M49.6 142.2A296 296 0 0 1 79.7 102.3L122.8 141.1A238 238 0 0 0 98.7 173.1Z"/><path style="--i:4" fill="#b4481f" d="M82.9 98.8A296 296 0 0 1 119.7 65.2L155.1 111.2A238 238 0 0 0 125.4 138.3Z"/><path style="--i:5" fill="#a8421b" d="M123.5 62.4A296 296 0 0 1 165.9 36.1L192.2 87.8A238 238 0 0 0 158.1 108.9Z"/><path style="--i:6" fill="#c35526" d="M170.2 34.0A296 296 0 0 1 216.7 16.0L233.0 71.6A238 238 0 0 0 195.6 86.1Z"/><path style="--i:7" fill="#9e3b18" d="M221.3 14.7A296 296 0 0 1 270.3 5.5L276.1 63.2A238 238 0 0 0 236.7 70.6Z"/><path style="--i:8" fill="#b4481f" d="M275.0 5.1A296 296 0 0 1 325.0 5.1L320.1 62.8A238 238 0 0 0 279.9 62.8Z"/><path style="--i:9" fill="#a8421b" d="M329.7 5.5A296 296 0 0 1 378.7 14.7L363.3 70.6A238 238 0 0 0 323.9 63.2Z"/><path style="--i:10" fill="#c35526" d="M383.3 16.0A296 296 0 0 1 429.8 34.0L404.4 86.1A238 238 0 0 0 367.0 71.6Z"/><path style="--i:11" fill="#9e3b18" d="M434.1 36.1A296 296 0 0 1 476.5 62.4L441.9 108.9A238 238 0 0 0 407.8 87.8Z"/><path style="--i:12" fill="#b4481f" d="M480.3 65.2A296 296 0 0 1 517.1 98.8L474.6 138.3A238 238 0 0 0 444.9 111.2Z"/><path style="--i:13" fill="#a8421b" d="M520.3 102.3A296 296 0 0 1 550.4 142.2L501.3 173.1A238 238 0 0 0 477.2 141.1Z"/><path style="--i:14" fill="#c35526" d="M552.9 146.2A296 296 0 0 1 575.1 190.9L521.2 212.3A238 238 0 0 0 503.3 176.3Z"/><path style="--i:15" fill="#9e3b18" d="M576.9 195.3A296 296 0 0 1 590.5 243.3L533.6 254.4A238 238 0 0 0 522.6 215.8Z"/><path style="--i:16" fill="#b4481f" d="M591.4 247.9A296 296 0 0 1 596.0 297.6L538.0 298.1A238 238 0 0 0 534.3 258.1Z"/></svg>
+<div class="hearth"></div>
+</div>
+<div class="book">
+<dl><dt>Пн–Чт</dt><dd>10:00–21:30</dd><dt>Пт–Нд</dt><dd>10:00–22:00</dd></dl>
+<a class="btn" href="tel:+380989732260">Зарезервувати столик</a><br>
+<a class="quiet" href="#menu">Переглянути меню</a>
+</div>
+</div>
+</section>
+
+<section id="menu" class="light sec" aria-labelledby="hm">
+<div class="wrap">
+<div class="head"><h2 id="hm">Меню</h2><p>Ціни зі сторінки меню на ChoiceQR станом на 28.12.2026.</p></div>
+<div role="tablist" aria-label="Розділи меню"><button type="button" role="tab" id="t-pizza" aria-controls="m-pizza" aria-selected="true">Піца 32 см</button><button type="button" role="tab" id="t-pasta" aria-controls="m-pasta" aria-selected="false" tabindex="-1">Паста та різотто</button><button type="button" role="tab" id="t-salad" aria-controls="m-salad" aria-selected="false" tabindex="-1">Салати</button><button type="button" role="tab" id="t-breakfast" aria-controls="m-breakfast" aria-selected="false" tabindex="-1">Сніданки</button><button type="button" role="tab" id="t-dessert" aria-controls="m-dessert" aria-selected="false" tabindex="-1">Десерти</button><button type="button" role="tab" id="t-wine" aria-controls="m-wine" aria-selected="false" tabindex="-1">Вино</button></div>
+<div class="mp" role="tabpanel" id="m-pizza" aria-labelledby="t-pizza"><h3 class="sr">Піца 32 см</h3><div class="figs f2"><figure><img src="img/pizza-pepperoni.webp" alt="Піца Пепероні на дерев'яному столі" width="1024" height="769" loading="lazy"><figcaption>Пепероні</figcaption></figure><figure><img src="img/pizza-proshutto.webp" alt="Піца з прошуто та грушею" width="1024" height="769" loading="lazy"><figcaption>Прошутто</figcaption></figure></div><ul class="dishes"><li><div class="d"><h4>Маргарита</h4><p>Соус маринара, багато моцарели</p></div><span class="w">500 г</span><span class="p">270 ₴</span></li><li><div class="d"><h4>Пепероні</h4><p>Маринара, салямі пепероні, в’ялені томати</p></div><span class="w">550 г</span><span class="p">335 ₴</span></li><li><div class="d"><h4>Кватро Формаджи</h4><p>Альфредо, моцарела, рокфор, горгонзола, пармезан</p></div><span class="w">500 г</span><span class="p">345 ₴</span></li><li><div class="d"><h4>Маріо</h4><p>Фірмова: бекон, куряче філе, шинка, пепероні</p></div><span class="w">600 г</span><span class="p">340 ₴</span></li><li><div class="d"><h4>Прошутто</h4><p>Горгонзола, прошуто, солодка груша, мед</p></div><span class="w">620 г</span><span class="p">395 ₴</span></li><li><div class="d"><h4>Капрічіоза</h4><p>Шинка, бекон, печериці, цибуля, оливки</p></div><span class="w">650 г</span><span class="p">345 ₴</span></li><li><div class="d"><h4>З морепродуктами, від шефа</h4><p>Креветки, кальмари, мідії, оливки, томати</p></div><span class="w">650 г</span><span class="p">480 ₴</span></li></ul></div>
+<div class="mp" role="tabpanel" id="m-pasta" aria-labelledby="t-pasta"><h3 class="sr">Паста та різотто</h3><div class="figs f1"><figure><img src="img/pasta-carbonara.webp" alt="Паста Карбонара з жовтком у червоній тарілці" width="1024" height="769" loading="lazy"><figcaption>Паста Карбонара</figcaption></figure></div><ul class="dishes"><li><div class="d"><h4>Паста Карбонара</h4><p>Паста власного приготування</p></div><span class="w">300 г</span><span class="p">260 ₴</span></li><li><div class="d"><h4>Паста Болоньєзе</h4></div><span class="w">300 г</span><span class="p">245 ₴</span></li><li><div class="d"><h4>Паста Альфредо з куркою та печерицями</h4></div><span class="w">300 г</span><span class="p">250 ₴</span></li><li><div class="d"><h4>Паста з телятиною та шпинатом</h4><p>Печериці, трюфельно-вершковий соус</p></div><span class="w">300 г</span><span class="p">305 ₴</span></li><li><div class="d"><h4>Лазанья з болонським соусом</h4></div><span class="w">350 г</span><span class="p">335 ₴</span></li><li><div class="d"><h4>Різотто з білими грибами</h4></div><span class="w">300 г</span><span class="p">325 ₴</span></li><li><div class="d"><h4>Різотто з морепродуктами</h4><p>Рис арборіо, біле вино</p></div><span class="w">300 г</span><span class="p">365 ₴</span></li></ul></div>
+<div class="mp" role="tabpanel" id="m-salad" aria-labelledby="t-salad"><h3 class="sr">Салати</h3><div class="figs f1"><figure><img src="img/salad-mare.webp" alt="Салат з морепродуктами та тертим пармезаном" width="1024" height="769" loading="lazy"><figcaption>Салат ді Маре</figcaption></figure></div><ul class="dishes"><li><div class="d"><h4>Салат ді Маре</h4><p>Креветки, кальмари, мідії, черрі</p></div><span class="w">300 г</span><span class="p">420 ₴</span></li><li><div class="d"><h4>Цезар з куркою</h4></div><span class="w">300 г</span><span class="p">295 ₴</span></li><li><div class="d"><h4>Цезар з креветками</h4></div><span class="w">300 г</span><span class="p">410 ₴</span></li><li><div class="d"><h4>Грецький</h4></div><span class="w">251 г</span><span class="p">265 ₴</span></li><li><div class="d"><h4>Боул з овочами</h4><p>Авокадо, томати, горіховий соус</p></div><span class="w">250 г</span><span class="p">285 ₴</span></li></ul></div>
+<div class="mp nofig" role="tabpanel" id="m-breakfast" aria-labelledby="t-breakfast"><h3 class="sr">Сніданки</h3><ul class="dishes"><li><div class="d"><h4>Фірмовий сніданок MARIA</h4><p>Картопля, котлета з телятини, яєчня, гриби, квасоля</p></div><span class="w">500 г</span><span class="p">320 ₴</span></li><li><div class="d"><h4>Омлет з ростбіфом</h4></div><span class="w">300 г</span><span class="p">295 ₴</span></li><li><div class="d"><h4>Шакшука з фетою та чіабатою</h4></div><span class="w">300 г</span><span class="p">250 ₴</span></li><li><div class="d"><h4>Сирники зі сметаною та ягідним соусом</h4></div><span class="w">300 г</span><span class="p">280 ₴</span></li><li><div class="d"><h4>Піца-сніданок</h4></div><span class="w">500 г</span><span class="p">260 ₴</span></li><li><div class="d"><h4>Авокадо-тост з лососем</h4></div><span class="w">250 г</span><span class="p">370 ₴</span></li></ul></div>
+<div class="mp" role="tabpanel" id="m-dessert" aria-labelledby="t-dessert"><h3 class="sr">Десерти</h3><div class="figs f1"><figure><img src="img/tiramisu.webp" alt="Тірамісу з какао та м’ятою" width="1024" height="769" loading="lazy"><figcaption>Тірамісу</figcaption></figure></div><ul class="dishes"><li><div class="d"><h4>Тірамісу</h4></div><span class="w">150 г</span><span class="p">180 ₴</span></li><li><div class="d"><h4>Панна-котта з ягідним джемом</h4></div><span class="w"></span><span class="p">135 ₴</span></li><li><div class="d"><h4>Шоколадний фондан</h4><p>З кулькою морозива</p></div><span class="w"></span><span class="p">180 ₴</span></li><li><div class="d"><h4>Наполеон-крем з фундуком</h4></div><span class="w">180 г</span><span class="p">180 ₴</span></li><li><div class="d"><h4>Кальцоне з яблуками</h4><p>Яблуко, кориця, камамбер</p></div><span class="w">300 г</span><span class="p">255 ₴</span></li></ul></div>
+<div class="mp nofig" role="tabpanel" id="m-wine" aria-labelledby="t-wine"><h3 class="sr">Вино</h3><ul class="dishes"><li><div class="d"><h4>К’янті Делькампо Сенсі</h4><p>Пляшка</p></div><span class="w">750 мл</span><span class="p">900 ₴</span></li><li><div class="d"><h4>Піно Гріджіо Сенсі Венето</h4><p>Пляшка</p></div><span class="w">750 мл</span><span class="p">900 ₴</span></li><li><div class="d"><h4>Просекко Фрізанте Серена 1881</h4><p>Пляшка</p></div><span class="w">750 мл</span><span class="p">980 ₴</span></li><li><div class="d"><h4>Просекко Фіореллі</h4><p>Келих</p></div><span class="w">150 мл</span><span class="p">120 ₴</span></li><li><div class="d"><h4>Aperol Spritz</h4><p>Коктейль</p></div><span class="w"></span><span class="p">280 ₴</span></li></ul></div>
+<p class="more">Тут вибрані страви. <a class="quiet" href="https://trattoria-maria.choiceqr.com" target="_blank" rel="noopener">Усе меню на ChoiceQR ↗</a></p>
+</div>
+</section>
+
+<section class="amber sec" aria-labelledby="hg">
+<div class="wrap">
+<div class="head"><h2 id="hg">З нашого столу</h2><p>Фото з Instagram траторії.</p></div>
+<ul class="pageui-panels" data-pageui-panels>
+<li><figure><img src="img/oven-wine.svg" alt="Піца з салямі та келих червоного вина біля печі" width="1347" height="717" loading="lazy"><figcaption><span class="pageui-panels__title">Піца біля печі</span><span class="pageui-panels__text">З салямі, а поруч келих червоного.</span></figcaption></figure></li>
+<li><figure><img src="img/aperol.svg" alt="Келих Aperol Spritz з апельсином і м’ятою серед квітів" width="1040" height="1214" loading="lazy"><figcaption><span class="pageui-panels__title">Aperol Spritz</span><span class="pageui-panels__text">З апельсином, льодом і м’ятою.</span></figcaption></figure></li>
+<li><figure><img src="img/kulich.svg" alt="Паска з білою глазур’ю та кольоровою посипкою на столі" width="860" height="852" loading="lazy"><figcaption><span class="pageui-panels__title">Паска</span><span class="pageui-panels__text">Великодня, з глазур’ю та посипкою.</span></figcaption></figure></li>
+</ul>
+</div>
+</section>
+
+<section id="rezerv" class="sec" aria-labelledby="hr">
+<div class="wrap res">
+<div>
+<h2 id="hr">Години та столик</h2>
+<ul class="hours">
+<li data-d="1234"><span>Понеділок – четвер</span><span>10:00–21:30</span></li>
+<li data-d="560"><span>П’ятниця – неділя</span><span>10:00–22:00</span></li>
+</ul>
+<p class="note">Години за сторінкою меню траторії на ChoiceQR.</p>
+<p style="margin-top:28px"><a class="btn" href="tel:+380989732260">Подзвонити 098 973 2260</a></p>
+</div>
+<form id="f" novalidate>
+<h3>Заявка на столик</h3>
+<p class="full small">Приклад форми: заявка нікуди не надсилається. Щоб забронювати столик, подзвоніть.</p>
+<label class="full">Ваше ім’я<input name="name" autocomplete="name" required><span class="err" hidden>Вкажіть ім’я</span></label>
+<label class="full">Телефон<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" hidden>Вкажіть номер, щонайменше 10 цифр</span></label>
+<label>Дата<input name="date" type="date" required><span class="err" hidden>Оберіть дату</span></label>
+<label>Час<input name="time" type="time" min="10:00" max="22:00" required><span class="err" hidden>Оберіть час від 10:00</span></label>
+<label class="full">Гостей<select name="n"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6 і більше</option></select></label>
+<button class="btn full" type="submit">Перевірити заявку</button>
+<p class="full out" role="status" hidden></p>
+</form>
+</div>
+</section>
+
+<section id="contacts" class="light sec" aria-labelledby="hc">
+<div class="wrap where">
+<div>
+<h2 id="hc">Садова, 15</h2>
+<p>вулиця Садова, 15, Одеса, Одеська область, 65023</p>
+<p>Оцінка Google 4,4 з 5. Відгуків: 1270.</p>
+<ul class="lines">
+<li><a href="tel:+380989732260">098 973 2260 <span>телефон</span></a></li>
+<li><a href="https://www.instagram.com/mariatrattoria.od/" target="_blank" rel="noopener">mariatrattoria.od <span>Instagram</span></a></li>
+<li><a href="mailto:rest.marios@gmail.com">rest.marios@gmail.com <span>пошта</span></a></li>
+<li><a href="https://www.google.com/maps/place/?q=place_id:ChIJuSn8XZYxxkARggt4nyyNU94" target="_blank" rel="noopener">Прокласти маршрут <span>Google Maps</span></a></li>
+</ul>
+</div>
+<div class="map" id="map">
+<p>Карта Google завантажиться лише після натискання.</p>
+<button type="button" class="btn">Показати карту</button>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><p>Trattoria Maria, Одеса</p><p>Попередній концепт від Doba Digital - не опублікований сайт</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Trattoria Maria","telephone":"+380989732260","email":"rest.marios@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вулиця Садова, 15","addressLocality":"Одеса","postalCode":"65023","addressCountry":"UA"},"openingHours":["Mo-Th 10:00-21:30","Fr-Su 10:00-22:00"],"sameAs":["https://www.instagram.com/mariatrattoria.od/"]}</script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(()=>{
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still&&window.Lenis)window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:{offset:-72}});
+const links=[['#menu','Меню'],['#rezerv','Години'],['#rezerv','Столик'],['#contacts','Контакти']];
+const n1=document.querySelector('.n1'),n2=document.querySelector('.n2');
+const mk=([h,t])=>{const a=document.createElement('a');a.href=h;a.textContent=t;return a};
+const narrow=matchMedia('(max-width:639px)');
+const row=document.createElement('div');row.className='links';
+const place=()=>{const a=links.map(mk);n1.textContent='';n2.textContent='';row.remove();
+if(narrow.matches){row.textContent='';row.append(...a);document.querySelector('.bar').append(row)}else{n1.append(a[0],a[1]);n2.append(a[2],a[3])}};
+place();narrow.addEventListener('change',place);
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const pick=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});window.lenis&&window.lenis.resize()};
+pick(tabs[0]);
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>pick(b));b.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const n=tabs[(i+k+tabs.length)%tabs.length];pick(n);n.focus()})});
+const day=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'Europe/Kyiv'}).format(new Date());
+const d=String(['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(day));
+document.querySelectorAll('.hours li').forEach(li=>li.classList.toggle('today',li.dataset.d.includes(d)));
+const f=document.getElementById('f'),out=f.querySelector('.out');
+const ok=el=>el.name==='tel'?el.value.replace(/\D/g,'').length>=10:el.checkValidity()&&el.value.trim()!=='';
+const mark=el=>{const good=ok(el);el.setAttribute('aria-invalid',!good);el.parentElement.querySelector('.err').hidden=good;return good};
+f.querySelectorAll('input').forEach(el=>el.addEventListener('input',()=>{el.getAttribute('aria-invalid')==='true'&&mark(el);out.hidden=true}));
+f.addEventListener('submit',e=>{e.preventDefault();const bad=[...f.querySelectorAll('input')].filter(el=>!mark(el));
+if(bad.length){bad[0].focus();out.hidden=true;return}
+out.textContent=`Заявка заповнена: ${f.elements.name.value.trim()}, ${f.date.value.split('-').reverse().join('.')} о ${f.time.value}, гостей: ${f.n.value}. Її не надіслано, це приклад. Подзвоніть 098 973 2260.`;out.hidden=false});
+document.querySelector('#map button').addEventListener('click',()=>{const m=document.getElementById('map');m.classList.add('on');m.innerHTML='<iframe title="Карта: Садова вулиця, 15, Одеса" src="https://maps.google.com/maps?q=%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%2015%2C%20%D0%9E%D0%B4%D0%B5%D1%81%D0%B0&z=16&output=embed"></iframe>'});
+})();
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
