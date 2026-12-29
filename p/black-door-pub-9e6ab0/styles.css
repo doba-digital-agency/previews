@@ -1,0 +1,128 @@
+/* Black Door Pub: the flyer wall. Black paper, white flyers, coloured tape taken from the pub's own posts. */
+:root{
+  --night:#151416; --night-2:#201e23; --paper:#f3f4f6; --ink:#151416;
+  --red:#cc2415; --violet:#5427c9; --yellow:#f2cd5c; --muted:#c4c1ca; --muted-ink:#47444d;
+  --ease:cubic-bezier(.45,0,.2,1);
+  --display:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;
+  --text:"PT Sans",Arial,sans-serif;
+  --photo-grade:saturate(.9) contrast(1.06);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pad:clamp(16px,4vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--night) var(--grain);color:var(--paper);font:400 1.0625rem/1.55 var(--text);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+ul{list-style:none}
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(2.5rem,5vw,4rem)}
+h3{font-size:clamp(1.9rem,3vw,2.5rem);font-weight:700}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}
+.defs{position:absolute}
+
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:0 var(--pad);max-width:1432px;margin:0 auto}
+.mark{color:var(--paper);display:block;width:56px;height:56px;margin-top:8px;flex:none;transition:transform .6s var(--ease)}
+.mark:hover{transform:rotate(-6deg)}
+.mark svg{width:100%;height:100%}
+.top ul{display:flex;gap:clamp(6px,1.2vw,14px)}
+.tab{display:block;min-height:52px;padding:18px clamp(14px,2vw,30px) 10px;font:700 1.3rem/1 var(--display);text-decoration:none;clip-path:polygon(0 0,100% 0,100% 100%,88% 92%,74% 100%,60% 93%,45% 100%,30% 92%,15% 100%,0 93%);transform:translateY(-6px);transition:transform .6s var(--ease)}
+.tab:hover,.tab:focus-visible{transform:translateY(0)}
+.tab:focus-visible{outline-offset:-6px;clip-path:none}
+.tab--red{background:var(--red);color:#fff}
+.tab--yellow{background:var(--yellow);color:var(--ink)}
+.tab--violet{background:var(--violet);color:#fff}
+
+.hero{overflow-x:clip;max-width:1432px;margin:0 auto;padding:clamp(12px,2vw,28px) var(--pad) clamp(56px,7vw,104px)}
+h1{font-size:clamp(3rem,14.5vw,13.2rem);line-height:.9;text-transform:uppercase;white-space:nowrap;text-align:center;margin-bottom:clamp(20px,3vw,40px)}
+.wall{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center}
+.flyer{position:relative;z-index:1;background:var(--paper);color:var(--ink);padding:clamp(24px,3.4vw,52px);transform:rotate(-1.6deg);margin-right:-24px;box-shadow:0 18px 40px rgb(0 0 0/.45)}
+.what{font:900 clamp(2.1rem,4.2vw,3.75rem)/1 var(--display);text-wrap:balance;margin-bottom:14px}
+.more{color:var(--muted-ink);max-width:36ch;margin-bottom:26px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font:700 1.6rem/1 var(--display);padding:18px 30px;margin-right:22px;transition:background-color .6s var(--ease),transform .6s var(--ease)}
+.btn:hover{background:var(--violet);transform:rotate(-2deg)}
+.quiet{display:inline-block;padding:12px 0;font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:var(--red);transition:text-decoration-color .6s var(--ease),color .6s var(--ease)}
+.quiet:hover{color:var(--violet);text-decoration-color:var(--violet)}
+.shot{position:relative;background:var(--paper);padding:clamp(8px,1vw,14px);transform:rotate(1.8deg);width:100%;max-width:640px;justify-self:end}
+.shot img{width:100%;aspect-ratio:1/.92;object-fit:cover;object-position:50% 45%;filter:var(--photo-grade)}
+.tape{/* a small strip of tape on a corner, not a shade over the picture */--pageui-overlay:badge;position:absolute;display:block;z-index:2;width:120px;height:34px;pointer-events:none;clip-path:polygon(0 8%,6% 0,100% 4%,95% 30%,100% 52%,94% 74%,99% 100%,4% 94%,0 70%,5% 48%)}
+.tape--a{top:-16px;left:34%;background:var(--yellow);transform:rotate(3deg)}
+.tape--b{top:-8px;left:-34px;background:var(--violet);transform:rotate(-38deg)}
+.tape--c{bottom:-6px;right:-22px;background:var(--red);transform:rotate(-34deg)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:clip}
+@media (prefers-reduced-motion:no-preference){
+  .hero .tape{animation:stick .7s cubic-bezier(.22,1,.36,1) both}
+  .tape--a{animation-delay:.25s!important}
+  .tape--b{animation-delay:.6s!important}
+  .tape--c{animation-delay:.85s!important}
+  @keyframes stick{from{opacity:0;scale:1.7;translate:0 -18px}to{opacity:1;scale:1;translate:0 0}}
+}
+
+.beer{max-width:1432px;margin:0 auto;padding:clamp(40px,6vw,88px) var(--pad);border-top:2px dashed #55515b}
+.intro{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,5vw,80px);align-items:start;margin-bottom:clamp(48px,7vw,96px)}
+.intro p{font-size:1.2rem;color:var(--muted);max-width:44ch;margin-bottom:14px}
+.link{color:var(--paper);display:inline-block;padding:8px 0;font-weight:700;font-size:1.0625rem;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--red);transition:text-decoration-color .6s var(--ease),color .6s var(--ease)}
+.link:hover{color:var(--yellow);text-decoration-color:var(--yellow)}
+.beer h3{margin-bottom:36px}
+/* Pub posts as panels. Their posters carry lettering, so the caption sits under the picture, never on it. */
+.pageui-panels{--pageui-color-surface:#f3f4f6;--pageui-color-focus:#cc2415;--pageui-panels-height:clamp(26rem,44vw,38rem);--pageui-panels-grow:1.8;--pageui-panels-cap:min(20rem,38vw)}
+/* the grow values hold at every width, so turning a phone or resizing never starts from collapsed panels */
+.pageui-panels.is-init>li{flex-grow:1}
+.pageui-panels.is-init>li.is-active{flex-grow:var(--pageui-panels-grow)}
+.pageui-panels>li{border-radius:0;color:var(--ink)}
+.pageui-panels figure>a{display:block}
+.pageui-panels.is-init figure{display:flex;flex-direction:column}
+.pageui-panels.is-init figure>a{flex:1;min-height:0;height:auto;overflow:hidden}
+.pageui-panels.is-init img{filter:var(--photo-grade)}
+.pageui-panels.is-init figcaption{position:static;background:none;color:var(--ink);pointer-events:auto;padding:10px 14px 12px;flex:none;opacity:1;min-height:5rem}
+/* a fixed width: the words never rewrap while a panel opens or closes, and they fit a closed one */
+@media (min-width:48em){.pageui-panels.is-init .pageui-panels__title{width:min(15rem,22vw)}}
+.pageui-panels__title{font:700 1.6rem/1.1 var(--display)}
+.pageui-panels__text{color:var(--muted-ink)}
+@media (max-width:767px){
+  .pageui-panels{--pageui-panels-height:27rem}
+  .pageui-panels.is-init>li:not(.is-active){height:10rem}
+  .pageui-panels.is-init figcaption{min-height:0}
+}
+.honest{margin-top:40px;max-width:52ch;color:var(--muted)}
+
+.booking{background:var(--red);color:#fff;padding:clamp(56px,8vw,112px) var(--pad)}
+.booking__in{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 64px;align-items:end}
+.booking h2{grid-column:1/-1;max-width:18ch}
+.booking p{max-width:42ch;font-size:1.2rem}
+.phone{background:var(--paper);color:var(--ink);text-decoration:none;font:900 clamp(2.6rem,6vw,4rem)/1 var(--display);padding:20px 34px;white-space:nowrap;transform:rotate(-2deg);transition:transform .6s var(--ease),background-color .6s var(--ease)}
+.phone:hover{background:var(--yellow);transform:rotate(0)}
+.booking :focus-visible{outline-color:#fff}
+
+.contacts{max-width:1432px;margin:0 auto;padding:clamp(56px,7vw,104px) var(--pad);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px 64px;align-items:start}
+.contacts a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;padding:22px 14px;border-bottom:2px solid #46424c;text-decoration:none;transition:background-color .6s var(--ease),color .6s var(--ease)}
+.contacts a:hover{background:var(--paper);color:var(--ink)}
+.contacts strong{font:700 2rem/1 var(--display)}
+.contacts span{overflow-wrap:anywhere}
+
+footer{border-top:2px dashed #55515b;text-align:center;padding:40px var(--pad) calc(40px + env(safe-area-inset-bottom))}
+footer svg{width:64px;height:64px;margin:0 auto 10px}
+.small{color:var(--muted);font-size:.9rem;margin-top:6px}
+
+.rv{transition:opacity .8s cubic-bezier(.22,1,.36,1),translate .8s cubic-bezier(.22,1,.36,1)}
+.rv.wait{opacity:0;translate:0 28px}
+.rv.wait.in{opacity:1;translate:0 0}
+
+@media (max-width:899px){
+  .wall{grid-template-columns:minmax(0,1fr);gap:28px}
+  .flyer{margin-right:0;transform:rotate(-1deg)}
+  .shot{justify-self:center}
+  .intro,.contacts,.booking__in{grid-template-columns:minmax(0,1fr)}
+  .phone{justify-self:start;margin-top:12px}
+}
+@media (max-width:599px){
+  h1{font-size:18.8vw;text-align:left}
+  h1 span{display:block;width:fit-content}
+  .mark{width:44px;height:44px}
+  .tab{padding-inline:12px;font-size:1.2rem}
+  .btn{display:block;text-align:center;margin:0 0 6px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms!important}
+}
