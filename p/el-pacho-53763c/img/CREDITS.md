@@ -1,0 +1,2 @@
+- cup-top.jpg | https://commons.wikimedia.org/w/index.php?curid=105184379 | Ivan Radic | CC BY 2.0
+- cup-wood.jpg | https://stocksnap.io/photo/still-items-DTZNYHZ46B | Freestocks.org | CC0
