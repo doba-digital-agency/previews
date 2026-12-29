@@ -1,0 +1,1 @@
+- bottles.jpg | https://commons.wikimedia.org/w/index.php?curid=25119054 | Joe Shlabotnik | CC BY 2.0 (resized; colour grade in CSS). Illustrative stock, not the shop's own goods.
