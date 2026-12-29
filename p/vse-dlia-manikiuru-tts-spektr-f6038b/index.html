@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Все для манікюру в ТЦ «Спектр», Харків</title>
+<meta name="description" content="Товари для манікюру в ТЦ «Спектр» у Харкові. Пн–пт 09:00–19:00, сб–нд 09:00–18:00. Телефон +380 99 053 3595.">
+<meta name="theme-color" content="#1c1230">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 64V30C12 14 20 2 32 2s20 12 20 28v34z' fill='%23d3153f'/%3E%3Ctext x='32' y='47' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3EВ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --white:#ffffff;--mist:#f1f3f8;--ink:#1c1230;--muted:#544a6b;--lacquer:#d3153f;--lacquer-deep:#a30d2f;--sky:#cfe0ff;
+  --ease:cubic-bezier(.45,0,.2,1);--out:cubic-bezier(.22,1,.36,1);--pad:clamp(20px,5vw,72px);--max:1296px;
+  --photo-grade:saturate(1.08) brightness(1.06) hue-rotate(-8deg);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{font:400 17px/1.55 Commissioner,system-ui,sans-serif;color:var(--ink);background:var(--white);overflow-x:hidden;overflow-wrap:break-word}
+h1,h2,.big{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(30px,4.2vw,52px);margin-bottom:18px;text-wrap:balance}
+h3{font-size:clamp(19px,2vw,22px);line-height:1.25;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid #3a6df0;outline-offset:3px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:30;background:var(--white);padding:10px}
+
+/* header: nav tabs shaped like nail tips, hanging from the top edge */
+.top{position:sticky;top:0;z-index:10;height:0}
+.top ul{list-style:none;display:flex;justify-content:flex-end;gap:6px;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.top::before{content:"";position:absolute;left:0;right:0;top:0;height:54px;background:#fff;box-shadow:0 1px 0 #d9dbe6;opacity:0;pointer-events:none;transition:opacity .6s var(--ease)}
+.top.stuck::before{opacity:1}
+.top ul{position:relative}
+.top a{display:flex;align-items:flex-end;justify-content:center;min-width:112px;height:60px;padding:0 16px 14px;border-radius:0 0 50% 50%/0 0 18px 18px;
+  background:var(--c);color:var(--fg,#fff);font-weight:700;font-size:15px;text-decoration:none;transform:translateY(-6px);transition:transform .6s var(--ease)}
+.top a:hover,.top a:focus-visible{transform:translateY(0)}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:28px;background:var(--mist);padding-top:92px}
+.hero__text{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:auto;margin-bottom:auto}
+.hero h1{font-size:clamp(38px,7vw,100px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 span+span{color:var(--lacquer)}
+.where{font-size:clamp(20px,2vw,24px);font-weight:700;line-height:1.3}
+.when{color:var(--muted);margin:8px 0 22px}
+.btn{display:inline-block;background:var(--lacquer);color:#fff;font-weight:700;font-size:17px;line-height:1.3;text-align:center;text-decoration:none;padding:17px 26px;border-radius:4px 28px 4px 28px;transition:background-color .6s var(--ease),border-radius .6s var(--ease)}
+.btn:hover{background:var(--lacquer-deep);border-radius:28px 4px 28px 4px}
+.quiet{display:block;width:max-content;max-width:100%;margin-top:14px;font-weight:600;padding:8px 0;text-decoration:none;position:relative}
+.quiet::after,.link::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:currentColor;transform:scaleX(.25);transform-origin:left;transition:transform .6s var(--ease)}
+.quiet:hover::after,.link:hover::after{transform:scaleX(1)}
+/* the colour chart: nail tips painted one after another */
+.chart{display:flex;align-items:flex-end;gap:clamp(4px,.9vw,14px);height:clamp(120px,30vh,290px);padding:0 var(--pad);border-bottom:14px solid var(--ink)}
+.chart i{flex:1;height:var(--h);min-width:0;border-radius:50% 50% 6px 6px/46px 46px 6px 6px;background:linear-gradient(100deg,transparent 18%,rgba(255,255,255,.55) 26% 33%,transparent 41%),var(--c);transform-origin:bottom;animation:paint .7s var(--out) both;animation-delay:calc(var(--n)*35ms)}
+@keyframes paint{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+
+/* goods */
+.goods{background:var(--ink);color:#fff;padding:clamp(64px,9vw,128px) 0}
+.goods .lead{color:#d9d3ea;max-width:36em;margin-bottom:40px}
+.goods__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.list{list-style:none;border-top:1px solid #463a62}
+.list li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid #463a62}
+.list li::before{content:"";width:34px;height:58px;border-radius:50% 50% 6px 6px/22px 22px 6px 6px;background:linear-gradient(100deg,transparent 18%,rgba(255,255,255,.55) 26% 33%,transparent 41%),var(--c)}
+.list p{color:#d9d3ea;margin-top:4px}
+figure{position:sticky;top:88px}
+figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;filter:var(--photo-grade);border-radius:50% 50% 8px 8px/110px 110px 8px 8px}
+figcaption{font-size:14px;color:#bdb5d3;margin-top:12px}
+
+/* hours */
+.hours{background:var(--sky);padding:clamp(64px,9vw,128px) 0}
+.status{font-weight:700;font-size:19px;margin-bottom:36px;min-height:1.6em}
+.days{display:grid;grid-template-columns:5fr 2fr;gap:12px}
+.day{background:#fff;padding:clamp(20px,3vw,40px);border-radius:8px 8px 48px 48px;border-top:12px solid var(--ink)}
+.day.now{border-top-color:var(--lacquer)}
+.day .big{font-size:clamp(27px,3.6vw,50px);margin-top:10px;white-space:nowrap}
+.today{color:var(--lacquer-deep);font-weight:700}
+
+/* contacts */
+.contacts{padding:clamp(64px,9vw,128px) 0}
+.contacts p.intro{max-width:34em;color:var(--muted);margin-bottom:32px}
+.phone{display:inline-block;font-size:clamp(21px,6.2vw,64px);white-space:nowrap;text-decoration:none;color:var(--lacquer);transition:color .6s var(--ease)}
+.phone:hover{color:var(--ink)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;border-top:2px solid var(--ink);padding-top:24px}
+dt{color:var(--muted);font-size:14px}
+dd{font-weight:700;font-size:20px}
+.link{position:relative;text-decoration:none;display:inline-block;padding:4px 0}
+.link::after{bottom:0}
+footer{background:var(--ink);color:#d9d3ea;font-size:14px;padding:28px 0 calc(28px + env(safe-area-inset-bottom))}
+
+@media (max-width:899px){
+  .hero__text,.goods__grid{grid-template-columns:minmax(0,1fr)}
+  figure{position:static}
+  figure img{aspect-ratio:4/3;object-position:50% 40%}
+}
+@media (max-width:599px){
+  figure img{aspect-ratio:3/4}
+  .top ul{justify-content:center;padding:0 12px}
+  .top a{flex:1;min-width:0;height:56px;padding:0 6px 13px}
+  .hero{padding-top:80px;gap:20px}
+  .hero h1{font-size:clamp(34px,11.2vw,66px);margin-bottom:0}
+  .hero__text{gap:18px}
+  .btn{display:block}
+  .chart{height:clamp(90px,17vh,160px)}
+  .days,dl{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="top">
+  <nav aria-label="Розділи сторінки"><ul>
+    <li style="display:contents"><a href="#goods" style="--c:#d3153f">Товари</a></li>
+    <li style="display:contents"><a href="#hours" style="--c:#6b2fb3">Години</a></li>
+    <li style="display:contents"><a href="#contacts" style="--c:#1c1230">Контакти</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero__text">
+    <h1><span>Все для</span> <span>манікюру</span></h1>
+    <div>
+      <p class="where">Магазин у ТЦ «Спектр», Харків</p>
+      <p class="when">Пн–пт 09:00–19:00<br>Сб–нд 09:00–18:00</p>
+      <a class="btn" href="tel:+380990533595">Зателефонувати й запитати про наявність</a>
+      <a class="quiet" href="#goods">Що можна запитати</a>
+    </div>
+  </div>
+  <div class="chart" aria-hidden="true">
+    <i style="--n:0;--h:62%;--c:#ff7a66"></i><i style="--n:1;--h:74%;--c:#d3153f"></i><i style="--n:2;--h:68%;--c:#ff9bb8"></i><i style="--n:3;--h:86%;--c:#c4258f"></i><i style="--n:4;--h:78%;--c:#6b2fb3"></i><i style="--n:5;--h:92%;--c:#3650c8"></i><i style="--n:6;--h:80%;--c:#5aa9f0"></i><i style="--n:7;--h:96%;--c:#17a398"></i><i style="--n:8;--h:84%;--c:#9ad9b0"></i><i style="--n:9;--h:90%;--c:#f2c230"></i><i style="--n:10;--h:76%;--c:#ff8a2a"></i><i style="--n:11;--h:100%;--c:#e8402c"></i><i style="--n:12;--h:88%;--c:#8c1c5c"></i><i style="--n:13;--h:94%;--c:#1c1230"></i>
+  </div>
+</section>
+
+<section class="goods" id="goods">
+  <div class="wrap">
+    <h2>Що запитати для манікюру</h2>
+    <p class="lead">Це орієнтовні групи товарів. Що саме є в магазині зараз, підкажуть телефоном.</p>
+    <div class="goods__grid">
+      <ul class="list">
+        <li style="--c:#e8264f"><div><h3>Гель-лаки, бази й топи</h3><p>Назвіть відтінок або покриття, яке шукаєте.</p></div></li>
+        <li style="--c:#c4258f"><div><h3>Інструменти</h3><p>Кусачки, ножиці, пушери та лопатки.</p></div></li>
+        <li style="--c:#8a55d6"><div><h3>Пилки й бафи</h3><p>Для форми нігтя та шліфування.</p></div></li>
+        <li style="--c:#5aa9f0"><div><h3>Догляд за нігтями й кутикулою</h3><p>Олійки, ремувери, креми.</p></div></li>
+        <li style="--c:#17a398"><div><h3>Витратні матеріали</h3><p>Серветки, форми, рідини для зняття покриття.</p></div></li>
+        <li style="--c:#f2c230"><div><h3>Лампи та фрезери</h3><p>Обладнання для роботи з покриттям.</p></div></li>
+      </ul>
+      <figure>
+        <img src="img/bottles.jpg" width="960" height="1435" loading="lazy" alt="Ряди пляшечок лаку для нігтів коралових і рожевих відтінків">
+        <figcaption>Ілюстративне фото</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="hours">
+  <div class="wrap">
+    <h2>Години роботи</h2>
+    <p class="status" id="status">Відчинено щодня</p>
+    <div class="days">
+      <div class="day" data-days="wk"><h3>Понеділок – п’ятниця</h3><p class="big">09:00–19:00</p><p class="today" hidden>Сьогодні</p></div>
+      <div class="day" data-days="we"><h3>Субота й неділя</h3><p class="big">09:00–18:00</p><p class="today" hidden>Сьогодні</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <div class="wrap">
+    <h2>Запитайте перед візитом</h2>
+    <p class="intro">Назвіть товар або відтінок, і вам скажуть, чи є він у наявності.</p>
+    <a class="big phone" href="tel:+380990533595">+380 99 053 3595</a>
+    <dl>
+      <div><dt>Де ми</dt><dd>ТЦ «Спектр», Харків</dd></div>
+      <div><dt>Електронна пошта</dt><dd><a class="link" href="mailto:mtkniki72@gmail.com">mtkniki72@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><p>Попередній концепт від Doba Digital - не опублікований сайт</p><p>Фото ілюстративне: Joe Shlabotnik, <a class="link" href="https://commons.wikimedia.org/w/index.php?curid=25119054">CC BY 2.0</a></p></div></footer>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Все для манікюру ТЦ «Спектр»","telephone":"+380990533595","email":"mtkniki72@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Харків","addressCountry":"UA"},"openingHours":["Mo-Fr 09:00-19:00","Sa-Su 09:00-18:00"]}</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: 0.07, anchors: true });
+}
+(function () {
+  var top = document.querySelector(".top");
+  var onScroll = function () { top.classList.toggle("stuck", scrollY > 24); };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  var p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Kyiv', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+  var we = p.weekday === 'Sat' || p.weekday === 'Sun', close = we ? 18 : 19;
+  var m = +p.hour * 60 + +p.minute;
+  var text = m < 540 ? 'Зараз зачинено. Відчинимо сьогодні о 09:00.'
+    : m < close * 60 ? 'Зараз відчинено, до ' + close + ':00.'
+    : 'Зараз зачинено. Відчинимо завтра о 09:00.';
+  document.getElementById('status').textContent = text;
+  var d = document.querySelector('[data-days="' + (we ? 'we' : 'wk') + '"]');
+  d.classList.add('now'); d.querySelector('.today').hidden = false;
+})();
+</script>
+</body>
+</html>
