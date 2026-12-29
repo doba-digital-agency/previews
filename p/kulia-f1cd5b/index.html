@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Куля, кафе в Харкові. Щодня 09:00-21:00</title>
+<meta name="description" content="Кафе «Куля» в Харкові відчинене щодня з 09:00 до 21:00. Телефон +380 98 794 4860, пошта та сторінка у Facebook.">
+<meta property="og:title" content="Куля, кафе в Харкові">
+<meta property="og:description" content="Щодня з 09:00 до 21:00. Телефон +380 98 794 4860.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffce1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%2317120d'/%3E%3Ctext x='32' y='45' font-family='Arial' font-weight='900' font-size='38' text-anchor='middle' fill='%23ffce1f'%3E%D0%9A%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Куля","telephone":"+380987944860","email":"kavakulua@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Харків","addressCountry":"UA"},"openingHours":"Mo-Su 09:00-21:00","sameAs":["https://www.facebook.com/kavakulya"]}</script>
+<style>
+:root{
+  --yellow:#ffce1f;--ink:#17120d;--white:#fff;--red:#b92410;--red-deep:#8f1a0a;--coffee:#3b1b10;--cream-line:#f3d9cc;
+  --ease:cubic-bezier(.45,0,.2,1);--out:cubic-bezier(.22,1,.36,1);
+  --gut:clamp(16px,4vw,56px);--photo-grade:saturate(1.06) contrast(1.02);
+  --display:"Dela Gothic One",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--yellow);color:var(--ink);font:400 17px/1.55 Rubik,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2{font-family:var(--display);font-weight:400}
+h2{font-size:clamp(28px,4.4vw,56px);line-height:1.12;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.contacts :focus-visible{outline-color:var(--yellow)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:var(--white);padding:10px 14px;z-index:5}
+
+.masthead{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;border-bottom:3px solid var(--ink)}
+.masthead>*{display:flex;align-items:center;justify-content:center;min-height:60px;padding:10px 8px;font-weight:500;text-align:center}
+.masthead p{justify-content:flex-start;padding-left:var(--gut)}
+.masthead .brand{font-family:var(--display);font-weight:400;font-size:22px}
+.masthead a{border-left:3px solid var(--ink);text-decoration:none;transition:background-color .6s var(--ease),color .6s var(--ease)}
+.masthead a:hover{background:var(--ink);color:var(--yellow)}
+.masthead a:focus-visible{outline-offset:-7px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(16px,3vw,48px);align-items:end;padding:clamp(24px,4vw,56px) var(--gut) 0;border-bottom:14px solid var(--ink);max-width:none;overflow:hidden}
+.hero__text{padding-bottom:clamp(28px,4vw,56px);min-width:0}
+h1{font-size:clamp(72px,14.5vw,230px);line-height:1;white-space:nowrap;margin-left:-.04em;padding-bottom:.18em}
+.lead{font-size:clamp(21px,2.3vw,32px);line-height:1.3;font-weight:500;max-width:20em;text-wrap:balance}
+.status{margin-top:14px;font-size:18px;min-height:1.55em}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 34px;background:var(--red);color:var(--white);border-radius:999px;font-weight:700;font-size:19px;text-decoration:none;transition:background-color .6s var(--ease),color .6s var(--ease)}
+.btn:hover{background:var(--ink);color:var(--yellow)}
+.quiet{position:relative;display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+.quiet::after,.row__value::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:currentColor;transform:scaleX(1);transform-origin:left;transition:transform .6s var(--ease)}
+.quiet:hover::after{transform:scaleX(.3)}
+
+.ball{justify-self:end;width:min(100%,600px,72vh);min-width:0;position:relative}
+.ball__roll{aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--coffee)}
+.ball img{width:100%;height:100%;object-fit:cover;object-position:49% 50%;filter:var(--photo-grade)}
+@media (prefers-reduced-motion:no-preference){
+  .ball__roll{animation:roll 1.6s var(--out) both}
+}
+@keyframes roll{from{transform:translateX(110vw) rotate(220deg)}to{transform:none}}
+
+.hours{background:var(--white);padding:clamp(56px,8vw,120px) var(--gut)}
+.wrap{max-width:1240px;margin:0 auto}
+.hours p{margin-top:18px;max-width:34em;font-size:19px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(5px,1.4vw,20px);list-style:none;margin-top:clamp(32px,5vw,64px)}
+.week abbr{text-decoration:none}
+.week li{aspect-ratio:1;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-family:var(--display);font-size:clamp(12px,2.6vw,34px)}
+.week li[aria-current]{background:var(--red);border-color:var(--red);color:var(--white)}
+
+.contacts{background:var(--coffee);color:var(--white);padding:clamp(56px,8vw,120px) var(--gut) clamp(40px,5vw,72px)}
+.contacts>.wrap>p{margin-top:16px;font-size:19px;max-width:32em}
+.rows{list-style:none;margin-top:clamp(28px,4vw,52px)}
+.rows li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 24px;align-items:center;padding:20px 0;border-top:2px solid var(--cream-line)}
+.rows li>span{font-weight:500;color:var(--cream-line)}
+.row__value{position:relative;justify-self:start;display:inline-block;padding:6px 0 12px;font-family:var(--display);font-size:clamp(19px,3.6vw,48px);line-height:1.2;text-decoration:none;overflow-wrap:anywhere;max-width:100%;transition:color .6s var(--ease)}
+.row__value::after{bottom:2px;transform:scaleX(0)}
+.row__value:hover{color:var(--yellow)}
+.row__value:hover::after{transform:scaleX(1)}
+.row__value:focus-visible{outline-offset:2px}
+footer{background:var(--ink);color:var(--white);padding:32px var(--gut);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
+footer a{display:inline-block;transition:color .6s var(--ease)}
+footer a:hover{color:var(--yellow)}
+footer :focus-visible{outline-color:var(--yellow)}
+
+@media (max-width:899px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:0}
+  .hero__text{padding-bottom:32px}
+  h1{font-size:clamp(72px,24vw,200px)}
+  .ball{justify-self:center;width:min(100%,520px)}
+}
+@media (max-width:599px){
+  .masthead{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .masthead p{grid-column:1/-1;justify-content:center;min-height:44px;padding:8px;border-bottom:3px solid var(--ink)}
+  .masthead a{min-height:48px}
+  .masthead a:first-of-type{border-left:0}
+  .week li{border-width:2px}
+  .rows li{grid-template-columns:minmax(0,1fr)}
+  .actions{flex-direction:column;align-items:flex-start;gap:8px}
+  .lead{min-height:2.6em}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header>
+  <nav class="masthead" aria-label="Головна навігація">
+    <p class="brand">Куля</p>
+    <a href="#hours">Години</a>
+    <a href="#contacts">Контакти</a>
+    <a href="https://www.facebook.com/kavakulya" target="_blank" rel="noopener">Facebook</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero__text">
+      <h1 id="title">Куля</h1>
+      <p class="lead">Кафе в Харкові. Щодня з&nbsp;09:00 до&nbsp;21:00.</p>
+      <p class="status" data-status></p>
+      <div class="actions">
+        <a class="btn" href="tel:+380987944860">Зателефонувати</a>
+        <a class="quiet" href="#contacts">Інші контакти</a>
+      </div>
+    </div>
+    <div class="ball">
+      <div class="ball__roll">
+        <img src="img/coffee-top.jpg" width="1024" height="683" alt="Чашка кави з пінкою на білому блюдці, вигляд зверху" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="hours" id="hours" aria-labelledby="hours-title">
+    <div class="wrap">
+      <h2 id="hours-title">З дев’ятої ранку до дев’ятої вечора</h2>
+      <p>«Куля» відчинена сім днів на тиждень, з 09:00 до 21:00. Будні й вихідні за одним розкладом.</p>
+      <ol class="week" aria-label="Дні тижня, коли кафе відчинене">
+        <li data-day="1"><abbr title="Понеділок">Пн</abbr></li>
+        <li data-day="2"><abbr title="Вівторок">Вт</abbr></li>
+        <li data-day="3"><abbr title="Середа">Ср</abbr></li>
+        <li data-day="4"><abbr title="Четвер">Чт</abbr></li>
+        <li data-day="5"><abbr title="П’ятниця">Пт</abbr></li>
+        <li data-day="6"><abbr title="Субота">Сб</abbr></li>
+        <li data-day="0"><abbr title="Неділя">Нд</abbr></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="wrap">
+      <h2 id="contacts-title">Подзвоніть або напишіть</h2>
+      <p>Хочете дізнатися про меню чи ціни? Найшвидше запитати телефоном.</p>
+      <ul class="rows">
+        <li><span>Телефон</span><a class="row__value" href="tel:+380987944860">+380&nbsp;98&nbsp;794&nbsp;4860</a></li>
+        <li><span>Пошта</span><a class="row__value" href="mailto:kavakulua@gmail.com">kavakulua@<wbr>gmail.com</a></li>
+        <li><span>Facebook</span><a class="row__value" href="https://www.facebook.com/kavakulya" target="_blank" rel="noopener">kavakulya</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Кафе «Куля», Харків</p>
+    <p>Фото чашки ілюстративне: <a href="https://www.flickr.com/photos/26344495@N05/50446911637" target="_blank" rel="noopener">Ivan Radic</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></p>
+    <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  window.lenis = new Lenis({ autoRaf: true, lerp: 0.07, anchors: true });
+}
+(function () {
+  var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Kyiv', weekday: 'short', hour: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+  var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+  var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'));
+  var hour = Number(get('hour'));
+  document.querySelector('[data-day="' + day + '"]').setAttribute('aria-current', 'date');
+  document.querySelector('[data-status]').textContent =
+    hour >= 9 && hour < 21 ? 'Зараз відчинено, до 21:00.'
+    : hour < 9 ? 'Зараз зачинено. Відчинимо о 09:00.'
+    : 'Зараз зачинено. Відчинимо завтра о 09:00.';
+})();
+</script>
+</body>
+</html>
