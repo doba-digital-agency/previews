@@ -1,0 +1,1 @@
+- coffee-top.jpg | https://www.flickr.com/photos/26344495@N05/50446911637 | Ivan Radic | CC BY 2.0 (ілюстративне стокове фото)
