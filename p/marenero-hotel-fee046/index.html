@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marenero: отель в Одесі біля пляжу Лузанівка</title>
+<meta name="description" content="Отель Marenero в Одесі: 31 номер, два сімейні апартаменти з кухнею, безкоштовна парковка, 1 км до пляжу Лузанівка. Бронювання телефоном цілодобово.">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Tenor+Sans&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"Marenero Hotel","address":{"@type":"PostalAddress","streetAddress":"вул. Чорноморського Козацтва, 23","addressLocality":"Одеса","addressCountry":"UA"},"telephone":["+380487299151","+380631271148"],"email":"info@hotelmarenero.com","openingHours":"Mo-Su 00:00-23:59"}</script>
+<style>
+:root{
+  --graphite:#2b3033; --lime:#a9d438; --white:#fff; --mist:#f2f4f4; --ink:#1d2123; --muted:#50585c; --red:#c11f27; --line:#d5dadc;
+  --grade:saturate(.95) contrast(1.03);
+  --hover:cubic-bezier(.45,0,.2,1); --out:cubic-bezier(.22,1,.36,1);
+  --rail:0px; --pad:clamp(20px,4.4vw,64px);
+}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.6 Jost,system-ui,sans-serif;color:var(--ink);background:var(--white);overflow-wrap:break-word}
+h1,h2,h3{font-family:'Tenor Sans',sans-serif;font-weight:400;margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,48px)}
+h3{font-size:clamp(22px,2vw,28px)}
+p{margin:0}
+img{display:block;max-width:100%;height:auto;filter:var(--grade)}
+.logo img{filter:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.rail :focus-visible,.dark :focus-visible{outline-color:var(--lime)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:30;background:var(--white);padding:8px 12px}
+
+.rail{background:var(--graphite);color:var(--white);padding:14px var(--pad);display:flex;flex-direction:column;gap:8px}
+.logo{display:inline-block;background:var(--white);padding:10px 14px;align-self:flex-start;line-height:0}
+.logo img{width:160px;height:auto}
+.rail ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:20px}
+.rail nav a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;position:relative}
+.rail nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:2px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--hover)}
+.rail nav a:hover::after{transform:scaleX(1)}
+.rail-foot{display:none}
+
+main,footer{margin-left:var(--rail)}
+.sec{padding:clamp(56px,7vw,104px) var(--pad)}
+
+.hero{background:linear-gradient(var(--lime) calc(100% - 140px),var(--white) calc(100% - 140px));padding-top:clamp(20px,5vw,72px)}
+.hero-text{padding:0 var(--pad)}
+h1{font-size:clamp(40px,11vw,132px);white-space:nowrap;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45;margin-top:12px;max-width:34em}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;background:var(--graphite);color:var(--white);font-weight:600;text-decoration:none;transition:background-color .6s var(--hover),color .6s var(--hover)}
+.btn:hover{background:var(--red)}
+.quiet{display:inline-flex;min-height:44px;align-items:center;font-weight:500;text-underline-offset:5px;text-decoration-thickness:1px;transition:text-underline-offset .6s var(--hover),color .6s var(--hover)}
+.quiet:hover{text-underline-offset:9px}
+.facade{margin:28px 0 0 auto;max-width:980px;padding-left:var(--pad)}
+.facade img{width:100%;aspect-ratio:940/350;object-fit:cover}
+
+.rooms{display:grid;gap:40px}
+.cats{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--graphite)}
+.cats li{border-bottom:1px solid var(--graphite);padding:14px 0;font-family:'Tenor Sans',sans-serif;font-size:clamp(28px,3vw,40px);display:flex;align-items:center;gap:18px}
+.cats li::before{content:"";width:18px;height:18px;background:var(--lime);flex:none}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.shots img{width:100%;height:100%;object-fit:cover}
+.shots figure{margin:0;overflow:hidden;aspect-ratio:1}
+.shots .wide{grid-column:1/-1;aspect-ratio:16/9}
+
+.dark{background:var(--graphite);color:var(--white)}
+.apart{display:grid;gap:24px}
+.apart h2{font-size:clamp(32px,5vw,68px);max-width:14em}
+.apart h2 em{display:block;font-style:normal;color:var(--lime)}
+.apart p{max-width:32em;font-size:19px}
+
+.routes{margin-top:44px;display:grid;gap:44px}
+.route{display:grid;grid-template-columns:auto minmax(40px,1fr) auto;align-items:center;gap:6px 14px}
+.route .here{font-weight:600}
+.track{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--muted);font-size:15px}
+.track i{display:block;width:100%;height:4px;background:var(--graphite);transform-origin:left;transition:transform 1.4s var(--out)}
+.track::after{content:"";height:1.6em}
+.dest{font-family:'Tenor Sans',sans-serif;font-size:clamp(20px,2.4vw,32px);line-height:1.25;text-align:right;max-width:11em;overflow-wrap:normal}
+.dest span{display:block}
+.js .route:not(.on) .track i{transform:scaleX(0)}
+.park{display:grid;gap:24px;margin-top:48px}
+.park p{border-top:4px solid var(--lime);padding-top:14px;max-width:30em}
+.map{margin-top:40px;background:var(--mist);min-height:300px;display:grid;place-items:center;text-align:center;padding:24px}
+.map iframe{width:100%;height:380px;border:0}
+.map.open{padding:0}
+.map button{font:600 17px Jost,sans-serif;border:0;cursor:pointer;margin-top:14px}
+
+.conf{background:var(--mist);display:grid;gap:32px}
+.conf figure{margin:0}
+.conf img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:30% 50%}
+.conf p{margin-top:18px;max-width:30em}
+
+.inside{display:grid;gap:10px;margin-top:32px}
+.inside figure{margin:0;overflow:hidden}
+.inside img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.zoom img{transition:transform 1.2s var(--hover)}
+.zoom:hover img{transform:scale(1.04)}
+.intro{margin-top:14px;max-width:34em}
+
+.contact{background:var(--lime)}
+.lines{list-style:none;padding:0;margin:36px 0 0;border-top:1px solid var(--graphite)}
+.lines li{border-bottom:1px solid var(--graphite)}
+.lines a,.lines span{display:block;padding:16px 0;font-size:clamp(20px,3.4vw,40px);font-family:'Tenor Sans',sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.lines a{transition:padding-left .6s var(--hover),background-color .6s var(--hover)}
+.lines a:hover{padding-left:16px;background:#bfe25e}
+.contact .btn{margin-top:28px}
+footer{padding:28px var(--pad);background:var(--graphite);color:var(--white);font-size:15px;display:grid;gap:8px}
+
+.bar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;animation:up .5s var(--out)}
+[hidden]{display:none!important}
+@keyframes up{from{transform:translateY(160%)}}
+.bar .btn{width:100%;border:2px solid var(--white)}
+
+.rv{transition:opacity .8s var(--out),transform .8s var(--out)}
+.js .rv:not(.in){opacity:0;transform:translateY(24px)}
+
+@media (max-width:459px){.rail ul{display:grid;grid-template-columns:1fr 1fr}}
+@media (max-width:599px){
+  .facade{padding:0}
+  .facade img{aspect-ratio:4/3;object-position:28% 50%}
+  .hero{background:linear-gradient(var(--lime) calc(100% - 110px),var(--white) calc(100% - 110px))}
+  footer{padding-bottom:calc(28px + 54px + 12px + 16px + env(safe-area-inset-bottom))}
+  .route{grid-template-columns:1fr;justify-items:start}
+  .track{width:100%;align-items:flex-start}
+  .track::after{display:none}
+  .dest{text-align:left}
+}
+@media (min-width:600px){
+  .bar{display:none}
+  .inside{grid-template-columns:2fr 1fr}
+  .inside img{aspect-ratio:auto;height:340px}
+  .park{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  .rooms{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+  .rooms-text{position:sticky;top:48px}
+  .apart{grid-template-columns:3fr 2fr;align-items:end}
+  .conf{grid-template-columns:5fr 7fr;align-items:center}
+}
+@media (min-width:1100px){
+  :root{--rail:264px}
+  .rail{position:fixed;inset:0 auto 0 0;width:var(--rail);padding:28px 24px;gap:36px;z-index:10;overflow-y:auto}
+  .logo img{width:188px}
+  .rail ul{display:block}
+  .rail nav a{font-size:19px;min-height:48px}
+  .rail-foot{display:grid;gap:6px;margin-top:auto;font-size:16px;color:#d9dee0}
+  .rail-foot a{text-decoration:none;color:var(--white);display:inline-flex;min-height:32px;align-items:center;transition:color .6s var(--hover)}
+  .rail-foot a:hover{color:var(--lime)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:0s!important;transition-delay:0s!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="rail">
+  <a class="logo" href="#main"><img src="img/logo.png" width="200" height="60" alt="Marenero Hotel, на початок"></a>
+  <nav aria-label="Розділи">
+    <ul>
+      <li><a href="#nomery">Номери</a></li>
+      <li><a href="#roztashuvannia">Розташування</a></li>
+      <li><a href="#konferentsii">Конференції</a></li>
+      <li><a href="#kontakty">Контакти</a></li>
+    </ul>
+  </nav>
+  <div class="rail-foot">
+    <span>Відчинено цілодобово</span>
+    <a href="tel:+380487299151">+380 48 729 9151</a>
+    <a href="tel:+380631271148">+380 63 127 1148</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Marenero</h1>
+      <p class="lead">Отель в Одесі на вулиці Чорноморського Козацтва, 23. Відчинено цілодобово.</p>
+      <div class="act">
+        <a class="btn" href="tel:+380487299151">Забронювати номер</a>
+        <a class="quiet" href="#nomery">Подивитися номери</a>
+      </div>
+    </div>
+    <figure class="facade"><img src="photos/01.jpg" width="940" height="350" alt="Фасад готелю з вивіскою Marenero над входом" fetchpriority="high"></figure>
+  </section>
+
+  <section class="sec rooms" id="nomery">
+    <div class="rooms-text rv">
+      <h2>31 номер у трьох категоріях</h2>
+      <ul class="cats">
+        <li>Стандарт</li>
+        <li>Покращений</li>
+        <li>Сімейний</li>
+      </ul>
+      <p class="intro">Усі номери виконані в унікальному стилі італійських дизайнерів.</p>
+    </div>
+    <div class="shots rv">
+      <figure class="wide zoom"><img src="photos/04.jpg" width="940" height="350" alt="Номер із двоспальним ліжком, столом і квітчастими шторами" loading="lazy"></figure>
+      <figure class="zoom"><img src="photos/07.jpg" width="940" height="350" alt="Номер із двоспальним ліжком і столиком біля стіни" loading="lazy" style="object-position:62% 50%"></figure>
+      <figure class="zoom"><img src="photos/08.jpg" width="940" height="350" alt="Номер із двома окремими ліжками біля вікна" loading="lazy" style="object-position:40% 50%"></figure>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="apart rv">
+      <h2>Два просторі сімейні апартаменти <em>з власною кухнею</em></h2>
+      <div>
+        <p>Для туристів і бізнес-мандрівників, які цінують особистий простір, та для гостей з дітьми.</p>
+        <div class="act"><a class="quiet" href="#kontakty">Запитати про апартаменти</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="roztashuvannia">
+    <h2>До пляжу Лузанівка 1 км</h2>
+    <p class="intro">А центр Одеси всього за 10 хвилин їзди.</p>
+    <div class="routes">
+      <div class="route">
+        <span class="here">Marenero</span>
+        <span class="track"><span>1 км</span><i></i></span>
+        <p class="dest">пляж Лузанівка</p>
+      </div>
+      <div class="route">
+        <span class="here">Marenero</span>
+        <span class="track"><span>10 хвилин їзди</span><i></i></span>
+        <p class="dest"><span>Потьомкінські сходи</span><span>Оперний театр</span><span>Дерибасівська</span></p>
+      </div>
+    </div>
+    <div class="park">
+      <p>Для гостей на автомобілі є власна безкоштовна парковка.</p>
+      <p>Транспортна розв’язка дозволяє дістатися будь-якої точки міста громадським транспортом.</p>
+    </div>
+    <div class="map" id="map">
+      <div>
+        <p>вул. Чорноморського Козацтва, 23, Одеса</p>
+        <button type="button" class="btn">Показати карту Google</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec conf" id="konferentsii">
+    <div class="rv">
+      <h2>Конференц-сервіс</h2>
+      <p>У залі столи рядами, маркерні дошки та екран. Про умови оренди запитайте телефоном.</p>
+      <div class="act"><a class="quiet" href="tel:+380487299151">Зателефонувати щодо зали</a></div>
+    </div>
+    <figure class="rv"><img src="photos/06.jpg" width="940" height="350" alt="Конференц-зала з рядами білих столів і дошками" loading="lazy"></figure>
+  </section>
+
+  <section class="sec">
+    <h2 class="rv">Яскрава територія відпочинку</h2>
+    <div class="inside rv">
+      <figure class="zoom"><img src="photos/03.jpg" width="940" height="350" alt="Світла зала зі столиками, салатовими стінами та лампами" loading="lazy"></figure>
+      <figure class="zoom"><img src="photos/05.jpg" width="940" height="350" alt="Червоний моторолер біля салатової стіни в готелі" loading="lazy" style="object-position:68% 50%"></figure>
+    </div>
+  </section>
+
+  <section class="sec contact" id="kontakty">
+    <h2>Забронюйте номер телефоном</h2>
+    <ul class="lines">
+      <li><a href="tel:+380487299151">+380 48 729 9151</a></li>
+      <li><a href="tel:+380631271148">+380 63 127 1148</a></li>
+      <li><a href="mailto:info@hotelmarenero.com">info@hotelmarenero.com</a></li>
+      <li><span>вул. Чорноморського Козацтва, 23, Одеса</span></li>
+    </ul>
+    <a class="btn" href="tel:+380487299151">Забронювати номер</a>
+    <p class="intro">Завітайте також у наш УНО дизайн-отель, новий готель у центрі Одеси.</p>
+  </section>
+</main>
+
+<footer>
+  <span>Marenero Hotel, Одеса</span>
+  <span>Попередній концепт від Doba Digital - не опублікований сайт</span>
+</footer>
+
+<div class="bar" hidden><a class="btn" href="tel:+380487299151">Забронювати номер</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm&&window.Lenis){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:true});}
+  if('IntersectionObserver' in window&&!calm){
+    document.documentElement.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in','on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
+    document.querySelectorAll('.rv,.route').forEach(function(el){io.observe(el);});
+  }
+  var bar=document.querySelector('.bar'),hero=document.querySelector('.hero'),contact=document.getElementById('kontakty');
+  function barState(){bar.hidden=!(hero.getBoundingClientRect().bottom<0&&contact.getBoundingClientRect().top>innerHeight*.7);}
+  addEventListener('scroll',barState,{passive:true});barState();
+  var map=document.getElementById('map');
+  map.querySelector('button').addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.title='Карта: Marenero Hotel, вул. Чорноморського Козацтва, 23';
+    f.src='https://www.google.com/maps?q='+encodeURIComponent('вулиця Чорноморського Козацтва 23, Одеса')+'&hl=uk&output=embed';
+    map.innerHTML='';map.classList.add('open');map.appendChild(f);
+  });
+})();
+</script>
+</body>
+</html>
