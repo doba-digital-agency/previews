@@ -1,0 +1,3 @@
+room.jpg - source: https://wordpress.org/photos/photo/24689419ca/ (file https://pd.w.org/2025/08/24689419ca27ae60.96086215-1536x1152.jpg) - author: Rubel Miah - licence: CC0 - illustrative
+towels.jpg - source: https://www.flickr.com/photos/143857736@N02/43714807924 (file https://live.staticflickr.com/1860/43714807924_5a70cf4765_b.jpg) - author: DaisyFoundationLeeds - licence: CC BY 2.0 - illustrative
+lviv.jpg - source: https://www.flickr.com/photos/32226680@N07/5174273490 (file https://live.staticflickr.com/4153/5174273490_dce3d81f6b_b.jpg) - author: Brian Dell - licence: CC BY 2.0 - view of Lviv
