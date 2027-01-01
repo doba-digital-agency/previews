@@ -1,0 +1,3 @@
+- cover.jpg: own (обкладинка закладу на ChoiceQR), https://cdn-media.choiceqr.com/prod-eat-wizardingplatform/thumbnail_cFUfzki-KUMjwMV-iIxzfUH_Q-r-F.jpeg
+- logo.png: own (логотип закладу на ChoiceQR), https://cdn-media.choiceqr.com/prod-eat-wizardingplatform/logo/thumbnail_TDBqusz-YVdWrIU-DOsRHqI_a-v-q.png
+- cup.jpg: ілюстративне стокове фото, https://www.flickr.com/photos/51912656@N02/9026817650, автор argyadiptya, CC BY 2.0
