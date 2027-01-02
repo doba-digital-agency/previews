@@ -1,0 +1,11 @@
+logo.png: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/logo/thumbnail_LSnnxBg-xJihki-CzUzMFz_l-o-w.png
+duck.jpg: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/ZeyROaj-WEomDMS-RrwJGUH.jpeg
+borsch.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/KiltrRT-fjXlWHQ-UHaGIpl.jpeg_CGO.webp
+varenyky.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/sIikIcd-iNiUeac-KCJLGwb_mMt.webp
+dorada.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/img_ZFDlZ-FTeqx-bSauP.webp
+pie.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/YtgmfJp-mHFAyID-eHOadZm_APm.webp
+ribs.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/img_xSq.webp
+lamb.webp: own, https://cdn-media.choiceqr.com/prod-eat-tovstkachka/menu/PsMwFTD-YstmVmX-VvQNTHI_aJG.webp
+ig-01.webp: own, https://www.instagram.com/p/DhNBDJoCLmR/
+ig-02.webp: own, https://www.instagram.com/p/DhZ9W_QiBsm/
+ig-03.webp: own, https://www.instagram.com/p/DhXSBiAiLb8/
