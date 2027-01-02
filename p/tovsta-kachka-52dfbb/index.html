@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Товста Качка: українська кухня на Прорізній у Києві</title>
+<meta name="description" content="Ресторація «Товста Качка» на вулиці Прорізна, 15А. Фірмова качка з печі, м'ясо з соляної печі, доставка та з собою. Щодня з 11:00 до 22:30, бронювання столика.">
+<meta name="theme-color" content="#FFA11B">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Onest:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+<link rel="stylesheet" href="modules.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Товста Качка","telephone":"+380969496699","email":"tovstakachka@gmail.com","address":{"@type":"PostalAddress","streetAddress":"вулиця Прорізна, 15А","addressLocality":"Київ","postalCode":"01001","addressCountry":"UA"},"openingHours":"Mo-Su 11:00-22:30","sameAs":["https://www.instagram.com/tovstakachka.restaurant/"]}</script>
+<style>
+:root{
+  --orange:#ffa11b;--ink:#17110c;--night:#100f0f;--white:#fff;--smoke:#f2f2f1;--muted:#574d44;--line:#d9d6d2;--on-night:#d8d2cc;
+  --serif:'Oranienbaum',Georgia,serif;--sans:'Onest',system-ui,sans-serif;
+  --hover:.6s cubic-bezier(.45,0,.2,1);--grade:saturate(1.04) contrast(1.03);
+  --pageui-color-surface:#1d1a18;--pageui-color-focus:#ffa11b;--pageui-color-on-media:#fff;--pageui-color-on-media-text:#100f0f;
+  --pageui-radius-l:4px;--pageui-font-body:'Onest',system-ui,sans-serif;--pageui-panels-height:min(36rem,72svh);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1rem/1.6 var(--sans);color:var(--ink);background:var(--white);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(2.25rem,4.4vw,3.75rem);text-wrap:balance}
+h3{font-size:1.65rem}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:100%;max-width:1232px;margin-inline:auto;padding-inline:clamp(16px,3.5vw,32px)}
+section{scroll-margin-top:0}
+.pad{padding-block:clamp(56px,8vw,112px)}
+
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:9}
+
+.head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding-block:14px}
+.head__logo{grid-column:2;grid-row:1}
+.head__logo img{width:88px;height:88px}
+.head nav{display:contents}
+.head ul{list-style:none;margin:0;padding:0;display:flex;gap:36px;grid-row:1}
+.head .l{grid-column:1}
+.head .r{grid-column:3;justify-content:flex-end}
+.u{position:relative;text-decoration:none;display:inline-block;padding-block:10px;font-weight:500}
+.u::after{content:"";position:absolute;left:0;right:0;bottom:5px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform var(--hover)}
+.u:hover::after{transform:scaleX(1)}
+.ul{display:inline-block;padding-block:8px;font-weight:500;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);transition:text-decoration-color var(--hover)}
+.ul:hover{text-decoration-color:currentColor}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 30px;font-weight:700;text-decoration:none;text-align:center;background:var(--ink);color:#fff;border:2px solid var(--ink);transition:background-color var(--hover),color var(--hover)}
+.btn:hover{background:#fff;color:var(--ink)}
+
+.hero{position:relative;isolation:isolate;text-align:center}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:0;top:52%;background:var(--orange);z-index:-1;transform-origin:bottom;animation:rise 1.4s cubic-bezier(.22,1,.36,1) both}
+@keyframes rise{from{transform:scaleY(0)}}
+.hero h1{font-size:clamp(42px,13vw,176px);white-space:nowrap;line-height:1}
+.hero__grid{display:grid;grid-template-columns:1fr minmax(0,360px) 1fr;gap:clamp(20px,4vw,56px);margin-top:12px}
+.hero__what{grid-column:1;grid-row:1;text-align:left;padding-top:24px}
+.hero__what p:first-child{font-family:var(--serif);font-size:clamp(1.5rem,2.4vw,2.1rem);line-height:1.2}
+.hero__what p{text-wrap:balance}
+.hero__what p+p{margin-top:16px;color:var(--muted)}
+.hero__photo{grid-column:2;grid-row:1;margin-bottom:40px;background:var(--night)}
+.hero__photo img{width:100%;aspect-ratio:.79;object-fit:cover;filter:var(--grade)}
+.hero__act{grid-column:3;grid-row:1;align-self:end;display:flex;flex-direction:column;align-items:flex-end;gap:12px;padding-bottom:40px}
+
+.night{background:var(--night);color:#fff}
+.night p{color:var(--on-night)}
+.duck{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.duck h2{color:var(--orange);margin-bottom:24px}
+.duck__lead{font-size:1.2rem}
+.duck__price{margin-top:24px;font-family:var(--serif);font-size:1.6rem;line-height:1.3;color:#fff!important}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list b{font-weight:500;min-width:0;overflow-wrap:anywhere}
+.list small{display:block;color:var(--muted);font-size:.875rem;font-weight:400}
+.list span{font-family:var(--serif);font-size:1.4rem;white-space:nowrap}
+.night .list li{border-color:#3a3532}
+.night .list small{color:#aea69f}
+
+.sechead{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:32px}
+.tabs{display:none;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:32px}
+.js .tabs{display:flex}
+.tabs button{font:500 1.05rem var(--sans);background:none;border:0;color:var(--muted);padding:14px clamp(10px,2.4vw,28px);cursor:pointer;box-shadow:inset 0 0 0 0 var(--orange);transition:color var(--hover),box-shadow var(--hover)}
+.tabs button:hover{color:var(--ink);box-shadow:inset 0 -2px 0 0 var(--ink)}
+.tabs button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -5px 0 0 var(--orange)}
+.tabs button:focus-visible{outline-offset:-3px}
+.panel{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,5vw,72px);align-items:start;margin-bottom:32px}
+.panel[hidden]{display:none}
+.panel img{width:100%;object-fit:cover;filter:var(--grade)}
+.panel .tall{aspect-ratio:5/6}
+.panel .wide{aspect-ratio:4/3}
+.panel h3{margin-bottom:16px}
+
+.oven{background:var(--smoke)}
+.oven__pics{display:grid;grid-template-columns:7fr 5fr;gap:12px;margin:32px 0}
+.oven__pics img{width:100%;height:100%;min-height:0;aspect-ratio:4/3;object-fit:cover;filter:var(--grade)}
+.oven__pics .b{aspect-ratio:auto}
+.oven .two{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(24px,5vw,72px)}
+.oven__intro{max-width:36rem;margin-top:16px;color:var(--muted)}
+
+.feast__intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,96px);margin-bottom:40px;align-items:start}
+.feast__intro h2{color:var(--orange)}
+.feast__intro .ul{color:#fff;margin-top:16px}
+/* column layout ignores flex-grow (auto height); keeping it at 1 means a width change never animates the row up from zero */
+@media(max-width:47.99em){.pageui-panels.is-init>li{flex-grow:1}}
+.pageui-panels img{filter:var(--grade)}
+.pageui-panels__title{font-family:var(--serif);font-weight:400;font-size:1.4rem;color:#fff}
+.pageui-panels__text{color:#fff}
+.pageui-panels.is-init .pageui-panels__text{color:#fff}
+
+.take{background:var(--orange);padding-block:clamp(48px,6vw,80px)}
+.take .wrap{display:grid;grid-template-columns:1fr auto;gap:24px 64px;align-items:center}
+.take p{margin-top:12px;max-width:34rem}
+
+.where{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px)}
+.where h2{margin-bottom:24px}
+.where__hours{font-family:var(--serif);font-size:1.75rem;line-height:1.3;margin-bottom:8px}
+.where p{max-width:34rem}
+.where .ul{margin-top:16px}
+.contacts{list-style:none;margin:0;padding:0;align-self:end}
+.contacts li{border-top:1px solid var(--line);padding:16px 0}
+.contacts li:last-child{border-bottom:1px solid var(--line)}
+.contacts span{display:block;color:var(--muted);font-size:.875rem}
+.contacts a{font-family:var(--serif);font-size:clamp(1.25rem,2.2vw,1.75rem);overflow-wrap:anywhere}
+
+footer{background:var(--night);color:var(--on-night);padding-block:40px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+footer .btn{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+footer .btn:hover{background:var(--night);color:var(--orange)}
+footer p{font-size:.875rem}
+
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:899px){
+  .head{grid-template-columns:1fr;justify-items:center;gap:4px;padding-block:10px 4px}
+  .head__logo{grid-column:1;grid-row:1}
+  .head__logo img{width:68px;height:68px}
+  .head nav{display:flex;flex-wrap:wrap;justify-content:center;column-gap:18px;font-size:.875rem}
+  .head ul{gap:18px;grid-row:auto}
+  .hero__grid{display:flex;flex-direction:column;align-items:center;gap:0;margin-top:10px}
+  .hero__what{text-align:center;padding:0}
+  .hero__what p:first-child{font-size:1.4rem}
+  .hero__what p+p{margin-top:8px}
+  .hero__act{order:0;align-self:stretch;align-items:center;padding:16px 0 0;gap:4px}
+  .hero__act .btn{width:min(100%,360px)}
+  .hero__photo{order:1;width:min(100%,380px);margin:20px 0 32px}
+  .hero::before{top:68%}
+  .duck,.panel,.feast__intro,.where,.oven .two,.take .wrap{grid-template-columns:1fr}
+  .oven .two ul+ul li:first-child{border-top:0}
+  .oven__pics{grid-template-columns:1fr}
+  .oven__pics .b{aspect-ratio:4/3}
+  .take .btn{justify-self:start}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero::before{animation:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .u::after,.ul,.btn,.tabs button{transition-duration:1ms}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до змісту</a>
+<header class="wrap head">
+  <a class="head__logo" href="#main"><img src="img/logo.png" alt="Товста Качка, ресторація" width="128" height="128"></a>
+  <nav aria-label="Розділи">
+    <ul class="l"><li><a class="u" href="#menu">Меню</a></li><li><a class="u" href="#pich">Соляна піч</a></li></ul>
+    <ul class="r"><li><a class="u" href="#svyata">Святкування</a></li><li><a class="u" href="#adresa">Адреса</a></li></ul>
+  </nav>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <h1>Товста Качка</h1>
+    <div class="hero__grid">
+      <div class="hero__what">
+        <p>Сучасна українська кухня і качка з печі</p>
+        <p>Київ, вулиця Прорізна, 15А.<br>Щодня з 11:00 до 22:30.</p>
+      </div>
+      <div class="hero__act">
+        <a class="btn" href="https://tovstkachka.choiceqr.com/booking" target="_blank" rel="noopener">Забронювати столик</a>
+        <a class="ul" href="#menu">Меню</a>
+      </div>
+      <figure class="hero__photo" style="margin-inline:0">
+        <img src="img/duck.jpg" alt="Фірмова качка з печі з копченим мандарином на темній тарілці" width="670" height="500" fetchpriority="high">
+      </figure>
+    </div>
+  </div>
+</div>
+
+<section class="night pad" id="kachka">
+  <div class="wrap duck">
+    <div class="rv">
+      <h2>Фірмова качка з печі</h2>
+      <p class="duck__lead">Половина цілої качки з копченим мандарином у глазурі з ягідного квасу. Усередині ніжна й соковита, зверху хрустка скоринка. Її фламбують прямо біля вашого столу.</p>
+      <p class="duck__price">178 ₴ за 100 г. Одна порція важить зазвичай 500–600 г.</p>
+    </div>
+    <ul class="list rv" aria-label="Інші страви з качкою">
+      <li><b>Ковбаски з качки з чорносливом<small>100 г</small></b><span>172 ₴</span></li>
+      <li><b>Борщ з качкою, салом і грінками<small>475 г</small></b><span>296 ₴</span></li>
+      <li><b>Банош з качкою та бринзою<small>315 г</small></b><span>512 ₴</span></li>
+      <li><b>Качина грудка з вишневим деміглясом<small>340 г</small></b><span>528 ₴</span></li>
+      <li><b>Тар-тар з телятини та копченої качки<small>280 г</small></b><span>564 ₴</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pad" id="menu">
+  <div class="wrap">
+    <div class="sechead">
+      <h2>Меню</h2>
+      <a class="ul" href="https://tovstkachka.choiceqr.com/online-menu" target="_blank" rel="noopener">Усе меню з фото та цінами</a>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Категорії меню">
+      <button role="tab" id="t-v" aria-controls="p-v" aria-selected="true">Вареники</button>
+      <button role="tab" id="t-b" aria-controls="p-b" aria-selected="false" tabindex="-1">Борщі та юшка</button>
+      <button role="tab" id="t-r" aria-controls="p-r" aria-selected="false" tabindex="-1">Риба</button>
+      <button role="tab" id="t-p" aria-controls="p-p" aria-selected="false" tabindex="-1">Пироги з печі</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p-v" aria-labelledby="t-v">
+      <img class="tall" src="img/varenyky.webp" alt="Вареники з копченою картоплею на грибному соусі" width="520" height="390" loading="lazy">
+      <div><h3>Київські вареники з тонкого тіста</h3>
+        <ul class="list">
+          <li><b>З копченою картоплею<small>на грибному соусі, 235 г</small></b><span>272 ₴</span></li>
+          <li><b>З капустою<small>на вершково-буряковому соусі, 235 г</small></b><span>272 ₴</span></li>
+          <li><b>З солоним сиром<small>на сирному соусі, 235 г</small></b><span>272 ₴</span></li>
+        </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-b" aria-labelledby="t-b">
+      <img class="tall" src="img/borsch.webp" alt="Борщ у чорній мисці з грінками, перцем і сметаною" width="520" height="390" loading="lazy" style="object-position:72% 50%">
+      <div><h3>Борщі та побратими</h3>
+        <ul class="list">
+          <li><b>Борщ з качкою, салом і грінками<small>475 г</small></b><span>296 ₴</span></li>
+          <li><b>Борщ з чорною смородиною, квасолею та свинними ребрами<small>475 г</small></b><span>292 ₴</span></li>
+          <li><b>Юшка карпатська грибна вершкова<small>300 г</small></b><span>282 ₴</span></li>
+        </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-r" aria-labelledby="t-r">
+      <img class="wide" src="img/dorada.webp" alt="Філе риби у вершковому соусі на сріблястому блюді" width="1024" height="769" loading="lazy">
+      <div><h3>Риба та море</h3>
+        <ul class="list">
+          <li><b>Дорада в соляній скоринці<small>320 г</small></b><span>849 ₴</span></li>
+          <li><b>Філе морської форелі з трьома видами ікри<small>265 г</small></b><span>572 ₴</span></li>
+          <li><b>Котлети щучі з картопляним пюре<small>370 г</small></b><span>412 ₴</span></li>
+          <li><b>Лосось, запечений у квасі<small>100 г</small></b><span>426 ₴</span></li>
+        </ul></div>
+    </div>
+    <div class="panel" role="tabpanel" id="p-p" aria-labelledby="t-p">
+      <img class="wide" src="img/pie.webp" alt="Рум'яний пиріг з печі на дерев'яному зрізі" width="520" height="390" loading="lazy">
+      <div><h3>Свіжоспечені пироги</h3>
+        <ul class="list">
+          <li><b>Пиріг з куркою та грибами<small>460 г</small></b><span>328 ₴</span></li>
+          <li><b>Пиріг з молодим сиром<small>480 г</small></b><span>342 ₴</span></li>
+          <li><b>Пиріг з качкою<small>590 г</small></b><span>392 ₴</span></li>
+          <li><b>Пиріг Том Ям з креветками<small>500 г</small></b><span>468 ₴</span></li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="oven pad" id="pich">
+  <div class="wrap">
+    <h2>М'ясо з соляної печі</h2>
+    <p class="oven__intro">Каре ягняти томлять у соляній печі, яловичину запікають у копченій підчеревині, а ребра вкривають глазур'ю з квасу.</p>
+    <div class="oven__pics rv">
+      <img src="img/ribs.webp" alt="Свинячі ребра в глазурі з гострим перцем" width="1024" height="769" loading="lazy">
+      <img class="b" src="img/lamb.webp" alt="Ніжка ягня з коренеплодами в соусі демігляс" width="520" height="390" loading="lazy">
+    </div>
+    <div class="two">
+      <ul class="list">
+        <li><b>Свинячі ребра у глазурі з квасу<small>ціна за 100 г</small></b><span>216 ₴</span></li>
+        <li><b>Свинина з печі<small>ціна за 100 г</small></b><span>212 ₴</span></li>
+        <li><b>Котлети з баранини на вугіллі<small>ціна за 100 г</small></b><span>132 ₴</span></li>
+      </ul>
+      <ul class="list">
+        <li><b>Яловичина в копченій підчеревині<small>ціна за 100 г</small></b><span>348 ₴</span></li>
+        <li><b>Каре ягняти<small>ціна за 100 г</small></b><span>528 ₴</span></li>
+        <li><b>Ніжка ягня з коренеплодами<small>350 г</small></b><span>568 ₴</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="night pad" id="svyata">
+  <div class="wrap">
+    <div class="feast__intro">
+      <div>
+        <h2>Святкування для компаній</h2>
+        <a class="ul" href="tel:+380969496699">Обговорити стіл: 096 949 6699</a>
+      </div>
+      <ul class="list" aria-label="Страви для компанії">
+        <li><b>Асорті в'яленого м'яса<small>200 г</small></b><span>598 ₴</span></li>
+        <li><b>Рибна дошка власного посолу<small>260 г</small></b><span>526 ₴</span></li>
+        <li><b>Асорті сала з гірчицею та білим хроном<small>310 г</small></b><span>464 ₴</span></li>
+        <li><b>Намазки з форшмаком і паштетом<small>250 г</small></b><span>374 ₴</span></li>
+      </ul>
+    </div>
+    <ul class="pageui-panels" data-pageui-panels>
+      <li><figure>
+        <img src="img/ig-03.webp" alt="Дві миски олів'є на святковому столі з ялинковими прикрасами" width="1400" height="1867" loading="lazy">
+        <figcaption><span class="pageui-panels__title">Олів'є у двох варіантах</span><span class="pageui-panels__text">Зі свят у «Товстій Качці».</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="img/ig-01.webp" alt="Салат у буряковій шубі серед новорічних кульок" width="1400" height="1867" loading="lazy">
+        <figcaption><span class="pageui-panels__title">Буряк трояндами</span><span class="pageui-panels__text">Святкова подача з яблуком і зеленню.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="img/ig-02.webp" alt="Буряковий салат з ікринками на білій тарілці" width="1400" height="1867" loading="lazy" style="object-position:50% 72%">
+        <figcaption><span class="pageui-panels__title">Та сама шуба на білому</span><span class="pageui-panels__text">Тонкі пелюстки буряку й вершковий соус.</span></figcaption>
+      </figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="take" id="dostavka">
+  <div class="wrap">
+    <div><h2>Доставка та з собою</h2>
+    <p>Страви з меню можна замовити онлайн з доставкою або забрати з собою.</p></div>
+    <a class="btn" href="https://tovstkachka.choiceqr.com/online-menu" target="_blank" rel="noopener">Замовити онлайн</a>
+  </div>
+</section>
+
+<section class="pad" id="adresa">
+  <div class="wrap where">
+    <div>
+      <h2>Прорізна, 15А</h2>
+      <p class="where__hours">Щодня з 11:00 до 22:30</p>
+      <p>вулиця Прорізна, 15А, Київ, 01001. Оцінка в Google 4,5 з 1131 відгуку.</p>
+      <a class="ul" href="https://www.google.com/maps/place/?q=place_id:ChIJc2TiW1fO1EAREN93zlUzu2I" target="_blank" rel="noopener">Відкрити на Google Картах</a>
+    </div>
+    <ul class="contacts">
+      <li><span>Телефон</span><a class="u" href="tel:+380969496699">096 949 6699</a></li>
+      <li><span>Пошта</span><a class="u" href="mailto:tovstakachka@gmail.com">tovstakachka@gmail.com</a></li>
+      <li><span>Instagram</span><a class="u" href="https://www.instagram.com/tovstakachka.restaurant/" target="_blank" rel="noopener">tovstakachka.restaurant</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="btn" href="https://tovstkachka.choiceqr.com/booking" target="_blank" rel="noopener">Забронювати столик</a>
+    <p>Попередній концепт від Doba Digital - не опублікований сайт</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var root=document.documentElement;root.classList.add('js');
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm&&window.Lenis){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:true});}
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function pick(i){
+    tabs.forEach(function(t,n){
+      var on=n===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(window.lenis)window.lenis.resize();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){pick(i)});
+    t.addEventListener('keydown',function(e){
+      var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;
+      var n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus();e.preventDefault();
+    });
+  });
+  pick(0);
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el)});
+  }else rv.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
