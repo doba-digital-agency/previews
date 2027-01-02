@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay Awake Coffee: кав’ярня на Коцюбинського, 2 у Києві</title>
+<meta name="description" content="Кава, банановий хліб і лимонний тарт із меренгою на вулиці Михайла Коцюбинського, 2 у Києві. Години роботи, фото кав’ярні та маршрут на карті.">
+<meta property="og:title" content="Stay Awake Coffee: кав’ярня у Києві">
+<meta property="og:description" content="Кава й десерти на вулиці Михайла Коцюбинського, 2.">
+<meta property="og:image" content="photos/ig-03.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%238f381f'/%3E%3Ctext x='32' y='48' font-family='Arial Narrow,sans-serif' font-weight='900' font-size='46' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@900&family=Sofia+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
+<link rel="stylesheet" href="modules.css">
+<style>
+:root{
+  --brick:#8f381f;--night:#17110e;--white:#fff;--peach:#ffb895;--ink:#1c1411;--muted:#5b4a43;
+  --display:'Sofia Sans Extra Condensed','Arial Narrow',sans-serif;
+  --body:'Sofia Sans',system-ui,sans-serif;
+  --gut:clamp(1.25rem,5vw,5rem);
+  --grade:saturate(1.04) contrast(1.03) sepia(.06);
+  --h:.6s cubic-bezier(.45,0,.2,1);
+  --pageui-color-surface:#2a1f1a;--pageui-color-on-media:#fff;--pageui-color-on-media-text:#17110e;
+  --pageui-color-focus:#ffb895;--pageui-font-body:var(--body);
+  --pageui-radius-l:0px;
+}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.125rem/1.55 var(--body);background:var(--white);color:var(--ink);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
+.light a:focus-visible{outline-color:var(--brick)}
+h1,h2{font-family:var(--display);font-weight:900;line-height:.95;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2.75rem,6vw,5rem);overflow-wrap:break-word}
+.link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;display:inline-block;padding:.6rem 0;transition:color var(--h),text-underline-offset var(--h)}
+.link:hover{text-underline-offset:.5em;color:var(--peach)}
+.light .link:hover{color:var(--brick)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.5rem;padding:.9rem 2rem;background:var(--white);color:var(--ink);font-weight:700;text-decoration:none;border:2px solid var(--white);transition:background-color var(--h),color var(--h),border-color var(--h)}
+.btn:hover{background:var(--night);color:var(--white);border-color:var(--night)}
+
+.hero{background:var(--brick);color:var(--white);padding:0 var(--gut) clamp(2.5rem,5vw,4.5rem)}
+.top{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 2rem;padding-top:.5rem;border-bottom:1px solid rgb(255 255 255/.35)}
+.top a{position:relative;text-decoration:none;font-weight:700;padding:.75rem 0;min-height:44px}
+.top a::after{content:"";position:absolute;left:0;right:0;bottom:.5rem;height:2px;background:var(--peach);transform:scaleX(0);transform-origin:left;transition:transform var(--h)}
+.top a:hover::after{transform:scaleX(1)}
+.name{container-type:inline-size;padding-top:clamp(1rem,2.5vw,2.5rem)}
+h1{font-size:clamp(3.5rem,20.4cqi,30rem);white-space:nowrap;line-height:.86;letter-spacing:-.005em}
+h1 .sw{display:inline-block;animation:wake 1.5s .15s both}
+.sub{font:700 clamp(1.25rem,2.6vw,2rem)/1.3 var(--body);text-transform:none;letter-spacing:0;color:var(--peach);padding-top:.6em}
+/* one signature moment: the name wakes up like a sign being switched on */
+@keyframes wake{0%,18%{color:transparent;-webkit-text-stroke:1px var(--peach)}24%{color:var(--white)}31%{color:transparent;-webkit-text-stroke:1px var(--peach)}45%,100%{color:var(--white);-webkit-text-stroke:0 transparent}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding-top:1.5rem}
+.where{font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.4}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:.2rem 1.25rem;border-top:1px solid rgb(255 255 255/.35);padding-top:1rem;max-width:26rem}
+.hours dd{font-weight:700}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.75rem}
+.cup{margin-inline:calc(var(--gut)*-1);margin-bottom:calc(clamp(2.5rem,5vw,4.5rem)*-1)}
+.cup img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:var(--grade)}
+@media(min-width:48em){
+  .intro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,6rem);align-items:end;padding-top:2.5rem}
+  .cup{margin:0}
+  .cup img{aspect-ratio:1/1;object-position:50% 48%}
+  .pets{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(2rem,5vw,6rem);align-items:start}
+  .pets h2{grid-row:span 2}
+  .pets blockquote{margin-top:0}
+}
+
+.menu{padding:clamp(4rem,9vw,8rem) var(--gut);display:grid;gap:2.5rem}
+.menu p.lead{max-width:30rem;color:var(--muted)}
+.items{list-style:none;padding:0;border-top:3px solid var(--ink)}
+.items li{border-bottom:1px solid var(--ink);padding:1.1rem 0 1.25rem}
+.items strong{display:block;font:900 clamp(2.25rem,4.6vw,4.25rem)/1 var(--display);text-transform:uppercase;overflow-wrap:break-word}
+.items span{color:var(--muted)}
+@media(min-width:62em){.intro{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.cup img{aspect-ratio:4/3}.menu{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:5rem;align-items:start}}
+
+.room{background:var(--night);color:var(--white);padding:clamp(4rem,8vw,7rem) var(--gut)}
+.room>p{max-width:34rem;margin:1rem 0 2.5rem;color:#d8cbc4}
+.pageui-panels img{filter:var(--grade)}
+.pageui-panels:not(.is-init) img{aspect-ratio:4/5;object-fit:cover}
+.pageui-panels.is-init{--pageui-panels-height:clamp(26rem,75svh,42rem)}
+/* keep flex-grow set in the column state too, so crossing 768px never starts the row from zero width */
+.pageui-panels.is-init>li{flex-grow:1}
+.pageui-panels.is-init>li.is-active{flex-grow:5}
+.pageui-panels__title{font:900 1.75rem/1.05 var(--display);text-transform:uppercase}
+
+.pets{background:var(--peach);padding:clamp(4rem,8vw,7rem) var(--gut)}
+.pets blockquote{font:900 clamp(2.25rem,5.4vw,4rem)/1.02 var(--display);text-transform:uppercase;max-width:24ch;margin:1.5rem 0}
+.pets p{max-width:36rem}
+.pets a:focus-visible{outline-color:var(--ink)}
+.pets .link:hover{color:var(--brick)}
+
+.visit{background:var(--brick);color:var(--white);padding:clamp(4rem,8vw,7rem) var(--gut) 3rem}
+.addr{font:900 clamp(2.75rem,8vw,6.5rem)/.98 var(--display);text-transform:uppercase;font-style:normal;margin:1.5rem 0 2rem;overflow-wrap:break-word}
+.rate{margin:0 0 2rem;max-width:30rem}
+.contacts{list-style:none;padding:0;margin-top:clamp(3rem,6vw,5rem);border-top:1px solid rgb(255 255 255/.4)}
+.contacts li{border-bottom:1px solid rgb(255 255 255/.4)}
+.contacts a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;padding:1.1rem 0;text-decoration:none;transition:color var(--h),padding-left var(--h)}
+.contacts a:hover{color:var(--peach);padding-left:1rem}
+.contacts b{font-size:clamp(1.15rem,2.4vw,1.75rem);overflow-wrap:anywhere}
+.foot{margin-top:2rem;font-size:.9rem;color:#f6d9cd}
+@media(prefers-reduced-motion:reduce){h1 .sw{animation:none}*{transition-duration:1ms!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Stay Awake Coffee","address":{"@type":"PostalAddress","streetAddress":"вулиця Михайла Коцюбинського, 2","addressLocality":"Київ","postalCode":"01030","addressCountry":"UA"},"telephone":"+380753530737","email":"stay.awake.family@gmail.com","sameAs":["https://www.instagram.com/stay_awake_coffee/"]}
+</script>
+</head>
+<body>
+<header class="hero" id="top">
+  <nav class="top" aria-label="Розділи">
+    <a href="#menu">Десерти</a>
+    <a href="#room">Фото</a>
+    <a href="#visit">Як знайти</a>
+  </nav>
+  <div class="name">
+    <h1><span class="sw">Stay Awake</span></h1><p class="sub">Coffee: кава й десерти в Києві</p>
+  </div>
+  <div class="intro">
+    <div style="display:grid;gap:1.5rem">
+      <p class="where">Кав’ярня на вулиці Михайла Коцюбинського, 2.</p>
+      <dl class="hours">
+        <dt>Пн–Пт</dt><dd>08:00–19:00</dd>
+        <dt>Сб–Нд</dt><dd>09:00–19:00</dd>
+      </dl>
+      <div class="act">
+        <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJvwKtcAzP1EARk3dWubnCGiI" target="_blank" rel="noopener">Прокласти маршрут</a>
+        <a class="link" href="tel:+380753530737">075 353 0737</a>
+      </div>
+    </div>
+    <figure class="cup"><img src="photos/ig-03.jpg" width="1200" height="1499" alt="Паперовий стаканчик з написом Stay Awake у руці на тлі цегляної стіни" fetchpriority="high"></figure>
+  </div>
+</header>
+
+<main>
+<section class="menu light" id="menu">
+  <div>
+    <h2>Кава й щось до неї</h2>
+    <p class="lead">Візьміть горнятко з собою або влаштуйтеся в кріслі. Про десерти запитайте біля стійки.</p>
+  </div>
+  <ul class="items">
+    <li><strong>Кава</strong><span>З собою у фірмовому стаканчику або в склянці з малюнком на піні.</span></li>
+    <li><strong>Банановий хліб</strong><span>Десерт до кави.</span></li>
+    <li><strong>Лимонний тарт із меренгою</strong><span>Десерт для тих, хто любить з кислинкою.</span></li>
+    <li><strong>Малина й персик</strong><span>Холодний коктейль, яким кав’ярня ділилася в Instagram як напоєм літа.</span></li>
+  </ul>
+</section>
+
+<section class="room" id="room">
+  <h2>Крісло, стійка й сходи</h2>
+  <p>Фото з Instagram кав’ярні. Наведіть або торкніться, щоб роздивитися.</p>
+  <ul class="pageui-panels" data-pageui-panels>
+    <li><figure><img src="photos/ig-05.jpg" width="1440" height="1799" loading="lazy" alt="Склянка кави з малюнком на піні біля чорного шкіряного крісла та цегляної стіни"><figcaption><span class="pageui-panels__title">Крісло біля цегли</span><span class="pageui-panels__text">Кава з латте-артом у теплому світлі.</span></figcaption></figure></li>
+    <li><figure><img src="photos/ig-04.jpg" width="3456" height="3456" loading="lazy" alt="Барна стійка з кавомолкою, рослиною та лампою"><figcaption><span class="pageui-panels__title">Біля стійки</span><span class="pageui-panels__text">Лампа, кавомолка й вазон на дерев’яній стільниці.</span></figcaption></figure></li>
+    <li><figure><img src="photos/ig-02.jpg" width="1440" height="1800" loading="lazy" alt="Склянка холодного малиново-персикового напою з льодом у руці над сходами"><figcaption><span class="pageui-panels__title">Малина й персик</span><span class="pageui-panels__text">Холодний напій на сходах надворі.</span></figcaption></figure></li>
+    <li><figure><img src="photos/ig-01.jpg" width="1440" height="1800" loading="lazy" alt="Рудий пес визирає з-за гранітного парапету біля кованої брами на вході"><figcaption><span class="pageui-panels__title">Гість біля входу</span><span class="pageui-panels__text">Визирає з-за парапету біля кованої брами.</span></figcaption></figure></li>
+  </ul>
+</section>
+
+<section class="pets light">
+  <h2>З улюбленцями можна</h2>
+  <blockquote>«Ми завжди неймовірно раді бачити вас з вашими улюбленцями!»</blockquote>
+  <p>Так кав’ярня написала у своєму Instagram. <a class="link" href="https://www.instagram.com/p/C-93BsRNsxd/" target="_blank" rel="noopener">Переглянути допис</a></p>
+</section>
+</main>
+
+<footer class="visit" id="visit">
+  <h2>Як знайти</h2>
+  <address class="addr">вулиця Михайла Коцюбинського,&nbsp;2</address>
+  <p class="rate">Київ, 01030. Оцінка в Google: 4,8 з 5. Відгуків: 217.</p>
+  <a class="btn" href="https://www.google.com/maps/place/?q=place_id:ChIJvwKtcAzP1EARk3dWubnCGiI" target="_blank" rel="noopener">Відкрити на карті</a>
+  <ul class="contacts">
+    <li><a href="tel:+380753530737"><span>Телефон</span><b>075 353 0737</b></a></li>
+    <li><a href="mailto:stay.awake.family@gmail.com"><span>Пошта</span><b>stay.awake.family@gmail.com</b></a></li>
+    <li><a href="https://www.instagram.com/stay_awake_coffee/" target="_blank" rel="noopener"><span>Instagram</span><b>stay_awake_coffee</b></a></li>
+  </ul>
+  <p class="foot">Попередній концепт від Doba Digital - не опублікований сайт</p>
+</footer>
+
+<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.Lenis){window.lenis=new Lenis({autoRaf:true,lerp:.07,anchors:true})}
+</script>
+<script type="module" src="js/boot.js"></script>
+</body>
+</html>
